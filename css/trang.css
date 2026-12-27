@@ -85,8 +85,8 @@ ul, ol { padding: 0; list-style: none; }
 .dai-tren a { color: #fff; font-weight: 600; text-decoration: none; }
 .thanh-tren { position: sticky; top: 0; z-index: 50; background: var(--nen-the); box-shadow: 0 1px 0 var(--vien); }
 .thanh-tren .khung { display: flex; align-items: center; gap: 8px; height: var(--cao-thanh); }
-.ten { display: flex; align-items: center; gap: 9px; margin-right: auto; font-size: 17px; font-weight: 800; letter-spacing: -.02em; text-decoration: none; white-space: nowrap; }
-.ten__dau { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 11px; background: var(--nhan); color: #fff; }
+.logo { flex: none; margin-right: auto; }
+.logo img { width: 109px; height: auto; }
 .menu { display: none; gap: 26px; margin-right: 10px; }
 .menu a { padding: 8px 0; font-weight: 600; text-decoration: none; }
 .vung-tren { position: relative; display: flex; align-items: center; gap: 6px; height: 42px; padding-left: 10px; border-radius: 12px; background: var(--nen-nhat); color: #173fae; }
@@ -102,10 +102,9 @@ ul, ol { padding: 0; list-style: none; }
 .menu-dt nav .bt { color: var(--nhan); }
 .menu-dt hr { width: 100%; margin: 6px 0; border: 0; border-top: 1px solid var(--vien); }
 @media (hover: hover) { .menu a:hover { color: var(--nhan); } .menu-dt nav a:hover { background: var(--nen); } }
-@media (max-width: 599px) { .ten__phu { display: none; } }
 @media (max-width: 389px) { .vung-tren > .bt:first-child { display: none; } .vung-tren select { width: 104px; } }
-@media (max-width: 359px) { .ten { font-size: 15px; gap: 7px; } .ten__dau { width: 32px; height: 32px; } }
-@media (min-width: 900px) { .thanh-tren .khung { gap: 14px; } .ten { font-size: 18px; } .vung-tren select { width: 178px; } }
+@media (max-width: 359px) { .logo img { width: 94px; } }
+@media (min-width: 900px) { .thanh-tren .khung { gap: 14px; } .logo img { width: 121px; } .vung-tren select { width: 178px; } }
 @media (min-width: 1180px) { .menu { display: flex; } .menu-dt { display: none; } }
 
 /* Khối trắng bo góc */
@@ -154,7 +153,9 @@ ul, ol { padding: 0; list-style: none; }
 .chan { margin-top: 20px; padding-block: 32px calc(28px + var(--cao-day) + env(safe-area-inset-bottom, 0px)); background: var(--nhan-dam); color: #d6dff5; font-size: 15px; }
 .chan .khung { display: grid; gap: 28px; }
 .chan h2 { margin-bottom: 8px; color: #fff; font-size: 16px; font-weight: 700; }
-.chan .ten { margin: 0 0 10px; color: #fff; font-size: 20px; }
+/* Logo một màu trắng để đọc rõ trên nền xanh đậm */
+.chan .logo { display: block; width: fit-content; margin: 0 0 12px; }
+.chan .logo img { width: 133px; filter: brightness(0) invert(1); }
 .chan p + p { margin-top: 10px; }
 .chan li a { display: inline-block; padding-block: 5px; text-decoration-color: rgba(255, 255, 255, .35); text-underline-offset: 4px; }
 .chan__nut { display: flex; gap: 10px; margin-top: 16px; }
@@ -171,7 +172,7 @@ ul, ol { padding: 0; list-style: none; }
   .chan { margin-top: 32px; padding-block: 48px 36px; }
   .chan .khung { gap: 36px; }
   .chan__dau { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 4px 40px; }
-  .chan__dau .ten { margin: 0; font-size: 24px; }
+  .chan__dau .logo { margin: 0 0 4px; }
   .chan__dau p { grid-row: 2; }
   .chan__nut { grid-area: 1 / 2 / 3 / 3; margin: 0; }
   .chan__cot { grid-template-columns: 1fr 1.05fr 1.15fr 1.5fr; gap: 40px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, .16); }
