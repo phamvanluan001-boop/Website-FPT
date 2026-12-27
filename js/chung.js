@@ -122,6 +122,18 @@
   // Gửi xong form tự xóa trắng: đặt lại đúng khu vực khách đang xem.
   addEventListener('gui-don-xong', veGia);
 
+  // Chân trang: cuộn tới đáy thì ba thiết bị lướt lên quanh logo. Cuộn đi hẳn rồi quay lại thì chạy lại.
+  const canh = $('.chan__canh');
+  if (canh && 'IntersectionObserver' in window) {
+    canh.classList.add('chan__canh--cho');
+    new IntersectionObserver(ds => {
+      const { isIntersecting, intersectionRatio } = ds[ds.length - 1];
+      if (isIntersecting) $$('.chan__vat', canh).forEach(a => { a.loading = 'eager'; }); // ảnh đang bị che thì trình duyệt chưa tự tải
+      if (intersectionRatio >= .9) canh.classList.remove('chan__canh--cho');
+      else if (!isIntersecting) canh.classList.add('chan__canh--cho');
+    }, { threshold: [0, .9] }).observe(canh);
+  }
+
   window.TRANG = { $, $$, GOI, UU_DAI, conUuDai, tien, chuGia, gia, sauGiam, themGoi };
   veGia();
 })();

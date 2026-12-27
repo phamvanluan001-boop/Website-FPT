@@ -144,37 +144,40 @@ ul, ol { padding: 0; list-style: none; }
 .ket-qua .nut { margin-top: 12px; }
 @media (min-width: 900px) { .hop__trong { padding: 34px 38px 32px; } .hop h2 { font-size: 27px; } .hop__dong { top: 26px; right: 26px; } }
 
-/* Chân trang */
-.chan { margin-top: 20px; padding-block: 32px calc(28px + var(--cao-day) + env(safe-area-inset-bottom, 0px)); background: var(--nhan-dam); color: #d6dff5; font-size: 15px; }
-.chan .khung { display: grid; gap: 28px; }
-.chan h2 { margin-bottom: 8px; color: #fff; font-size: 16px; font-weight: 700; }
-/* Logo một màu trắng để đọc rõ trên nền xanh đậm */
-.chan .logo { display: block; width: fit-content; margin: 0 0 12px; }
-.chan .logo img { width: 133px; filter: brightness(0) invert(1); }
+/* Chân trang: nền chuyển từ màu trang sang xanh, logo lớn chạy hết bề ngang, ba thiết bị lơ lửng quanh logo */
+.chan { position: relative; margin-top: 20px; padding-block: 56px calc(28px + var(--cao-day) + env(safe-area-inset-bottom, 0px)); overflow: clip; background: radial-gradient(60% 420px at 50% 100%, rgba(255, 214, 184, .9), transparent), linear-gradient(var(--nen), #dfe7fd 38%, #b3c7fd 74%, #8fadfb); color: var(--nhan-dam); font-size: 15px; }
+.chan .khung { display: grid; gap: 32px; }
+.chan h2 { margin-bottom: 8px; color: #46557c; font-size: 14px; font-weight: 600; }
+.chan__moi { display: grid; justify-items: center; padding-bottom: 32px; text-align: center; }
+.chan__nhan { padding: 4px 14px; border: 1px solid currentColor; border-radius: 99px; font-size: 14px; font-weight: 600; }
+.chan .chan__moi h2 { margin: 16px 0 24px; color: var(--nhan-dam); font-size: clamp(42px, 6vw, 76px); font-weight: 700; line-height: 1.12; letter-spacing: -.025em; }
 .chan p + p { margin-top: 10px; }
-.chan li a { display: inline-block; padding-block: 5px; text-decoration-color: rgba(255, 255, 255, .35); text-underline-offset: 4px; }
-.chan__nut { display: flex; gap: 10px; margin-top: 16px; }
-.chan__cot { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 16px; }
+.chan__cot li:not(:has(a)) { padding-block: 5px; }
+.chan li a { display: inline-block; padding-block: 5px; font-weight: 600; text-decoration: none; overflow-wrap: anywhere; }
+.chan__cot { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 16px; }
 .chan__cot > div:nth-child(n + 3) { grid-column: 1 / -1; }
-.chan__vp ul { display: grid; gap: 10px; }
-.chan__vp li { display: flex; gap: 12px; padding: 14px; border-radius: 16px; background: rgba(255, 255, 255, .07); line-height: 1.5; }
-.chan__vp .bt { color: #ffb387; }
-.chan__vp b { display: block; color: #fff; }
-.chan__luat { padding: 20px 60px 0 0; border-top: 1px solid rgba(255, 255, 255, .16); font-size: 13.5px; line-height: 1.65; } /* chừa lề phải để hai nút nổi không đè lên chữ */
-.chan__luat b { color: #fff; }
-@media (hover: hover) { .chan li a:hover { color: #fff; text-decoration-color: currentColor; } }
+.chan__canh { position: relative; width: min(100% - 64px, 700px); margin-top: 36px; } /* điện thoại: chừa bên phải cho hai nút nổi */
+.chan__canh a { display: block; }
+.chan__canh a img { width: 100%; }
+.chan__vat { --xoay: 0deg; position: absolute; height: auto; rotate: var(--xoay); filter: drop-shadow(0 12px 16px rgba(20, 39, 92, .28)); pointer-events: none; transition: transform 1.4s cubic-bezier(.16, 1, .3, 1), opacity .5s; animation: troi 5s ease-in-out infinite alternate; }
+.chan__vat--ngoai { --xoay: -6deg; top: -26%; right: 2%; width: 23%; transition-delay: .24s; }
+.chan__vat--router { --xoay: 14deg; top: -26%; left: 41%; width: 11%; animation-duration: 6.5s; }
+.chan__vat--trong { --xoay: -12deg; bottom: -13%; left: 62%; width: 11%; transition-delay: .12s; animation-duration: 5.8s; animation-direction: alternate-reverse; }
+/* js/chung.js gắn .chan__canh--cho khi chưa cuộn tới đáy: ba ảnh nằm chờ phía dưới, tới nơi mới lướt lên */
+.chan__canh--cho .chan__vat { transform: translateY(480px); opacity: 0; transition-duration: .3s; transition-delay: 0s; }
+@keyframes troi { from { translate: -6% -10%; rotate: calc(var(--xoay) - 5deg); } to { translate: 7% 11%; rotate: calc(var(--xoay) + 9deg); } } /* tính theo cỡ ảnh, nên điện thoại trôi ít hơn máy tính */
+@media (prefers-reduced-motion: reduce) { .chan__vat { animation: none; transition: none; } .chan__canh--cho .chan__vat { transform: none; } }
+@media (hover: hover) { .chan li a:hover { text-decoration: underline; text-underline-offset: 4px; } }
 @media (min-width: 900px) {
-  .chan { margin-top: 32px; padding-block: 48px 36px; }
-  .chan .khung { gap: 36px; }
-  .chan__dau { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 4px 40px; }
-  .chan__dau .logo { margin: 0 0 4px; }
-  .chan__dau p { grid-row: 2; }
-  .chan__nut { grid-area: 1 / 2 / 3 / 3; margin: 0; }
-  .chan__cot { grid-template-columns: 1fr 1.05fr 1.15fr 1.5fr; gap: 40px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, .16); }
+  .chan { margin-top: 32px; padding-block: 110px 24px; }
+  .chan .khung { gap: 48px; }
+  .chan__moi { padding-bottom: 72px; }
+  .chan__cot { grid-template-columns: 1fr 1fr 1fr 1.5fr; gap: 40px; }
   .chan__cot > div:nth-child(n + 3) { grid-column: auto; }
-  .chan__vp ul { grid-template-columns: repeat(3, 1fr); gap: 16px; }
-  .chan__luat { display: grid; grid-template-columns: 1fr 1.3fr; gap: 40px; padding-right: clamp(0px, calc(86px - (100vw - var(--khung)) / 2), 58px); }
-  .chan__luat p + p { margin: 0; }
+  .chan__canh { width: min(54vw, 700px); margin: 8px auto 0; }
+  .chan__vat--ngoai { top: -12%; right: -32%; width: 30%; }
+  .chan__vat--router { top: 12%; left: -23%; width: 17%; }
+  .chan__vat--trong { bottom: -4%; left: 63%; width: 9%; }
 }
 
 /* Hai nút nổi: Zalo và gọi điện */
