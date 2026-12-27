@@ -1,0 +1,93 @@
+# Tự đưa web lên fptnetwork.vn sau mỗi lần Push.
+name: Đưa lên fptnetwork.vn
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      chay_thu:
+        description: Chỉ chạy thử (liệt kê tệp, không chép gì lên web)
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+# Hai lần Push sát nhau thì làm lần lượt, không chép chồng lên nhau.
+concurrency:
+  group: dua-len-web
+  cancel-in-progress: false
+
+jobs:
+  kiem-tra:
+    name: Kiểm tra web
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Đóng gói và kiểm tra liên kết, ảnh
+        shell: pwsh
+        run: ./cong-cu/dong-goi.ps1 -Ra "$env:RUNNER_TEMP/web"
+
+  dua-len:
+    name: Chép lên hosting
+    needs: kiem-tra
+    # Khi Push: chỉ chạy nếu đã đặt biến TU_DONG = co. Bấm Run workflow: luôn chạy.
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || vars.TU_DONG == 'co')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    # Tài khoản FTP nằm ở Settings, Secrets and variables, Actions: FTP_SERVER, FTP_USERNAME, FTP_PASSWORD.
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Đóng gói
+        shell: pwsh
+        run: |
+          ./cong-cu/dong-goi.ps1 -Ra "$env:GITHUB_WORKSPACE/_dang"
+          New-Item -ItemType Directory _trang | Out-Null
+          Move-Item _dang/*.html _trang/
+          # Ghi mã lần cập nhật để bước cuối biết web thật đã là bản mới chưa.
+          Set-Content _trang/phien-ban.txt $env:GITHUB_SHA -NoNewline
+      # Chỉ chép tệp đã đổi, chỉ xóa tệp do chính nó từng chép. Tệp khác trên hosting được giữ nguyên.
+      # Giao diện và ảnh lên trước, trang lên sau, để khách không gặp trang mới mà thiếu giao diện mới.
+      # Đừng đổi hai state-name: đổi thì lần sau phải chép lại toàn bộ.
+      - name: Chép giao diện và ảnh
+        uses: SamKirkland/FTP-Deploy-Action@110f9186c050f71550953127052e77650219c287 # v4.4.0
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          security: strict
+          local-dir: ./_dang/
+          server-dir: ./
+          state-name: .ftp-deploy-tep.json
+          timeout: 60000
+          dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.chay_thu }}
+      - name: Chép các trang
+        uses: SamKirkland/FTP-Deploy-Action@110f9186c050f71550953127052e77650219c287 # v4.4.0
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          security: strict
+          local-dir: ./_trang/
+          server-dir: ./
+          state-name: .ftp-deploy-trang.json
+          timeout: 60000
+          dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.chay_thu }}
+      - name: Xem web thật đã là bản mới chưa
+        if: github.event_name == 'push' || !inputs.chay_thu
+        run: |
+          for lan in 1 2 3 4 5 6; do
+            ban=$(curl -sSf -m 20 "https://fptnetwork.vn/phien-ban.txt?lan=$GITHUB_RUN_ID-$lan" || true)
+            if [ "$ban" = "$GITHUB_SHA" ]; then echo "Web thật đã cập nhật."; exit 0; fi
+            sleep 10
+          done
+          echo "::error::Đã chép xong nhưng fptnetwork.vn chưa trả về bản mới. Kiểm tra thư mục của tài khoản FTP hoặc bộ nhớ tạm của hosting."
+          exit 1
