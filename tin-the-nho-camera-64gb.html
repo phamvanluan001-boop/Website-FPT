@@ -9,8 +9,10 @@
 <meta name="robots" content="max-image-preview:large">
 <link rel="icon" href="assets/bieu-tuong-fpt.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/bieu-tuong-fpt-180.png">
+<script src="js/nen-toi.js"></script>
 <link rel="stylesheet" href="css/trang.css">
 <link rel="stylesheet" href="css/tin-tuc.css">
+<link rel="stylesheet" href="css/hieu-ung.css">
 <script src="js/goi-cuoc.js" defer></script>
 <script src="js/chung.js" defer></script>
 <script src="js/do-luong.js" defer></script>
@@ -33,6 +35,7 @@
   <symbol id="h-goi" viewBox="0 0 24 24"><path d="M6.5 3h3l1.5 5-2 1.5a12 12 0 0 0 5.5 5.5l1.5-2 5 1.5v3a2.5 2.5 0 0 1-2.7 2.5A17 17 0 0 1 4 5.7 2.5 2.5 0 0 1 6.5 3z"/></symbol>
   <symbol id="h-hoa-don" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></symbol>
   <symbol id="h-khien" viewBox="0 0 24 24"><path d="M12 3l7.5 2.5V12c0 4.5-3.2 7.6-7.5 9-4.3-1.4-7.5-4.5-7.5-9V5.5zM8.5 12l2.5 2.5 4.5-5"/></symbol>
+  <symbol id="h-mat-troi" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
   <symbol id="h-may-chu" viewBox="0 0 24 24"><path d="M4 5h16v5H4zM4 14h16v5H4zM7.5 7.5h.01M7.5 16.5h.01M12 7.5h5M12 16.5h5"/></symbol>
   <symbol id="h-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
   <symbol id="h-nguoi" viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20a7 7 0 0 1 14 0"/></symbol>
@@ -72,6 +75,7 @@
       <a href="index.html#combo">Gói cước</a><a href="index.html#km">Ưu đãi</a><a href="index.html#tim-hieu">Cẩm nang</a><a href="index.html#hoi-dap">Hỏi đáp</a><a href="tin-tuc.html">Tin tức</a>
     </nav>
     <label class="vung-tren"><svg class="bt" aria-hidden="true"><use href="#h-vi-tri"/></svg><select data-chon-vung aria-label="Khu vực xem giá"></select><svg class="bt" aria-hidden="true"><use href="#h-xuong"/></svg></label>
+    <button class="doi-mau" type="button" data-doi-mau aria-label="Nền tối" aria-pressed="false"><svg class="bt mat-trang" aria-hidden="true"><use href="#h-trang"/></svg><svg class="bt mat-troi" aria-hidden="true"><use href="#h-mat-troi"/></svg></button>
     <button class="nut chi-may-tinh" type="button" data-mo="#hop-dang-ky" data-nguon="thanh-tren">Đăng ký ngay</button>
     <details class="menu-dt">
       <summary aria-label="Mở menu"><svg class="bt" aria-hidden="true"><use href="#h-menu"/></svg></summary>
@@ -84,9 +88,11 @@
   </div>
 </header>
 
-<main id="noi-dung" class="khung">
-<nav class="duong-dan" aria-label="Đường dẫn"><ol><li><a href="index.html">Trang chủ</a></li><li><a href="tin-tuc.html">Tin tức</a></li><li><a href="tin-tuc.html#camera">Camera</a></li></ol></nav>
+<main id="noi-dung">
+<nav class="duong-dan" aria-label="Đường dẫn"><ol class="khung"><li><a href="index.html">Trang chủ</a></li><li><a href="tin-tuc.html">Tin tức</a></li><li><a href="tin-tuc.html#camera">Camera</a></li></ol></nav>
+<nav class="nhom-tin" aria-label="Nhóm bài"><ul class="khung"><li><a href="tin-tuc.html">Tất cả</a></li><li><a href="tin-tuc.html#chon-goi">Chọn gói</a></li><li><a href="tin-tuc.html#dang-ky">Đăng ký</a></li><li><a href="tin-tuc.html#wifi">WiFi và Internet</a></li><li><a href="tin-tuc.html#truyen-hinh">Truyền hình</a></li><li><a href="tin-tuc.html#camera" aria-current="true">Camera</a></li><li><a href="tin-tuc.html#tin-fpt">Tin FPT</a></li></ul></nav>
 
+<div class="khung">
 <div class="bai">
 <article class="bang bai-viet">
 <p class="bai-viet__muc"><a href="tin-tuc.html#camera">Camera</a> · 26/10/2026</p>
@@ -152,13 +158,14 @@
 
 <section class="bang" aria-labelledby="t-lien-quan">
 <div class="dau-khoi"><h2 class="tieu-de" id="t-lien-quan">Đọc tiếp</h2><a class="xem-them" href="tin-tuc.html">Xem tất cả bài</a></div>
-<div class="luoi-tin">
-<a class="tin-nho" href="tin-camera-bao-nhieu-mp.html"><img src="bai-viet/camera-bao-nhieu-mp/anh-nho.webp" width="480" height="270" alt="" loading="lazy"><div><h3>Camera bao nhiêu MP là đủ nét cho nhà mình?</h3><small>23/10/2026</small></div></a>
-<a class="tin-nho" href="tin-goi-an-tam-fpt-camera.html"><img src="bai-viet/goi-an-tam-fpt-camera/anh-nho.webp" width="480" height="270" alt="" loading="lazy"><div><h3>Gói An Tâm của FPT Camera có gì mới?</h3><small>06/08/2026</small></div></a>
-<a class="tin-nho" href="tin-luu-video-camera-len-cloud.html"><img src="bai-viet/luu-video-camera-len-cloud/anh-nho.webp" width="480" height="270" alt="" loading="lazy"><div><h3>Lưu video camera lên Cloud khác thẻ nhớ thế nào?</h3><small>25/06/2026</small></div></a>
-<a class="tin-nho" href="tin-camera-xoay-hay-co-dinh.html"><img src="bai-viet/camera-xoay-hay-co-dinh/anh-nho.webp" width="480" height="270" alt="" loading="lazy"><div><h3>Nên chọn camera xoay hay camera cố định?</h3><small>10/03/2025</small></div></a>
+<div class="luoi-tin luoi-tin--4">
+<a class="tin-the" href="tin-camera-bao-nhieu-mp.html" data-nhom="camera"><span class="tin-anh"><img src="bai-viet/camera-bao-nhieu-mp/anh-nho.webp" width="480" height="270" alt="" loading="lazy"></span><div class="tin-the__chu"><span class="tin-the__nhom">Camera</span><h3>Camera bao nhiêu MP là đủ nét cho nhà mình?</h3><span class="tin-the__cuoi"><time datetime="2026-10-23">23/10/2026</time><span class="tin-the__doc">Đọc bài</span></span></div></a>
+<a class="tin-the" href="tin-goi-an-tam-fpt-camera.html" data-nhom="camera"><span class="tin-anh"><img src="bai-viet/goi-an-tam-fpt-camera/anh-nho.webp" width="480" height="270" alt="" loading="lazy"></span><div class="tin-the__chu"><span class="tin-the__nhom">Camera</span><h3>Gói An Tâm của FPT Camera có gì mới?</h3><span class="tin-the__cuoi"><time datetime="2026-08-06">06/08/2026</time><span class="tin-the__doc">Đọc bài</span></span></div></a>
+<a class="tin-the" href="tin-luu-video-camera-len-cloud.html" data-nhom="camera"><span class="tin-anh"><img src="bai-viet/luu-video-camera-len-cloud/anh-nho.webp" width="480" height="270" alt="" loading="lazy"></span><div class="tin-the__chu"><span class="tin-the__nhom">Camera</span><h3>Lưu video camera lên Cloud khác thẻ nhớ thế nào?</h3><span class="tin-the__cuoi"><time datetime="2026-06-25">25/06/2026</time><span class="tin-the__doc">Đọc bài</span></span></div></a>
+<a class="tin-the" href="tin-camera-xoay-hay-co-dinh.html" data-nhom="camera"><span class="tin-anh"><img src="bai-viet/camera-xoay-hay-co-dinh/anh-nho.webp" width="480" height="270" alt="" loading="lazy"></span><div class="tin-the__chu"><span class="tin-the__nhom">Camera</span><h3>Nên chọn camera xoay hay camera cố định?</h3><span class="tin-the__cuoi"><time datetime="2025-03-10">10/03/2025</time><span class="tin-the__doc">Đọc bài</span></span></div></a>
 </div>
 </section>
+</div>
 </main>
 
 <footer class="chan" data-vi-tri="chan-trang">
@@ -197,10 +204,10 @@
     </div>
 
     <div class="chan__canh">
-      <a href="index.html"><img src="assets/logo-ftel.svg" width="1280" height="423" alt="FPT Telecom, về trang chủ" loading="lazy"></a>
-      <img class="chan__vat chan__vat--ngoai" src="assets/anh/noi-camera-ngoai-troi.webp" width="415" height="401" alt="" loading="lazy">
-      <img class="chan__vat chan__vat--router" src="assets/anh/noi-router.webp" width="152" height="231" alt="" loading="lazy">
-      <img class="chan__vat chan__vat--trong" src="assets/anh/noi-camera-trong-nha.webp" width="269" height="432" alt="" loading="lazy">
+      <a class="chan__logo" href="index.html"><img src="assets/logo-ftel.svg" width="1280" height="423" alt="FPT Telecom, về trang chủ" loading="lazy"></a>
+      <div class="chan__vat chan__vat--router"><img src="assets/anh/noi-router.webp" width="152" height="231" alt="" loading="lazy"></div>
+      <div class="chan__vat chan__vat--trong"><img src="assets/anh/noi-camera-trong-nha.webp" width="269" height="432" alt="" loading="lazy"></div>
+      <div class="chan__vat chan__vat--ngoai"><img src="assets/anh/noi-camera-ngoai-troi.webp" width="415" height="401" alt="" loading="lazy"></div>
     </div>
   </div>
 </footer>

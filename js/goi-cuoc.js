@@ -60,5 +60,16 @@ window.KHU_VUC = [
   ['tuyen-quang', 'Tuyên Quang (Hà Giang cũ)'], ['vinh-long', 'Vĩnh Long (Bến Tre, Trà Vinh cũ)']
 ];
 
+// Tên khách hay gõ khi tìm khu vực mà không có trong tên ở trên: thành phố thuộc tỉnh, tên gọi quen.
+window.TEN_KHAC = {
+  'ha-noi-noi-thanh': ['HN'], 'ha-noi-ngoai-thanh': ['HN'],
+  'tp-hcm-noi-thanh': ['Sài Gòn', 'Hồ Chí Minh', 'SG'], 'tp-hcm-ngoai-thanh': ['Sài Gòn', 'Hồ Chí Minh', 'SG'],
+  'binh-duong': ['Thủ Dầu Một', 'Dĩ An', 'Thuận An'], 'an-giang': ['Long Xuyên', 'Rạch Giá', 'Phú Quốc'], 'da-nang': ['Hội An', 'Tam Kỳ'],
+  'dak-lak': ['Buôn Ma Thuột', 'Tuy Hòa'], 'dong-nai': ['Biên Hòa', 'Long Khánh'], 'dong-thap': ['Mỹ Tho', 'Cao Lãnh', 'Sa Đéc'],
+  'gia-lai': ['Pleiku', 'Quy Nhơn'], 'hue': ['Thừa Thiên Huế'], 'khanh-hoa': ['Nha Trang', 'Cam Ranh', 'Phan Rang'],
+  'lam-dong': ['Đà Lạt', 'Bảo Lộc', 'Phan Thiết', 'Gia Nghĩa'], 'lao-cai': ['Sa Pa'], 'nghe-an': ['Vinh'], 'phu-tho': ['Việt Trì', 'Vĩnh Yên'],
+  'quang-ninh': ['Hạ Long', 'Móng Cái', 'Cẩm Phả'], 'quang-tri': ['Đông Hà', 'Đồng Hới'], 'tay-ninh': ['Tân An']
+};
+
 // Ưu đãi cho các gói combo. Qua ngày "den" thì mọi chỗ nhắc ưu đãi tự ẩn, chữ ngày trên trang cũng lấy từ đây.
 window.UU_DAI = { giam: 0.3, den: '2027-01-31' };

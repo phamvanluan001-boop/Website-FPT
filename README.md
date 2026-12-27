@@ -12,8 +12,12 @@ Bản xem thử: https://phamvanluan001-boop.github.io/Website-FPT/. Mỗi lần
 | Chữ trên trang chủ, thẻ gói, cẩm nang, câu hỏi thường gặp | `index.html` |
 | Đầu trang, chân trang, số điện thoại, nút Zalo và gọi, thanh dưới điện thoại | `index.html`, rồi chạy `tao-bai-viet.cmd` và để trống tiêu đề. Công cụ chép sang mọi trang khác |
 | Bài viết | Thư mục `bai-viet`, đọc `bai-viet/HUONG-DAN.txt`. Đừng sửa tệp `tin-*.html`, lần chạy sau sẽ ghi đè |
-| Màu, cỡ chữ chung | `css/trang.css`, các biến ở đầu tệp |
-| Kiểu dáng riêng trang chủ, riêng bài viết | `css/trang-chu.css`, `css/tin-tuc.css` |
+| Màu, cỡ chữ chung | `css/trang.css`. Đầu tệp có hai bảng màu: `:root` là nền sáng, `:root[data-mau="toi"]` là nền tối. Đổi màu nào thì xem cả hai nền |
+| Kiểu dáng riêng trang chủ, riêng tin tức và bài viết | `css/trang-chu.css` (màu chỉ trang chủ dùng nằm ở đầu tệp), `css/tin-tuc.css` |
+| Banner đầu trang chủ (ba mảnh nghiêng) | Chữ, giá, ảnh: mục `Banner` trong `index.html`. Màu, cỡ ảnh: mục `Banner` trong `css/trang-chu.css` |
+| Hiệu ứng khi rê chuột và khi bấm nút, thẻ | `css/hieu-ung.css`, các biến ở đầu tệp |
+| Nút đổi nền sáng, nền tối | `js/nen-toi.js` |
+| Trang tin tức: lọc theo nhóm, số bài hiện lúc đầu | `js/tin-tuc.js` |
 | Nơi nhận đơn | Đầu tệp `js/form-dang-ky.js` |
 | Mã đo lường | Đầu tệp `js/do-luong.js` |
 | Cách gợi ý gói theo 4 câu | Hàm `chonGoi` trong `js/chung.js` |

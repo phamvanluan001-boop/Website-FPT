@@ -7,7 +7,9 @@
 <meta name="description" content="Trang thu thông tin gì khi bạn đăng ký tư vấn, ai nhận, lưu bao lâu và cách yêu cầu xóa.">
 <link rel="icon" href="assets/bieu-tuong-fpt.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/bieu-tuong-fpt-180.png">
+<script src="js/nen-toi.js"></script>
 <link rel="stylesheet" href="css/trang.css">
+<link rel="stylesheet" href="css/hieu-ung.css">
 <script src="js/goi-cuoc.js" defer></script>
 <script src="js/chung.js" defer></script>
 <script src="js/do-luong.js" defer></script>
@@ -32,6 +34,7 @@
   <symbol id="h-goi" viewBox="0 0 24 24"><path d="M6.5 3h3l1.5 5-2 1.5a12 12 0 0 0 5.5 5.5l1.5-2 5 1.5v3a2.5 2.5 0 0 1-2.7 2.5A17 17 0 0 1 4 5.7 2.5 2.5 0 0 1 6.5 3z"/></symbol>
   <symbol id="h-hoa-don" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></symbol>
   <symbol id="h-khien" viewBox="0 0 24 24"><path d="M12 3l7.5 2.5V12c0 4.5-3.2 7.6-7.5 9-4.3-1.4-7.5-4.5-7.5-9V5.5zM8.5 12l2.5 2.5 4.5-5"/></symbol>
+  <symbol id="h-mat-troi" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
   <symbol id="h-may-chu" viewBox="0 0 24 24"><path d="M4 5h16v5H4zM4 14h16v5H4zM7.5 7.5h.01M7.5 16.5h.01M12 7.5h5M12 16.5h5"/></symbol>
   <symbol id="h-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
   <symbol id="h-nguoi" viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20a7 7 0 0 1 14 0"/></symbol>
@@ -71,6 +74,7 @@
       <a href="index.html#combo">Gói cước</a><a href="index.html#km">Ưu đãi</a><a href="index.html#tim-hieu">Cẩm nang</a><a href="index.html#hoi-dap">Hỏi đáp</a><a href="tin-tuc.html">Tin tức</a>
     </nav>
     <label class="vung-tren"><svg class="bt" aria-hidden="true"><use href="#h-vi-tri"/></svg><select data-chon-vung aria-label="Khu vực xem giá"></select><svg class="bt" aria-hidden="true"><use href="#h-xuong"/></svg></label>
+    <button class="doi-mau" type="button" data-doi-mau aria-label="Nền tối" aria-pressed="false"><svg class="bt mat-trang" aria-hidden="true"><use href="#h-trang"/></svg><svg class="bt mat-troi" aria-hidden="true"><use href="#h-mat-troi"/></svg></button>
     <button class="nut chi-may-tinh" type="button" data-mo="#hop-dang-ky" data-nguon="thanh-tren">Đăng ký ngay</button>
     <details class="menu-dt">
       <summary aria-label="Mở menu"><svg class="bt" aria-hidden="true"><use href="#h-menu"/></svg></summary>
@@ -106,7 +110,8 @@
     <h2>Quyền của bạn</h2>
     <p>Bạn có thể yêu cầu xem, sửa, xóa thông tin hoặc ngừng liên hệ bất cứ lúc nào qua số <a href="tel:0386655386">0386 655 386</a> hoặc email <a href="mailto:linhdd28@fpt.com">linhdd28@fpt.com</a>.</p>
     <h2>Lưu trên máy của bạn</h2>
-    <p>Trang nhớ khu vực bạn chọn và nguồn quảng cáo trong thẻ trình duyệt đang mở. Đóng thẻ là mất. Hiện trang chưa dùng công cụ đo lường hay cookie quảng cáo.</p>
+    <p>Trang nhớ khu vực bạn chọn và nguồn quảng cáo trong thẻ trình duyệt đang mở. Đóng thẻ là mất. Nếu bạn bấm nút đổi nền sáng, nền tối, trang nhớ lựa chọn đó tới khi bạn xóa dữ liệu trình duyệt.</p>
+    <p>Hiện trang chưa dùng công cụ đo lường hay cookie quảng cáo.</p>
   </article>
 </main>
 
@@ -147,10 +152,10 @@
     </div>
 
     <div class="chan__canh">
-      <a href="index.html"><img src="assets/logo-ftel.svg" width="1280" height="423" alt="FPT Telecom, về trang chủ" loading="lazy"></a>
-      <img class="chan__vat chan__vat--ngoai" src="assets/anh/noi-camera-ngoai-troi.webp" width="415" height="401" alt="" loading="lazy">
-      <img class="chan__vat chan__vat--router" src="assets/anh/noi-router.webp" width="152" height="231" alt="" loading="lazy">
-      <img class="chan__vat chan__vat--trong" src="assets/anh/noi-camera-trong-nha.webp" width="269" height="432" alt="" loading="lazy">
+      <a class="chan__logo" href="index.html"><img src="assets/logo-ftel.svg" width="1280" height="423" alt="FPT Telecom, về trang chủ" loading="lazy"></a>
+      <div class="chan__vat chan__vat--router"><img src="assets/anh/noi-router.webp" width="152" height="231" alt="" loading="lazy"></div>
+      <div class="chan__vat chan__vat--trong"><img src="assets/anh/noi-camera-trong-nha.webp" width="269" height="432" alt="" loading="lazy"></div>
+      <div class="chan__vat chan__vat--ngoai"><img src="assets/anh/noi-camera-ngoai-troi.webp" width="415" height="401" alt="" loading="lazy"></div>
     </div>
   </div>
 </footer>

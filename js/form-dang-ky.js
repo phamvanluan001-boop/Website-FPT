@@ -107,7 +107,7 @@ window.SITE_FORMS = Object.assign({
   };
 
   // Chỉ lấy chữ của nhãn, không lấy chữ của các lựa chọn nằm bên trong nhãn.
-  const labelText = field => [...(field.labels?.[0]?.childNodes || [])].filter(node => node.nodeType === 3 || !node.querySelector?.('input,select,textarea') && !/^(INPUT|SELECT|TEXTAREA)$/.test(node.nodeName)).map(node => node.textContent).join(' ').replace(/\s+/g, ' ').trim();
+  const labelText = field => [...(field.labels?.[0]?.childNodes || [])].filter(node => node.nodeType === 3 || !node.querySelector?.('input,select,textarea') && !/^(INPUT|SELECT|TEXTAREA|BUTTON)$/.test(node.nodeName)).map(node => node.textContent).join(' ').replace(/\s+/g, ' ').trim();
 
   function readForm(form) {
     const lead = { source: form.dataset.guiDon || form.id || 'form', extra: {} };

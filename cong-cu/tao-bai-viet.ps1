@@ -204,10 +204,27 @@ function Doc-Bai($ThuMuc) {
 
 function Ngay-Dep([string]$Ngay) { if ($Ngay) { ($Ngay -split '-')[2, 1, 0] -join '/' } else { '' } }
 # Bài có ngày hết hạn thì thẻ của nó tự ẩn sau ngày đó (js/chung.js đọc data-uu-dai)
-function The-Nho($b, [string]$H = 'h3') {
-  $han = if ($b.hetHan) { " data-uu-dai=`"$($b.hetHan)`"" } else { '' }
-  $anh = if ($b.anhNho) { "<img src=`"bai-viet/$($b.ma)/$($b.anhNho)`" width=`"480`" height=`"270`" alt=`"`" loading=`"lazy`">" } else { '<span></span>' }
-  "<a class=`"tin-nho`" href=`"$($b.tep)`"$han>$anh<div><$H>$(Ma-Html $b.tieuDe)</$H><small>$(Ngay-Dep $b.ngay)</small></div></a>"
+function Han($b) { if ($b.hetHan) { " data-uu-dai=`"$($b.hetHan)`"" } else { '' } }
+function Anh-Nho($b) { '<span class="tin-anh">' + $(if ($b.anhNho) { "<img src=`"bai-viet/$($b.ma)/$($b.anhNho)`" width=`"480`" height=`"270`" alt=`"`" loading=`"lazy`">" }) + '</span>' }
+# Dòng tin ở trang chủ: ảnh nhỏ bên trái
+function The-Nho($b) { "<a class=`"tin-nho`" href=`"$($b.tep)`"$(Han $b)>$(Anh-Nho $b)<div><h3>$(Ma-Html $b.tieuDe)</h3><small>$(Ngay-Dep $b.ngay)</small></div></a>" }
+# Thẻ bài ở trang tin tức và mục "Đọc tiếp". $Lon: bài mới nhất, ảnh lớn kèm đoạn mở đầu. $An: chờ khách bấm "Xem thêm bài".
+function The-Tin($b, [string]$H = 'h3', [switch]$Lon, [switch]$An) {
+  $anh = if ($Lon -and $b.anh) { '<span class="tin-anh">' + (The-Anh $b.ma $b.anh '' ' fetchpriority="high"') + '</span>' } else { Anh-Nho $b }
+  $lop = if ($Lon) { 'tin-the tin-the--lon' } else { 'tin-the' }
+  $moDau = if ($Lon) { '<p>' + (Ma-Html $b.moTa) + '</p>' } else { '' }
+  $thuoc = (Han $b) + $(if ($An) { ' hidden' })
+  "<a class=`"$lop`" href=`"$($b.tep)`" data-nhom=`"$($b.nhom.ma)`"$thuoc>$anh<div class=`"tin-the__chu`"><span class=`"tin-the__nhom`">$($b.nhom.ten)</span><$H>$(Ma-Html $b.tieuDe)</$H>$moDau<span class=`"tin-the__cuoi`"><time datetime=`"$($b.ngay)`">$(Ngay-Dep $b.ngay)</time><span class=`"tin-the__doc`">Đọc bài</span></span></div></a>"
+}
+# Hàng nhóm bài dưới đầu trang. Ở tin-tuc.html ($Trang để trống) thì js/tin-tuc.js lọc tại chỗ, ở trang bài viết thì dẫn về tin-tuc.html.
+function Hang-Nhom([string]$Chon, [string]$Trang) {
+  $muc = foreach ($n in @(@{ ma = ''; ten = 'Tất cả'; loi = '' }) + $script:NhomCo) {
+    $dich = if ($n.ma) { "$Trang#$($n.ma)" } elseif ($Trang) { $Trang } else { '#tat-ca' }
+    $thuoc = if ($Trang) { '' } else { " data-nhom=`"$($n.ma)`" data-loi=`"$(Ma-Html $n.loi)`"" }
+    if ($n.ma -eq $Chon) { $thuoc += ' aria-current="true"' }
+    "<li><a href=`"$dich`"$thuoc>$($n.ten)</a></li>"
+  }
+  '<nav class="nhom-tin" aria-label="Nhóm bài"><ul class="khung">' + ($muc -join '') + '</ul></nav>'
 }
 function Thay-Khoi([string]$Chu, [string]$Ten, [string]$Moi, [string]$Tep) {
   $dau = "<!--$Ten-->"; $cuoi = "<!--/$Ten-->"; $i = $Chu.IndexOf($dau); $j = $Chu.IndexOf($cuoi)
@@ -232,6 +249,7 @@ function Cap-Nhat {
   })
   $bai = @($bai | Sort-Object @{ e = { $_.ngay }; Descending = $true }, @{ e = { $_.ma } }) # bài mới đứng đầu
   $hien = @($bai | Where-Object { -not $_.nhap })
+  $script:NhomCo = @($NHOM | Where-Object { $ma = $_.ma; @($hien | Where-Object { $_.nhom.ma -eq $ma }).Count }) # nhóm chưa có bài thì không hiện
 
   # ----- Từng bài -----
   $mau = Doc-Tep (Join-Path $PSScriptRoot 'mau-bai-viet.html')
@@ -253,7 +271,7 @@ function Cap-Nhat {
       NGUON = "$NhanDien bai-viet/$($b.ma)/noi-dung.txt. Đừng sửa tệp này: sửa noi-dung.txt rồi chạy tao-bai-viet.cmd."
       TIEU_DE_THE = (Ma-Html $b.tieuDe) + $(if ($b.tieuDe.Length -le 45) { " | $TenTrang" }) # Google cắt tiêu đề dài
       DAU_TRANG = $dau; DAU = $chung['DAU']; CUOI = $chung['CUOI']
-      TIEU_DE = Ma-Html $b.tieuDe; NHOM = $b.nhom.ten; MA_NHOM = $b.nhom.ma; NGAY = Ngay-Dep $b.ngay
+      TIEU_DE = Ma-Html $b.tieuDe; NHOM = $b.nhom.ten; MA_NHOM = $b.nhom.ma; NGAY = Ngay-Dep $b.ngay; HANG_NHOM = Hang-Nhom $b.nhom.ma 'tin-tuc.html'
       HET_HAN = $(if ($b.hetHan) { "<p class=`"meo`" data-het-uu-dai=`"$($b.hetHan)`" hidden><b>Chương trình trong bài đã kết thúc ngày $(Ngay-Dep $b.hetHan).</b> Hãy nhắn Zalo hoặc gọi để hỏi ưu đãi đang có.</p>`n" } else { '' })
       MO_DAU = Dinh-Dang $b.ma $b.moDau
       ANH = $(if ($b.anh) { '<figure>' + (The-Anh $b.ma $b.anh $(if ($b.chuAnh) { $b.chuAnh } else { $b.tieuDe }) ' fetchpriority="high"') + $(if ($b.chuAnh) { "<figcaption>$(Ma-Html $b.chuAnh)</figcaption>" }) + "</figure>`n" } else { '' })
@@ -265,31 +283,26 @@ function Cap-Nhat {
       GOI = ($b.goi | ForEach-Object { Dong-Goi $b.ma $_ '' 'canh-bai' }) -join "`n"
       TIEU_DE_GOI = $(if ($laCamera) { 'Camera hợp với bài này' } else { 'Gói hợp với bài này' })
       GHI_GOI = $(if ($laCamera) { 'Giá thiết bị, chưa gồm công tại nhà và gói lưu Cloud.' } else { 'Giá mỗi tháng tại <b data-ten-vung>Toàn quốc</b>, đã gồm VAT, chưa gồm phí hòa mạng.' })
-      LIEN_QUAN = ($lienQuan | ForEach-Object { The-Nho $_ }) -join "`n"
+      LIEN_QUAN = ($lienQuan | ForEach-Object { The-Tin $_ }) -join "`n"
     }
     $trang = [regex]::Replace($mau, '\{\{([A-Z_]+)\}\}', { param($m) $thay[$m.Groups[1].Value] })
     Ghi-NeuKhac (Join-Path $Goc $b.tep) $trang
   }
 
-  # ----- Trang tin tức: mỗi nhóm một khối, 8 bài đầu hiện sẵn -----
-  $co = @($NHOM | ForEach-Object { $n = $_; $ds = @($hien | Where-Object { $_.nhom.ma -eq $n.ma }); if ($ds.Count) { @{ nhom = $n; ds = $ds } } })
-  $khoi = foreach ($k in $co) {
-    $x = "<section class=`"bang`" id=`"$($k.nhom.ma)`" aria-labelledby=`"t-$($k.nhom.ma)`">`n<div class=`"dau-khoi`"><div><h2 class=`"tieu-de`" id=`"t-$($k.nhom.ma)`">$($k.nhom.ten)</h2><p class=`"phu-de`">$($k.nhom.loi)</p></div></div>`n<div class=`"luoi-tin`">`n" + (($k.ds | Select-Object -First 8 | ForEach-Object { The-Nho $_ }) -join "`n") + "`n</div>`n"
-    if ($k.ds.Count -gt 8) { $x += "<details class=`"them-tin`"><summary>Xem thêm $($k.ds.Count - 8) bài</summary><div class=`"luoi-tin`">`n" + (($k.ds | Select-Object -Skip 8 | ForEach-Object { The-Nho $_ }) -join "`n") + "`n</div></details>`n" }
-    $x + "</section>`n"
-  }
-  $chip = '<nav class="tin-nhom" aria-label="Nhóm bài">' + (($co | ForEach-Object { "<a href=`"@#$($_.nhom.ma)`">$($_.nhom.ten) <b>$($_.ds.Count)</b></a>" }) -join '') + '</nav>'
+  # ----- Trang tin tức: một lưới chung, bài mới đứng đầu. 13 bài đầu hiện sẵn (1 thẻ lớn, 12 thẻ nhỏ), khớp MOI_LAN trong js/tin-tuc.js -----
+  $the = for ($i = 0; $i -lt $hien.Count; $i++) { The-Tin $hien[$i] 'h2' -Lon:($i -eq 0) -An:($i -ge 13) }
+  $khoi = "<div class=`"luoi-tin`" data-luoi>`n" + ($the -join "`n") + "`n</div>"
   foreach ($t in 'tin-tuc.html', 'chinh-sach-bao-mat.html') {
     $tep = Join-Path $Goc $t; $trang = Doc-Tep $tep
     foreach ($k in 'DAU', 'CUOI') { $trang = Thay-Khoi $trang "DUNG-CHUNG:$k" $chung[$k] $t }
-    if ($t -eq 'tin-tuc.html') { $trang = Thay-Khoi $trang 'NHOM-BAI' $chip.Replace('@#', '#') $t; $trang = Thay-Khoi $trang 'DANH-SACH' ($khoi -join '') $t }
+    if ($t -eq 'tin-tuc.html') { $trang = Thay-Khoi $trang 'NHOM-BAI' (Hang-Nhom '' '') $t; $trang = Thay-Khoi $trang 'DANH-SACH' $khoi $t }
     Ghi-NeuKhac $tep $trang
   }
 
-  # ----- Khối tin ở trang chủ: bài mới có ảnh lớn, 5 bài kế tiếp, các nhóm -----
+  # ----- Khối tin ở trang chủ: bài mới có ảnh lớn, 5 bài kế tiếp -----
   if ($hien.Count) {
-    $m = $hien[0]; $han = if ($m.hetHan) { " data-uu-dai=`"$($m.hetHan)`"" } else { '' }
-    $tin = "<div class=`"tin-luoi`">`n<a class=`"tin-lon`" href=`"$($m.tep)`"$han>" + (The-Anh $m.ma $m.anh '' ' loading="lazy"') + "<h3>$(Ma-Html $m.tieuDe)</h3><p>$(Ma-Html $m.moTa)</p><small>$(Ngay-Dep $m.ngay)</small></a>`n<div class=`"tin-ds`">`n" + (($hien | Select-Object -Skip 1 -First 5 | ForEach-Object { The-Nho $_ }) -join "`n") + "`n</div>`n</div>`n" + $chip.Replace('@#', 'tin-tuc.html#')
+    $m = $hien[0]
+    $tin = "<div class=`"tin-luoi`">`n<a class=`"tin-lon`" href=`"$($m.tep)`"$(Han $m)><span class=`"tin-anh`">" + (The-Anh $m.ma $m.anh '' ' loading="lazy"') + "</span><h3>$(Ma-Html $m.tieuDe)</h3><p>$(Ma-Html $m.moTa)</p><small>$(Ngay-Dep $m.ngay)</small></a>`n<div class=`"tin-ds`">`n" + (($hien | Select-Object -Skip 1 -First 5 | ForEach-Object { The-Nho $_ }) -join "`n") + "`n</div>`n</div>"
     Ghi-NeuKhac (Join-Path $Goc 'index.html') (Thay-Khoi $chu 'TIN-MOI' $tin 'index.html')
   }
 
@@ -310,7 +323,7 @@ function Cap-Nhat {
   }
 
   Write-Host "`nCó $($bai.Count) bài. Sáu bài đầu hiện ở trang chủ."
-  foreach ($k in $co) { Write-Host "`n$($k.nhom.ten) ($($k.ds.Count))"; foreach ($b in $k.ds) { Write-Host "  $(Ngay-Dep $b.ngay)  $($b.tieuDe)" } }
+  foreach ($n in $script:NhomCo) { $ds = @($hien | Where-Object { $_.nhom.ma -eq $n.ma }); Write-Host "`n$($n.ten) ($($ds.Count))"; foreach ($b in $ds) { Write-Host "  $(Ngay-Dep $b.ngay)  $($b.tieuDe)" } }
   foreach ($b in @($bai | Where-Object { $_.nhap })) { Write-Host "  [ẩn] $($b.tieuDe)" }
   # Chỉ báo, không tự xóa.
   $ten = @($bai | ForEach-Object { $_.tep })

@@ -12,8 +12,10 @@
 <link rel="icon" href="assets/bieu-tuong-fpt.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/bieu-tuong-fpt-180.png">
 <link rel="preload" href="assets/phong/sf-pro-display-700.woff2" as="font" type="font/woff2" crossorigin>
+<script src="js/nen-toi.js"></script>
 <link rel="stylesheet" href="css/trang.css">
 <link rel="stylesheet" href="css/trang-chu.css">
+<link rel="stylesheet" href="css/hieu-ung.css">
 <script src="js/goi-cuoc.js" defer></script>
 <script src="js/chung.js" defer></script>
 <script src="js/trang-chu.js" defer></script>
@@ -38,6 +40,7 @@
   <symbol id="h-goi" viewBox="0 0 24 24"><path d="M6.5 3h3l1.5 5-2 1.5a12 12 0 0 0 5.5 5.5l1.5-2 5 1.5v3a2.5 2.5 0 0 1-2.7 2.5A17 17 0 0 1 4 5.7 2.5 2.5 0 0 1 6.5 3z"/></symbol>
   <symbol id="h-hoa-don" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></symbol>
   <symbol id="h-khien" viewBox="0 0 24 24"><path d="M12 3l7.5 2.5V12c0 4.5-3.2 7.6-7.5 9-4.3-1.4-7.5-4.5-7.5-9V5.5zM8.5 12l2.5 2.5 4.5-5"/></symbol>
+  <symbol id="h-mat-troi" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
   <symbol id="h-may-chu" viewBox="0 0 24 24"><path d="M4 5h16v5H4zM4 14h16v5H4zM7.5 7.5h.01M7.5 16.5h.01M12 7.5h5M12 16.5h5"/></symbol>
   <symbol id="h-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
   <symbol id="h-nguoi" viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20a7 7 0 0 1 14 0"/></symbol>
@@ -77,6 +80,7 @@
       <a href="#combo">Gói cước</a><a href="#km">Ưu đãi</a><a href="#tim-hieu">Cẩm nang</a><a href="#hoi-dap">Hỏi đáp</a><a href="tin-tuc.html">Tin tức</a>
     </nav>
     <label class="vung-tren"><svg class="bt" aria-hidden="true"><use href="#h-vi-tri"/></svg><select data-chon-vung aria-label="Khu vực xem giá"></select><svg class="bt" aria-hidden="true"><use href="#h-xuong"/></svg></label>
+    <button class="doi-mau" type="button" data-doi-mau aria-label="Nền tối" aria-pressed="false"><svg class="bt mat-trang" aria-hidden="true"><use href="#h-trang"/></svg><svg class="bt mat-troi" aria-hidden="true"><use href="#h-mat-troi"/></svg></button>
     <button class="nut chi-may-tinh" type="button" data-mo="#hop-dang-ky" data-nguon="thanh-tren">Đăng ký ngay</button>
     <details class="menu-dt">
       <summary aria-label="Mở menu"><svg class="bt" aria-hidden="true"><use href="#h-menu"/></svg></summary>
@@ -93,48 +97,46 @@
 <main id="noi-dung">
 <div class="khung">
 
-  <section class="bia toi" aria-label="Nổi bật">
-    <div class="bia__ray">
-      <div class="tam">
-        <div class="tam__chu">
-          <span class="tam__nhan">Combo Internet và truyền hình</span>
-          <h2 data-uu-dai>Giảm 30% cước 3 tháng đầu, hoặc nhận 30.000 FGold</h2>
-          <h2 data-het-uu-dai hidden>Internet kèm truyền hình FPT Play và Ngoại hạng Anh</h2>
-          <p class="tam__gia">Từ <strong data-gia-min="combo-giga combo-sky">220.000đ</strong>/tháng</p>
-          <p class="tam__dk">Đã gồm VAT, chưa gồm phí hòa mạng. <span data-uu-dai>Đăng ký đến hết <span data-ngay-uu-dai>31/01/2027</span>.</span></p>
-          <div class="tam__nut"><a class="nut nut--to nut--trang" href="#combo">Xem gói combo</a><button class="nut nut--to nut--vien" type="button" data-mo="#hop-dang-ky" data-nguon="dau-trang">Đăng ký tư vấn</button></div>
-        </div>
-        <div class="tam__hinh tam__hinh--nguoi" data-uu-dai>
-          <img src="assets/anh/uu-dai-30.webp" width="540" height="332" alt="Phiếu giảm 30% cước trong 3 tháng" fetchpriority="high">
-          <img src="assets/anh/uu-dai-fgold.webp" width="540" height="307" alt="Đồng điểm thưởng FGold">
-        </div>
-        <div class="tam__hinh tam__hinh--khung" data-het-uu-dai hidden><img src="assets/anh/combo-sky.webp" width="768" height="554" alt="Combo Sky V.VIP gồm Internet và truyền hình FPT Play" loading="lazy"></div>
+  <!-- Banner: ba mảnh nghiêng theo logo FPT, mỗi mảnh là một nhóm gói. Bấm mảnh nào thì chữ bên trái đổi theo (js/trang-chu.js) -->
+  <section class="bia" aria-label="Nổi bật">
+    <div class="bia__chu">
+      <div class="tam" id="tam-combo" role="tabpanel" aria-labelledby="manh-combo">
+        <h2 data-uu-dai>Giảm 30% cước 3 tháng đầu</h2>
+        <h2 data-het-uu-dai hidden>Internet kèm truyền hình FPT Play và Ngoại hạng Anh</h2>
+        <p class="tam__y" data-uu-dai>Hoặc nhận <b>30.000 FGold</b>, khi đăng ký mới combo Internet và truyền hình đến hết <span data-ngay-uu-dai>31/01/2027</span>.</p>
+        <p class="tam__y" data-het-uu-dai hidden>Tốc độ như gói Internet cùng tên, một hợp đồng cho cả hai.</p>
+        <p class="tam__gia">Combo từ <strong data-gia-min="combo-giga combo-sky">220.000đ</strong>/tháng</p>
+        <div class="tam__nut"><button class="nut nut--to" type="button" data-mo="#hop-dang-ky" data-nguon="dau-trang">Đăng ký tư vấn</button><a class="nut nut--to nut--phu" href="#combo">Xem gói combo</a></div>
+        <p class="tam__dk">Đã gồm VAT, chưa gồm phí hòa mạng.</p>
       </div>
-      <div class="tam">
-        <div class="tam__chu">
-          <span class="tam__nhan">WiFi 7</span>
-          <h2>SpeedX1: 1 Gbps cả tải xuống lẫn tải lên</h2>
-          <p class="tam__gia">Từ <strong data-gia-min="speedx1">350.000đ</strong>/tháng</p>
-          <p class="tam__dk">Nối được tối đa 100 thiết bị. Gói F1 kèm thêm bộ phát cho nhà nhiều tầng.</p>
-          <div class="tam__nut"><a class="nut nut--to nut--trang" href="#wifi7">Xem gói WiFi 7</a><button class="nut nut--to nut--vien" type="button" data-mo="#hop-dang-ky" data-nguon="dau-trang">Đăng ký tư vấn</button></div>
-        </div>
-        <div class="tam__hinh tam__hinh--khung"><img src="assets/anh/speedx1-f1-lon.webp" width="1250" height="902" alt="Modem và bộ phát WiFi 7 của gói SpeedX1 F1 trong phòng khách gia đình" loading="lazy"></div>
+      <div class="tam" id="tam-wifi7" role="tabpanel" aria-labelledby="manh-wifi7" inert>
+        <h2>WiFi 7, tải xuống và tải lên đều 1 Gbps</h2>
+        <p class="tam__y">Gói SpeedX1 nối được tối đa <b>100 thiết bị</b>. Gói F1 kèm thêm bộ phát cho nhà nhiều tầng.</p>
+        <p class="tam__gia">SpeedX1 từ <strong data-gia-min="speedx1">350.000đ</strong>/tháng</p>
+        <div class="tam__nut"><button class="nut nut--to" type="button" data-mo="#hop-dang-ky" data-nguon="dau-trang">Đăng ký tư vấn</button><a class="nut nut--to nut--phu" href="#wifi7">Xem gói WiFi 7</a></div>
+        <p class="tam__dk">Đã gồm VAT, chưa gồm phí hòa mạng.</p>
       </div>
-      <div class="tam">
-        <div class="tam__chu">
-          <span class="tam__nhan">Nhà 2 đến 3 tầng</span>
-          <h2>Tầng trên yếu sóng? Chọn gói có chữ F1</h2>
-          <p class="tam__gia">Từ <strong data-gia-min="giga-f1 sky-f1">205.000đ</strong>/tháng</p>
-          <p class="tam__dk">Kèm sẵn một bộ Mesh WiFi 6 để đặt ở tầng trên. Chưa gồm phí hòa mạng.</p>
-          <div class="tam__nut"><a class="nut nut--to nut--trang" href="#chon-theo-nha">Chọn theo căn nhà</a><button class="nut nut--to nut--vien" type="button" data-mo="#hop-goi-y">Giúp tôi chọn</button></div>
-        </div>
-        <div class="tam__hinh tam__hinh--nha"><svg viewBox="0 0 480 330" role="img" aria-label="Nhà 3 tầng, modem ở tầng 1 và một bộ Mesh ở tầng 2 gần cầu thang, sóng tới cả tầng 3"><rect class="nha-nen" width="480" height="330" rx="18"/><path class="nha-san" d="M110 62L252 18l142 44z"/><rect class="nha-tuong" x="128" y="62" width="248" height="246"/><svg x="128" y="226" width="248" height="82" viewBox="128 226 248 82"><circle class="vung" fill="url(#g-modem)" cx="172" cy="284" r="205"/></svg><svg x="128" y="144" width="248" height="82" viewBox="128 144 248 82"><circle class="vung" fill="url(#g-modem)" cx="172" cy="284" r="205" opacity="0.45"/></svg><svg x="128" y="144" width="248" height="82" viewBox="128 144 248 82"><circle class="vung" fill="url(#g-mesh)" cx="292" cy="200" r="205"/></svg><svg x="128" y="62" width="248" height="82" viewBox="128 62 248 82"><circle class="vung" fill="url(#g-mesh)" cx="292" cy="200" r="205" opacity="0.6"/></svg><svg x="128" y="226" width="248" height="82" viewBox="128 226 248 82"><circle class="vung" fill="url(#g-mesh)" cx="292" cy="200" r="205" opacity="0.45"/></svg><path class="nha-net" d="M316 226v-12.6666666666667h8v-12.6666666666667h8v-12.6666666666667h8v-12.6666666666667h8v-12.6666666666667h8v-12.6666666666667h8"/><path class="nha-net" d="M316 308v-12.6666666666667h8v-12.6666666666667h8v-12.6666666666667h8v-12.6666666666667h8v-12.6666666666667h8v-12.6666666666667h8"/><rect class="nha-do" x="142" y="206" width="106" height="20" rx="5"/><rect class="nha-san" x="147" y="196" width="28" height="13" rx="5"/><rect class="nha-do2" x="172" y="202" width="76" height="14" rx="5"/><rect class="nha-do" x="142" y="124" width="106" height="20" rx="5"/><rect class="nha-san" x="147" y="114" width="28" height="13" rx="5"/><rect class="nha-do2" x="172" y="120" width="76" height="14" rx="5"/><rect class="nha-san" x="262" y="100" width="82" height="5" rx="2"/><path class="nha-net" d="M269 105V144M337 105V144"/><path class="nha-net" d="M288 99h30M291 98v-18h24v18"/><rect class="nha-do" x="152" y="276" width="40" height="26" rx="4"/><g class="may may--modem"><path class="may__song" d="M165 246a10 10 0 0 1 14 0M160 241a17.5 17.5 0 0 1 24 0"/><rect x="163" y="251" width="18" height="25" rx="5"/><circle cx="172" cy="268" r="2.5"/></g><rect class="nha-do" x="200" y="278" width="92" height="24" rx="4"/><rect class="nha-toi" x="212" y="228" width="68" height="42" rx="4"/><rect class="nha-do" x="272" y="186" width="36" height="34" rx="4"/><g class="may may--mesh"><path class="may__song" d="M283 156a10 10 0 0 1 14 0M278 151a17.5 17.5 0 0 1 24 0"/><rect x="281" y="161" width="18" height="25" rx="5"/><circle cx="290" cy="178" r="2.5"/></g><rect class="nha-san" x="122" y="138" width="260" height="7"/><rect class="nha-san" x="122" y="220" width="260" height="7"/><rect class="nha-san" x="114" y="302" width="276" height="10" rx="3"/><text class="nha-chu" x="66" y="108" text-anchor="middle">Tầng 3</text><text class="nha-chu" x="66" y="190" text-anchor="middle">Tầng 2</text><text class="nha-chu" x="66" y="272" text-anchor="middle">Tầng 1</text><g class="the-ten the-ten--modem"><rect x="385" y="257" width="58" height="21" rx="10.5"/><text x="414" y="272" text-anchor="middle">Modem</text></g><g class="the-ten the-ten--mesh"><rect x="391" y="175" width="46" height="21" rx="10.5"/><text x="414" y="190" text-anchor="middle">Mesh</text></g></svg></div>
+      <div class="tam" id="tam-tang" role="tabpanel" aria-labelledby="manh-tang" inert>
+        <h2>Tầng trên yếu sóng? Chọn gói có chữ F1</h2>
+        <p class="tam__y">Gói F1 kèm sẵn <b>một bộ Mesh WiFi 6</b> để đặt ở tầng trên, hợp với nhà 2 đến 3 tầng.</p>
+        <p class="tam__gia">Gói F1 từ <strong data-gia-min="giga-f1 sky-f1">205.000đ</strong>/tháng</p>
+        <div class="tam__nut"><button class="nut nut--to" type="button" data-mo="#hop-goi-y">Giúp tôi chọn</button><a class="nut nut--to nut--phu" href="#chon-theo-nha">Chọn theo căn nhà</a></div>
+        <p class="tam__dk">Đã gồm VAT, chưa gồm phí hòa mạng.</p>
       </div>
     </div>
-    <div class="bia__nut">
-      <button type="button" data-tam="-1" aria-label="Tấm trước"><svg class="bt" aria-hidden="true"><use href="#h-trai"/></svg></button>
-      <span class="bia__cham" data-cham></span>
-      <button type="button" data-tam="1" aria-label="Tấm tiếp theo"><svg class="bt" aria-hidden="true"><use href="#h-phai"/></svg></button>
+    <div class="bia__canh" role="tablist" aria-label="Chọn nhóm gói">
+      <button class="manh manh--combo" type="button" role="tab" id="manh-combo" aria-controls="tam-combo" aria-selected="true" aria-label="Combo truyền hình">
+        <span class="manh__nen"></span><span class="manh__cat"><span class="manh__anh" data-uu-dai><img src="assets/anh/uu-dai-30.webp" width="540" height="332" alt="" fetchpriority="high"></span><span class="manh__anh manh__anh--day" data-het-uu-dai hidden><img src="assets/anh/combo-sky.webp" width="768" height="554" alt="" loading="lazy"></span></span>
+        <span class="manh__ten"><svg class="bt" aria-hidden="true"><use href="#h-tv"/></svg><b>Combo truyền hình</b></span>
+      </button>
+      <button class="manh manh--wifi7" type="button" role="tab" id="manh-wifi7" aria-controls="tam-wifi7" aria-selected="false" aria-label="WiFi 7" tabindex="-1">
+        <span class="manh__nen"></span><span class="manh__cat"><span class="manh__anh"><img src="assets/anh/bia-gia-dinh.webp" width="820" height="524" alt=""><img class="manh__may" src="assets/anh/bia-speedx1.webp" width="260" height="386" alt=""></span></span>
+        <span class="manh__ten"><svg class="bt" aria-hidden="true"><use href="#h-wifi7"/></svg><b>WiFi 7</b></span>
+      </button>
+      <button class="manh manh--tang" type="button" role="tab" id="manh-tang" aria-controls="tam-tang" aria-selected="false" aria-label="Nhà nhiều tầng" tabindex="-1">
+        <span class="manh__nen"></span><span class="manh__cat"><span class="manh__anh"><img src="assets/anh/bia-hai-nguoi.webp" width="760" height="636" alt=""><img class="manh__may" src="assets/anh/bia-modem-mesh.webp" width="460" height="401" alt=""></span></span>
+        <span class="manh__ten"><svg class="bt" aria-hidden="true"><use href="#h-ba-tang"/></svg><b>Nhà nhiều tầng</b></span>
+      </button>
     </div>
   </section>
 
@@ -434,9 +436,9 @@
   <section class="bang" id="km" aria-labelledby="t-km">
     <div class="dau-khoi"><div><h2 class="tieu-de" id="t-km">Ưu đãi khi đăng ký<span data-uu-dai> combo</span></h2><p class="phu-de" data-uu-dai>Áp dụng đến hết <span data-ngay-uu-dai>31/01/2027</span>. Mỗi hợp đồng chọn một trong hai<span data-uu-dai="2027-01-15"> phần đầu</span>.</p></div></div>
     <div class="uu-dai">
-      <article class="uu-dai__the uu-dai__the--vang" data-uu-dai><div><h3>Giảm 30% cước</h3><p>trong 3 tháng đầu. Combo Sky từ <span data-gia-cua="combo-sky">239.000đ</span> còn <span data-giam-cua="combo-sky">167.300đ</span> mỗi tháng.</p></div><img src="assets/anh/uu-dai-30.webp" width="540" height="332" alt="" loading="lazy"></article>
+      <article class="uu-dai__the uu-dai__the--vang" data-uu-dai><div><h3>Giảm 30% cước</h3><p>trong 3 tháng đầu. Combo Sky từ <span data-gia-cua="combo-sky">239.000đ</span> còn <span data-giam-cua="combo-sky">167.300đ</span> mỗi&nbsp;tháng.</p></div><img src="assets/anh/uu-dai-30.webp" width="540" height="332" alt="" loading="lazy"></article>
       <span class="uu-dai__hoac" data-uu-dai>hoặc</span>
-      <article class="uu-dai__the uu-dai__the--xanh" data-uu-dai><div><h3>30.000 điểm FGold</h3><p>để đổi quà trong ứng dụng Hi FPT.</p></div><img src="assets/anh/uu-dai-fgold.webp" width="540" height="307" alt="" loading="lazy"></article>
+      <article class="uu-dai__the uu-dai__the--xanh" data-uu-dai><div><h3>30.000 điểm FGold</h3><p>để đổi quà trong ứng dụng Hi&nbsp;FPT.</p></div><img src="assets/anh/uu-dai-fgold.webp" width="540" height="307" alt="" loading="lazy"></article>
       <article class="uu-dai__the uu-dai__the--cam" data-uu-dai="2027-01-15"><div><h3>Quay số trúng tivi 4K</h3><p>Samsung 55 inch, cho combo V.VIP đăng ký mới đến hết 15/01/2027.</p></div><img src="assets/anh/uu-dai-tv.webp" width="540" height="238" alt="" loading="lazy"></article>
     </div>
     <div class="tra-truoc"><svg class="bt" aria-hidden="true"><use href="#h-qua"/></svg><p><b>Trả trước 6 đến 12 tháng?</b> Bạn có thể được áp dụng tặng camera hoặc tháng cước. Mỗi khu vực một chính sách.</p><button class="nut nut--phu" type="button" data-mo="#hop-dang-ky" data-nguon="uu-dai">Hỏi ưu đãi nơi tôi ở</button></div>
@@ -1238,20 +1240,20 @@
   </section>
 
   <section class="bang tin-khoi" id="tin-tuc" aria-labelledby="t-tin">
-    <div class="dau-khoi"><div><h2 class="tieu-de" id="t-tin">Tin tức và hướng dẫn</h2><p class="phu-de">Viết lại từ các bài trên fpt.vn, có ghi nguồn và ngày đăng.</p></div><a class="nut nut--phu" href="tin-tuc.html">Xem tất cả bài</a></div>
+    <div class="dau-khoi"><div><h2 class="tieu-de" id="t-tin">Tin tức và hướng dẫn</h2><p class="phu-de">Thông tin hữu ích về Internet, truyền hình và dịch vụ FPT, bài viết lấy từ fpt.vn.</p></div></div>
 <!--TIN-MOI-->
 <div class="tin-luoi">
-<a class="tin-lon" href="tin-thue-gtgt-10-phan-tram-tu-2027.html"><img src="bai-viet/thue-gtgt-10-phan-tram-tu-2027/anh-chinh.jpg" width="1200" height="777" alt="" loading="lazy"><h3>Thuế GTGT về 10% từ 2027, cước Internet có đổi không?</h3><p>Từ 01/01/2027, những khoản đang tính thuế 8% trở lại mức 10%. Dịch vụ viễn thông vốn không nằm trong nhóm được giảm thuế, nên phần cước Internet ít có khả năng đổi vì lý do này. FPT Telecom chưa liệt kê khoản nào thay đổi.</p><small>26/12/2026</small></a>
+<a class="tin-lon" href="tin-thue-gtgt-10-phan-tram-tu-2027.html"><span class="tin-anh"><img src="bai-viet/thue-gtgt-10-phan-tram-tu-2027/anh-chinh.jpg" width="1200" height="777" alt="" loading="lazy"></span><h3>Thuế GTGT về 10% từ 2027, cước Internet có đổi không?</h3><p>Từ 01/01/2027, những khoản đang tính thuế 8% trở lại mức 10%. Dịch vụ viễn thông vốn không nằm trong nhóm được giảm thuế, nên phần cước Internet ít có khả năng đổi vì lý do này. FPT Telecom chưa liệt kê khoản nào thay đổi.</p><small>26/12/2026</small></a>
 <div class="tin-ds">
-<a class="tin-nho" href="tin-mang-wifi-cho-khach.html"><img src="bai-viet/mang-wifi-cho-khach/anh-nho.webp" width="480" height="270" alt="" loading="lazy"><div><h3>Mạng WiFi riêng cho khách để làm gì?</h3><small>24/12/2026</small></div></a>
-<a class="tin-nho" href="tin-mbps-va-mbs-khac-nhau.html"><img src="bai-viet/mbps-va-mbs-khac-nhau/anh-nho.webp" width="480" height="270" alt="" loading="lazy"><div><h3>Mbps và MB/s khác nhau thế nào?</h3><small>22/12/2026</small></div></a>
-<a class="tin-nho" href="tin-mang-pon-la-gi.html"><img src="bai-viet/mang-pon-la-gi/anh-nho.webp" width="480" height="270" alt="" loading="lazy"><div><h3>Mạng PON là gì, XGS-PON khác GPON ra sao?</h3><small>16/12/2026</small></div></a>
-<a class="tin-nho" href="tin-mesh-hay-bo-kich-song.html"><img src="bai-viet/mesh-hay-bo-kich-song/anh-nho.webp" width="480" height="270" alt="" loading="lazy"><div><h3>Nên mua Mesh hay bộ kích sóng WiFi?</h3><small>15/12/2026</small></div></a>
-<a class="tin-nho" href="tin-vietnam-pickleball-festival-2027.html"><img src="bai-viet/vietnam-pickleball-festival-2027/anh-nho.webp" width="480" height="270" alt="" loading="lazy"><div><h3>FPT Play phát sóng Vietnam Pickleball Festival 2027</h3><small>14/12/2026</small></div></a>
+<a class="tin-nho" href="tin-mang-wifi-cho-khach.html"><span class="tin-anh"><img src="bai-viet/mang-wifi-cho-khach/anh-nho.webp" width="480" height="270" alt="" loading="lazy"></span><div><h3>Mạng WiFi riêng cho khách để làm gì?</h3><small>24/12/2026</small></div></a>
+<a class="tin-nho" href="tin-mbps-va-mbs-khac-nhau.html"><span class="tin-anh"><img src="bai-viet/mbps-va-mbs-khac-nhau/anh-nho.webp" width="480" height="270" alt="" loading="lazy"></span><div><h3>Mbps và MB/s khác nhau thế nào?</h3><small>22/12/2026</small></div></a>
+<a class="tin-nho" href="tin-mang-pon-la-gi.html"><span class="tin-anh"><img src="bai-viet/mang-pon-la-gi/anh-nho.webp" width="480" height="270" alt="" loading="lazy"></span><div><h3>Mạng PON là gì, XGS-PON khác GPON ra sao?</h3><small>16/12/2026</small></div></a>
+<a class="tin-nho" href="tin-mesh-hay-bo-kich-song.html"><span class="tin-anh"><img src="bai-viet/mesh-hay-bo-kich-song/anh-nho.webp" width="480" height="270" alt="" loading="lazy"></span><div><h3>Nên mua Mesh hay bộ kích sóng WiFi?</h3><small>15/12/2026</small></div></a>
+<a class="tin-nho" href="tin-vietnam-pickleball-festival-2027.html"><span class="tin-anh"><img src="bai-viet/vietnam-pickleball-festival-2027/anh-nho.webp" width="480" height="270" alt="" loading="lazy"></span><div><h3>FPT Play phát sóng Vietnam Pickleball Festival 2027</h3><small>14/12/2026</small></div></a>
 </div>
 </div>
-<nav class="tin-nhom" aria-label="Nhóm bài"><a href="tin-tuc.html#chon-goi">Chọn gói <b>14</b></a><a href="tin-tuc.html#dang-ky">Đăng ký <b>3</b></a><a href="tin-tuc.html#wifi">WiFi và Internet <b>15</b></a><a href="tin-tuc.html#truyen-hinh">Truyền hình <b>4</b></a><a href="tin-tuc.html#camera">Camera <b>7</b></a><a href="tin-tuc.html#tin-fpt">Tin FPT <b>7</b></a></nav>
 <!--/TIN-MOI-->
+    <p class="tin-het"><a class="nut nut--phu" href="tin-tuc.html">Xem thêm bài viết</a></p>
   </section>
 </div>
 </main>
@@ -1299,10 +1301,10 @@
     </div>
 
     <div class="chan__canh">
-      <a href="index.html"><img src="assets/logo-ftel.svg" width="1280" height="423" alt="FPT Telecom, về trang chủ" loading="lazy"></a>
-      <img class="chan__vat chan__vat--ngoai" src="assets/anh/noi-camera-ngoai-troi.webp" width="415" height="401" alt="" loading="lazy">
-      <img class="chan__vat chan__vat--router" src="assets/anh/noi-router.webp" width="152" height="231" alt="" loading="lazy">
-      <img class="chan__vat chan__vat--trong" src="assets/anh/noi-camera-trong-nha.webp" width="269" height="432" alt="" loading="lazy">
+      <a class="chan__logo" href="index.html"><img src="assets/logo-ftel.svg" width="1280" height="423" alt="FPT Telecom, về trang chủ" loading="lazy"></a>
+      <div class="chan__vat chan__vat--router"><img src="assets/anh/noi-router.webp" width="152" height="231" alt="" loading="lazy"></div>
+      <div class="chan__vat chan__vat--trong"><img src="assets/anh/noi-camera-trong-nha.webp" width="269" height="432" alt="" loading="lazy"></div>
+      <div class="chan__vat chan__vat--ngoai"><img src="assets/anh/noi-camera-ngoai-troi.webp" width="415" height="401" alt="" loading="lazy"></div>
     </div>
   </div>
 </footer>

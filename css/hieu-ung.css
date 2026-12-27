@@ -1,0 +1,140 @@
+/* Hiệu ứng khi rê chuột và khi bấm. Tải sau cùng, dùng chung mọi trang.
+   - Nút: phóng nhẹ, vệt sáng lướt qua, màu đậm hơn, bấm thì lún xuống.
+   - Thẻ: nhấc lên, quầng sáng đi theo chuột (js/chung.js ghi vị trí chuột vào --x, --y), ảnh phóng nhẹ.
+   Muốn mạnh hoặc nhẹ hơn thì sửa các biến dưới đây. Máy bật "giảm chuyển động" thì chỉ còn đổi màu. */
+:root {
+  --phong-nut: 1.04;
+  --phong-the: 1.02;
+  --vet-nut: linear-gradient(110deg, transparent 38%, rgba(255, 255, 255, .6) 50%, transparent 62%);
+  --vet-anh: linear-gradient(110deg, transparent 42%, rgba(255, 255, 255, .5) 50%, transparent 58%);
+  --vet-xanh: linear-gradient(110deg, transparent 42%, rgba(31, 79, 216, .16) 50%, transparent 58%); /* cho nút nền trắng */
+  --nut-bong-re: inset 0 1px 0 rgba(255, 255, 255, .5), inset 0 0 0 1px rgba(170, 62, 0, .16), 0 10px 22px rgba(238, 90, 0, .36);
+  --bong-the: 0 14px 30px rgba(20, 39, 92, .17);
+  --quang-vien: 31, 79, 216;  /* quầng sáng ở viền thẻ */
+  --quang-nen: 47, 111, 255;  /* quầng sáng trong thẻ */
+  --quang-manh: .1;
+}
+:root[data-mau="toi"] {
+  --vet-xanh: linear-gradient(110deg, transparent 42%, rgba(146, 178, 255, .22) 50%, transparent 58%);
+  --nut-bong-re: inset 0 1px 0 rgba(255, 255, 255, .45), 0 10px 26px rgba(238, 90, 0, .4);
+  --bong-the: 0 16px 34px rgba(0, 0, 0, .5), 0 0 30px rgba(91, 134, 255, .14);
+  --quang-vien: 146, 178, 255;
+  --quang-nen: 110, 150, 255;
+  --quang-manh: .2;
+}
+
+/* Độ sáng của quầng, khai báo kiểu số để hiện ra và tắt đi từ từ */
+@property --sang { syntax: "<number>"; inherits: true; initial-value: 0; }
+@keyframes luot-sang { from { background-position: 100% 0; } to { background-position: 0 0; } }
+@keyframes luot-sang-cho { 0%, 82% { background-position: 100% 0; } 100% { background-position: 0 0; } } /* phần lớn thời gian đứng yên */
+
+/* ---------- Đổi màu: chỉ máy dùng chuột ---------- */
+.nut, .nut-chu, .doi-mau, .mui, .menu a, .menu-dt :is(summary, nav a), .vung-tren, .hang-muc a, .nut-noi a, .hop__dong, .qua__dong,
+.dem button, .nha__chon button, .loc__nhom button, .cau label, .o :is(input, select, .o-chon), .the__chu-y, .the__sau-dau button, .muc-luc a, .hoi-dap summary,
+.nhom-tin a, .duong-dan a, .trong-bai a, :is(.bang-gia, .bang-chu) tbody :is(th, td), .buoc li::before {
+  transition: scale .22s ease-out, translate .2s ease-out, background-color .15s, border-color .15s, color .15s, box-shadow .22s;
+}
+.xem-them, .chan li a, :is(.bai-viet__chu, .nguon, .cam-nang__than, .hoi-dap) a:not(.nut) { transition: color .15s, text-underline-offset .2s; }
+
+@media (hover: hover) and (pointer: fine) {
+  /* Nút cam */
+  .nut:not(.nut--phu, .nut--vien, .nut--trang, .bang-gia .nut, .ben .nut, :disabled):hover { background: var(--nut-nen-re) border-box var(--nut-mau); box-shadow: var(--nut-bong-re); color: #fff; }
+  /* Nút trắng */
+  :is(.nut--phu, .bang-gia .nut, .ben .goi-ngan .nut):not(:disabled):hover { border-color: var(--nhan); color: var(--nhan); }
+  .nut--trang:hover { box-shadow: 0 10px 22px rgba(10, 18, 42, .28); color: #1f4fd8; }
+  .nut--vien:hover { border-color: #fff; background: rgba(255, 255, 255, .14); }
+  .nut-chu:hover, .xem-them:hover, :is(.bai-viet__chu, .nguon, .cam-nang__than, .hoi-dap) a:not(.nut):hover { text-underline-offset: 7px; }
+
+  /* Đầu trang */
+  .menu a { position: relative; }
+  .menu a::after { content: ""; position: absolute; right: 0; bottom: 3px; left: 0; height: 2px; border-radius: 2px; background: currentColor; scale: 0 1; transform-origin: 0 50%; transition: scale .28s ease-out; }
+  .menu a:hover { color: var(--nhan); }
+  .menu a:hover::after { scale: 1; }
+  .menu-dt nav a:hover { background: var(--nen-nhat); color: var(--xanh-chu); }
+  :is(.vung-tren, .doi-mau):hover { box-shadow: inset 0 0 0 1.5px var(--vien-xanh); }
+  .menu-dt summary:hover, :is(.hop__dong, .qua__dong, .the__chu-y, .the__sau-dau button):hover { background: var(--nen-nhat); color: var(--nhan); }
+
+  /* Hàng danh mục, nhóm bài, lọc bảng giá, chọn kiểu nhà */
+  .manh:not([aria-selected=true]):hover { filter: brightness(1.08); }
+  :is(.hang-muc a:not([aria-current]), .loc__nhom button:not([aria-pressed=true]), .nha__chon button:not([aria-selected=true])):hover { border-color: var(--nhan); color: var(--nhan); }
+  .nhom-tin a:hover { border-color: currentColor; color: var(--nhan); }
+  .duong-dan a:hover, .muc-luc a:hover, .hoi-dap summary:hover { color: var(--nhan); }
+  :is(.trong-bai, .chan li) a:hover { text-decoration: underline; text-underline-offset: 5px; }
+
+  /* Nút tròn có mũi tên, nút cộng trừ: đảo sang nền xanh */
+  .mui:not(:disabled):hover, .dem button:not(:disabled):hover { border-color: var(--nhan-nen); background: var(--nhan-nen); color: #fff; }
+  .nut-noi a:hover { box-shadow: inset 0 1px 0 rgba(255, 255, 255, .5), 0 12px 26px rgba(20, 39, 92, .38); }
+  .nut-noi a:hover::before, .nut-noi a:hover::after { opacity: 0; animation: none; }
+
+  /* Ô nhập, ô chọn, dòng bảng, các bước */
+  .o :is(input, select, .o-chon):not(:focus):hover, .cau label:not(:has(:checked)):hover { border-color: var(--nhan); }
+  .cau label:not(:has(:checked)):hover { background: var(--nen-nhat); color: var(--xanh-chu); }
+  :is(.bang-gia, .bang-chu) tbody tr:hover > :is(th, td) { background-color: var(--nen-nhat); }
+  .buoc li:hover::before { border-color: #fff; background-color: #fff; color: #14275c; }
+
+  /* Thẻ gói, thẻ tin: nền và viền sáng lên quanh con trỏ.
+     Bốn lớp nền từ trên xuống: quầng trong thẻ, nền thẻ, quầng ở viền, màu viền. */
+  .the :is(.the__mat, .the__sau), .tin-the, .goi-the {
+    border-color: transparent;
+    background:
+      radial-gradient(260px circle at var(--x, 50%) var(--y, 50%), rgba(var(--quang-nen), calc(var(--sang) * var(--quang-manh))), transparent) padding-box,
+      linear-gradient(var(--nen-the), var(--nen-the)) padding-box,
+      radial-gradient(300px circle at var(--x, 50%) var(--y, 50%), rgba(var(--quang-vien), var(--sang)), transparent) border-box,
+      linear-gradient(var(--vien), var(--vien)) border-box;
+  }
+  .the { border-radius: 20px; }
+  .the, .tin-the, .goi-the, .uu-dai__the { transition: scale .25s ease-out, box-shadow .25s, --sang .3s; }
+  :is(.the, .tin-the, .goi-the, .uu-dai__the):hover { --sang: 1; }
+  :is(.the, .tin-the, .goi-the):hover { z-index: 2; box-shadow: var(--bong-the); }
+  .uu-dai__the::before { content: ""; position: absolute; inset: 0; background: radial-gradient(280px circle at var(--x, 50%) var(--y, 50%), rgba(255, 255, 255, calc(var(--sang) * .3)), transparent); pointer-events: none; }
+  :is(.tin-the, .tin-lon, .tin-nho, .goi-the a):hover :is(h2, h3) { color: var(--nhan); }
+  .tin-the:hover .tin-the__doc { text-decoration: underline; text-underline-offset: 4px; }
+}
+
+/* ---------- Chuyển động: máy dùng chuột và không bật "giảm chuyển động" ---------- */
+/* Mức phóng riêng của từng loại, không ghi thì lấy --phong-nut */
+.nut--rong { --muc-phong: 1.012; } /* nút rộng hết khung thì phóng ít hơn */
+.cau label { --muc-phong: 1.025; }
+.mui, .nut-noi a, .doi-mau, .hop__dong, .dem button { --muc-phong: 1.08; }
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  :is(.nut, .hang-muc a, .mui, .nut-noi a, .doi-mau, .hop__dong, .cau label, .dem button, .nha__chon button, .loc__nhom button):not(:disabled):hover { scale: var(--muc-phong, var(--phong-nut)); }
+  .manh:not([aria-selected=true]):hover { translate: 0 -10px; } /* mảnh chưa chọn nhấc lên */
+  :is(.the, .tin-the, .goi-the):hover { scale: var(--phong-the); }
+
+  /* Vệt sáng lướt qua nút */
+  .nut:not(.nut--phu, .nut--vien, .nut--trang, .bang-gia .nut, .ben .nut, :disabled):hover { background: var(--vet-nut) 100% 0 / 250% 100% no-repeat border-box, var(--nut-nen-re) border-box var(--nut-mau); animation: luot-sang .8s ease-out both; }
+  :is(.nut--phu, .bang-gia .nut, .ben .goi-ngan .nut):not(:disabled):hover, .hang-muc a:not([aria-current]):hover { background: var(--vet-xanh) 100% 0 / 250% 100% no-repeat border-box, var(--nen-nut); animation: luot-sang .8s ease-out both; }
+
+  /* Ảnh trong thẻ phóng nhẹ, khung giữ nguyên, kèm một vệt sáng */
+  .the__anh img, .uu-dai__the img, .tin-anh img { transition: scale .45s ease-out; }
+  .the__anh img { transform-origin: 50% 0; } /* mép trên đứng yên để tên gói trong ảnh không chui dưới nhãn "Bán chạy" */
+  .uu-dai__the img { transform-origin: 50% 100%; } /* người trong ảnh vẫn chạm mép dưới của thẻ */
+  :is(.the:hover .the__anh, .uu-dai__the:hover, .tin-the:hover .tin-anh, .tin-lon:hover .tin-anh, .tin-nho:hover .tin-anh, .goi-the:hover .tin-anh) img { scale: 1.05; }
+  :is(.the__anh, .uu-dai__the, .tin-anh)::after { content: ""; position: absolute; inset: 0; background: var(--vet-anh) 100% 0 / 250% 100% no-repeat; pointer-events: none; }
+  :is(.the:hover .the__anh, .uu-dai__the:hover, .tin-the:hover .tin-anh, .tin-lon:hover .tin-anh, .tin-nho:hover .tin-anh, .goi-the:hover .tin-anh)::after { animation: luot-sang .9s ease-out both; }
+
+  /* Mặt trăng nghiêng, mặt trời xoay, dấu đóng quay */
+  .doi-mau .bt, .hop__dong .bt { transition: rotate .45s ease-out; }
+  .doi-mau:hover .mat-trang { rotate: -22deg; }
+  .doi-mau:hover .mat-troi { rotate: 60deg; }
+  .hop__dong:hover .bt { rotate: 90deg; }
+
+  .muc-luc a:hover, .trong-bai a:hover { translate: 4px 0; }
+  .hoi-dap summary::after { transition: rotate .3s ease-out, margin .3s ease-out; }
+  .buoc li:hover::before { scale: 1.1; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Nút đăng ký chính thỉnh thoảng có vệt sáng lướt qua, cả trên điện thoại */
+  .tra-gia .nut:not(:hover) { background: var(--vet-nut) 100% 0 / 250% 100% no-repeat border-box, var(--nut-nen) border-box var(--nut-mau); animation: luot-sang-cho 6s ease-in-out infinite; }
+  .thanh-day__dk { background: var(--vet-nut) 100% 0 / 250% 100% no-repeat, var(--nut-nen) var(--nut-mau); animation: luot-sang-cho 6s 2s ease-in-out infinite; transition: scale .18s ease-out; }
+
+  /* Bấm thì lún nhẹ */
+  :is(.nut, .hang-muc a, .mui, .nut-noi a, .doi-mau, .hop__dong, .cau label, .dem button, .nha__chon button, .loc__nhom button, .thanh-day__dk, .menu-dt summary):not(:disabled):active { scale: .96; }
+}
+
+/* Đổi nền sáng, tối: màu mới loang ra từ nút vừa bấm (js/nen-toi.js) */
+:root[data-dang-doi] *, :root[data-dang-doi] ::before, :root[data-dang-doi] ::after { transition: none !important; }
+::view-transition { pointer-events: none; }
+::view-transition-old(root), ::view-transition-new(root) { mix-blend-mode: normal; animation: none; }

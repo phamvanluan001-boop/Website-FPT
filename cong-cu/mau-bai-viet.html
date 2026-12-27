@@ -7,8 +7,10 @@
 <title>{{TIEU_DE_THE}}</title>
 {{DAU_TRANG}}<link rel="icon" href="assets/bieu-tuong-fpt.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/bieu-tuong-fpt-180.png">
+<script src="js/nen-toi.js"></script>
 <link rel="stylesheet" href="css/trang.css">
 <link rel="stylesheet" href="css/tin-tuc.css">
+<link rel="stylesheet" href="css/hieu-ung.css">
 <script src="js/goi-cuoc.js" defer></script>
 <script src="js/chung.js" defer></script>
 <script src="js/do-luong.js" defer></script>
@@ -17,9 +19,11 @@
 <body>
 
 {{DAU}}
-<main id="noi-dung" class="khung">
-<nav class="duong-dan" aria-label="Đường dẫn"><ol><li><a href="index.html">Trang chủ</a></li><li><a href="tin-tuc.html">Tin tức</a></li><li><a href="tin-tuc.html#{{MA_NHOM}}">{{NHOM}}</a></li></ol></nav>
+<main id="noi-dung">
+<nav class="duong-dan" aria-label="Đường dẫn"><ol class="khung"><li><a href="index.html">Trang chủ</a></li><li><a href="tin-tuc.html">Tin tức</a></li><li><a href="tin-tuc.html#{{MA_NHOM}}">{{NHOM}}</a></li></ol></nav>
+{{HANG_NHOM}}
 
+<div class="khung">
 <div class="bai">
 <article class="bang bai-viet">
 <p class="bai-viet__muc"><a href="tin-tuc.html#{{MA_NHOM}}">{{NHOM}}</a> · {{NGAY}}</p>
@@ -49,10 +53,11 @@
 
 <section class="bang" aria-labelledby="t-lien-quan">
 <div class="dau-khoi"><h2 class="tieu-de" id="t-lien-quan">Đọc tiếp</h2><a class="xem-them" href="tin-tuc.html">Xem tất cả bài</a></div>
-<div class="luoi-tin">
+<div class="luoi-tin luoi-tin--4">
 {{LIEN_QUAN}}
 </div>
 </section>
+</div>
 </main>
 
 {{CUOI}}

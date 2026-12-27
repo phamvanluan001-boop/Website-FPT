@@ -4,24 +4,29 @@
   const { $, $$, GOI, conUuDai, tien, chuGia, gia, sauGiam, themGoi } = window.TRANG;
   const itChuyenDong = matchMedia('(prefers-reduced-motion: reduce)');
 
-  // ---------- Khối đầu trang ----------
-  const bia = $('.bia__ray'), cham = $('[data-cham]'), tam = $$('.tam', bia);
-  const dangO = () => Math.round(bia.scrollLeft / bia.clientWidth);
-  const toiTam = i => bia.scrollTo({ left: bia.clientWidth * ((i + tam.length) % tam.length), behavior: 'smooth' });
-  tam.forEach((_, i) => {
-    const nut = document.createElement('button');
-    nut.type = 'button'; nut.className = 'cham'; nut.setAttribute('aria-label', 'Xem tấm ' + (i + 1));
-    nut.addEventListener('click', () => toiTam(i));
-    cham.append(nut);
+  // ---------- Banner: bấm một mảnh, vuốt ngang hoặc phím mũi tên để đổi nhóm gói ----------
+  const manh = $$('.manh');
+  function chonManh(i, layFocus) {
+    const o = (i + manh.length) % manh.length;
+    manh.forEach((m, k) => {
+      m.setAttribute('aria-selected', k === o);
+      m.tabIndex = k === o ? 0 : -1;
+      document.getElementById(m.getAttribute('aria-controls')).inert = k !== o;
+    });
+    if (layFocus) manh[o].focus();
+  }
+  const dangO = () => manh.findIndex(m => m.getAttribute('aria-selected') === 'true');
+  manh.forEach((m, i) => m.addEventListener('click', () => chonManh(i)));
+  $('.bia__canh').addEventListener('keydown', e => {
+    const buoc = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+    if (buoc) { e.preventDefault(); chonManh(dangO() + buoc, true); }
   });
-  const veCham = () => {
-    const o = dangO();
-    [...cham.children].forEach((c, i) => c.setAttribute('aria-current', i === o));
-    tam.forEach((t, i) => { t.inert = i !== o; }); // tấm đang khuất thì bàn phím bỏ qua
-  };
-  bia.addEventListener('scroll', veCham, { passive: true });
-  $$('[data-tam]').forEach(n => n.addEventListener('click', () => toiTam(dangO() + Number(n.dataset.tam))));
-  veCham();
+  let cham = null;
+  $('.bia').addEventListener('touchstart', e => { cham = e.touches[0]; }, { passive: true });
+  $('.bia').addEventListener('touchend', e => {
+    const c = e.changedTouches[0], dx = c.clientX - cham.clientX;
+    if (Math.abs(dx) > 45 && Math.abs(dx) > 2 * Math.abs(c.clientY - cham.clientY)) chonManh(dangO() + (dx < 0 ? 1 : -1));
+  }, { passive: true });
 
   // ---------- Mục đang xem: hàng danh mục, thanh dưới, mục lục ----------
   const theoDoi = (cac, danhDau) => {
@@ -71,9 +76,9 @@
     }));
     r.addEventListener('scroll', veMui, { passive: true });
   });
-  addEventListener('resize', () => { veMui(); veCham(); veGhim(); });
+  addEventListener('resize', () => { veMui(); veGhim(); });
 
-  // ---------- Thẻ lật: "Xem thêm" ra mặt sau, "Quay lại" về mặt trước ----------
+  // ---------- Thẻ lật: bấm chỗ nào trên thẻ cũng lật, trừ nút Đăng ký và nút chữ i. Bấm lần nữa thì lật về ----------
   async function lat(the, mo, giuFocus) {
     if (the.dataset.dangLat || the.classList.contains('lat') === mo) return;
     const ray = the.closest('.ray'), huong = mo ? 1 : -1;
@@ -94,11 +99,12 @@
   addEventListener('click', e => {
     const the = e.target.closest?.('.the'), chuY = e.target.closest?.('[data-chu-y]');
     const dangMo = chuY && !chuY.nextElementSibling.hidden;
+    const vuaDong = the && $('.the__loi:not([hidden])', the); // lời giải thích giá đang mở thì cú bấm này chỉ đóng nó
     dongLoi();
     if (chuY && !dangMo) { chuY.nextElementSibling.hidden = false; chuY.setAttribute('aria-expanded', 'true'); }
     if (!the) return;
-    if (e.target.closest('[data-lat]')) lat(the, !the.classList.contains('lat'));
-    else if (the.classList.contains('lat') && !e.target.closest('button, a') && !String(getSelection())) lat(the, false);
+    const boiDen = String(getSelection()); // khách đang bôi đen chữ để chép thì không lật
+    if (e.target.closest('[data-lat]') || (!e.target.closest('button, a') && !vuaDong && !boiDen)) lat(the, !the.classList.contains('lat'));
   });
   addEventListener('keydown', e => { if (e.key === 'Escape') { dongLoi(); $$('.the.lat').forEach(t => lat(t, false)); } });
 
