@@ -25,9 +25,8 @@ Bản xem thử: https://phamvanluan001-boop.github.io/Website-FPT/. Mỗi lần
 
 ## Phải làm trước khi đưa lên mạng
 
-1. Tìm `CẦN BẠN ĐIỀN` trong `chinh-sach-bao-mat.html`: còn thời gian lưu thông tin khách.
-2. `web3formsKey` đã điền ở đầu `js/form-dang-ky.js`, đơn gửi về Gmail đã đăng ký với Web3Forms. Còn `endpoint` (Google Sheet) đang trống. Cách cài Google Sheet: `google-sheet/HUONG-DAN-GOOGLE-SHEET.md`.
-3. Có tên miền thì thêm vào phần `<head>` của `index.html` hai dòng dưới đây, đổi tên miền cho đúng và giữ dấu `/` ở cuối. Chạy `tao-bai-viet.cmd` lần nữa để có `sitemap.xml` và địa chỉ riêng cho từng bài.
+1. `web3formsKey` đã điền ở đầu `js/form-dang-ky.js`, đơn gửi về Gmail đã đăng ký với Web3Forms. Còn `endpoint` (Google Sheet) đang trống. Cách cài Google Sheet: `google-sheet/HUONG-DAN-GOOGLE-SHEET.md`.
+2. Có tên miền thì thêm vào phần `<head>` của `index.html` hai dòng dưới đây, đổi tên miền cho đúng và giữ dấu `/` ở cuối. Chạy `tao-bai-viet.cmd` lần nữa để có `sitemap.xml` và địa chỉ riêng cho từng bài.
 
    ```html
    <link rel="canonical" href="https://ten-mien.vn/">
@@ -40,4 +39,5 @@ Bản xem thử: https://phamvanluan001-boop.github.io/Website-FPT/. Mỗi lần
 - **Giá** lấy từ bảng 27 gói của trang fptservice, 38 khu vực. Hai trang không tự đồng bộ: đổi giá ở trang này thì nhớ đổi cả trang kia. Sửa giá xong, sửa luôn ngày ở câu "Số liệu cập nhật" trong `index.html`.
 - **Bài viết** viết lại từ fpt.vn, cuối mỗi bài có tên bài gốc, ngày đăng và nguồn ảnh. Đừng xóa dòng này.
 - **Không dùng trên trang chủ:** "lắp đặt", "lắp mạng", "chính thức", "hỗ trợ kỹ thuật", số 1800 hoặc 1900, hướng dẫn sửa lỗi mạng, so sánh với nhà mạng khác. Trang dễ bị Google từ chối khi chạy quảng cáo.
+- Chính sách bảo mật hứa giữ thông tin khách tối đa 12 tháng kể từ lần liên hệ cuối. Quá hạn thì xóa trong Gmail và Google Sheet.
 - Trả trước 6 đến 12 tháng chỉ nói "có thể được áp dụng tặng camera hoặc tháng cước", vì mỗi khu vực một chính sách.
