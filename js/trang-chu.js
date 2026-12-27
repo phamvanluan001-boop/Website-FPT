@@ -47,6 +47,15 @@
   const veGhim = () => hangMuc.classList.toggle('ghim', hangMuc.offsetHeight > 0 && hangMuc.getBoundingClientRect().top <= $('.thanh-tren').offsetHeight + 1);
   addEventListener('scroll', veGhim, { passive: true });
 
+  // ---------- Đồng hồ tốc độ: thẻ hiện ra thì kim quét lên, ra khỏi màn hình thì về 0 để lần sau quét lại ----------
+  if (!itChuyenDong.matches) {
+    const matDongHo = new IntersectionObserver(ds => ds.forEach(({ target, isIntersecting, intersectionRatio }) => {
+      if (intersectionRatio >= .6) { target.classList.remove('cho'); target.classList.add('dang-xem'); }
+      else if (!isIntersecting) { target.classList.add('cho'); target.classList.remove('dang-xem'); }
+    }), { threshold: [0, .6] });
+    $$('.toc-do[data-muc]').forEach(o => { o.classList.add('cho'); matDongHo.observe(o); });
+  }
+
   // ---------- Hàng thẻ: mũi tên lướt ngang ----------
   function veMui() {
     $$('.hang').forEach(h => {

@@ -126,18 +126,33 @@
 .the__chu-y .bt { width: 18px; height: 18px; }
 .the__loi { position: absolute; top: calc(100% + 2px); right: 0; left: 0; z-index: 3; padding: 10px 14px; border-radius: 12px; background: var(--nhan-dam); box-shadow: 0 10px 26px rgba(20, 39, 92, .3); color: #fff; font-size: 13.5px; line-height: 1.5; }
 
-/* Ô tốc độ: hai nửa, mỗi nửa một vạch 5 nấc (300 Mbps là 1 nấc, 1 Gbps là 3, 10 Gbps là 5) */
-.toc-do { --mau: var(--nhan); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 8px; border: 1px solid var(--vien); border-radius: 14px; background: #f5f7fc; }
-.toc-do p { padding: 10px 12px 12px; }
-.toc-do p + p { border-left: 1px solid var(--vien); }
-.toc-do__len { --mau: #d95d12; }
-.toc-do span { display: flex; align-items: center; gap: 3px; margin-left: -2px; color: var(--chu-phu); font-size: 13px; line-height: 1.4; }
-.toc-do .bt { width: 16px; height: 16px; color: var(--mau); stroke-width: 2.4; }
-.toc-do b { display: block; font-size: 20px; font-weight: 800; line-height: 1.35; letter-spacing: -.025em; white-space: nowrap; }
-.toc-do small { font-size: 13px; font-weight: 700; letter-spacing: 0; }
-.toc-do i { --nac: 20%; display: block; height: 6px; margin-top: 6px; background: linear-gradient(90deg, var(--mau) var(--nac), #d3dcee 0); -webkit-mask: repeating-linear-gradient(90deg, #000 0 calc(20% - 3px), transparent 0 20%); mask: repeating-linear-gradient(90deg, #000 0 calc(20% - 3px), transparent 0 20%); }
-.toc-do i[data-muc="2"] { --nac: 40%; } .toc-do i[data-muc="3"] { --nac: 60%; } .toc-do i[data-muc="4"] { --nac: 80%; } .toc-do i[data-muc="5"] { --nac: 100%; }
-.toc-do--chu span { margin-left: 0; }
+/* Ô tốc độ: đồng hồ có kim, chỉ theo tốc độ tải xuống. data-muc 1 là 300 Mbps, 2 là 500-600, 3 là 800, 4 là từ 1 Gbps (kim hết vạch).
+   .cho và .dang-xem do trang-chu.js gắn: thẻ hiện ra thì kim quét từ 0 lên, sau đó rung nhẹ. */
+.toc-do { --phan: 100; display: flex; align-items: center; gap: 9px; margin-top: 8px; padding: 9px 10px; border-radius: 14px; background: #e8f0fd; }
+.toc-do[data-muc="1"] { --phan: 36; } .toc-do[data-muc="2"] { --phan: 58; } .toc-do[data-muc="3"] { --phan: 80; }
+.toc-do__dong-ho { flex: none; width: 17cqi; max-width: 52px; fill: none; stroke-width: 7.5; overflow: visible; }
+.toc-do__nen { stroke: #c3d3f2; }
+.toc-do__vong { stroke: var(--nhan); stroke-dasharray: 100 200; stroke-dashoffset: calc(100 - var(--phan)); transition: stroke-dashoffset 1.1s cubic-bezier(.3, .7, .3, 1) .15s; }
+.toc-do__kim, .toc-do__kim path { transform-origin: 32px 34px; }
+.toc-do__kim { fill: var(--nhan-dam); transform: rotate(calc((var(--phan) - 100) * 1.8deg)); transition: transform 1.25s cubic-bezier(.35, 1.35, .5, 1) .15s; }
+.toc-do p { color: #27408b; font-size: clamp(11px, 4.8cqi, 14px); line-height: 1.4; white-space: nowrap; }
+.toc-do .toc-do__so { display: flex; margin-top: 1px; color: var(--chu-phu); font-size: clamp(12px, 5.1cqi, 15px); }
+.toc-do b { display: flex; align-items: center; gap: 2px; font-weight: 800; letter-spacing: -.02em; }
+.toc-do b + b { margin-left: 8px; padding-left: 7px; border-left: 1px solid #c3d0e8; }
+.toc-do .bt { width: 15px; height: 15px; margin-left: -2px; stroke-width: 2.4; }
+.toc-do.cho .toc-do__vong { stroke-dashoffset: 100; }
+.toc-do.cho .toc-do__kim { transform: rotate(-180deg); }
+.toc-do.dang-xem .toc-do__kim path { animation: kim-rung 2.6s ease-in-out 1.6s infinite; }
+.toc-do.dang-xem .bt { animation: mui-xuong 1.8s ease-in-out 1.6s infinite; }
+.toc-do.dang-xem b + b .bt { animation-name: mui-len; }
+@keyframes kim-rung { 0%, 60%, 100% { transform: none; } 70% { transform: rotate(-7deg); } 78% { transform: rotate(2deg); } 86% { transform: rotate(-3deg); } }
+@keyframes mui-xuong { 0%, 100% { transform: none; } 50% { transform: translateY(2.5px); } }
+@keyframes mui-len { 0%, 100% { transform: none; } 50% { transform: translateY(-2.5px); } }
+/* Thẻ camera: cùng nền, hai thông số thay cho đồng hồ */
+.toc-do--chu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; }
+.toc-do--chu p + p { padding-left: 12px; border-left: 1px solid #c3d0e8; }
+.toc-do--chu span { display: block; }
+.toc-do--chu b { color: var(--chu-phu); font-size: 17px; }
 
 .the__y, .y { display: grid; gap: 6px; }
 .the__y { margin-block: 14px 16px; font-size: 15px; line-height: 1.45; }
@@ -161,8 +176,9 @@
 
 @container (max-width: 235px) {
   .the__gia { gap: 5px; font-size: 13.5px; }
-  .toc-do p { padding-inline: 9px; }
-  .toc-do span { white-space: nowrap; }
+  .toc-do { gap: 7px; padding-inline: 8px; }
+  .toc-do__dong-ho { width: 34px; }
+  .toc-do b + b { margin-left: 6px; padding-left: 5px; }
   .the__nut { gap: 8px; }
   .the__nut .nut { padding-inline: 2px; font-size: 14px; white-space: nowrap; }
 }

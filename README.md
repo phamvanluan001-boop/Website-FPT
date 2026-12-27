@@ -20,7 +20,7 @@ Trang tĩnh, không cần cài gì. Xem bằng tiện ích Live Server trong VS 
 ## Phải làm trước khi đưa lên mạng
 
 1. Tìm `CẦN BẠN ĐIỀN` trong `chinh-sach-bao-mat.html`: còn thời gian lưu thông tin khách.
-2. Điền `web3formsKey`, `endpoint` ở đầu `js/form-dang-ky.js`. Khi còn trống, form không gửi đơn đi đâu. Cách cài Google Sheet: `google-sheet/HUONG-DAN-GOOGLE-SHEET.md`.
+2. `web3formsKey` đã điền ở đầu `js/form-dang-ky.js`, đơn gửi về Gmail đã đăng ký với Web3Forms. Còn `endpoint` (Google Sheet) đang trống. Cách cài Google Sheet: `google-sheet/HUONG-DAN-GOOGLE-SHEET.md`.
 3. Có tên miền thì thêm vào phần `<head>` của `index.html` hai dòng dưới đây, đổi tên miền cho đúng và giữ dấu `/` ở cuối. Chạy `tao-bai-viet.cmd` lần nữa để có `sitemap.xml` và địa chỉ riêng cho từng bài.
 
    ```html
