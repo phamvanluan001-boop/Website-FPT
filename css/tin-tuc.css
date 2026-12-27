@@ -26,15 +26,16 @@
 .luoi-tin small { display: block; margin-top: 3px; color: var(--chu-phu); font-size: 13.5px; }
 
 /* Đầu trang tin tức */
-.dau-tin h1 { font-size: 28px; font-weight: 800; line-height: 1.2; letter-spacing: -.03em; }
+.dau-tin h1 { font-size: 28px; font-weight: 800; line-height: 1.2; letter-spacing: -.02em; }
+.dau-tin { text-align: center; }
 .dau-tin .tin-nhom { margin-top: 16px; }
-@media (max-width: 759px) { .dau-tin .tin-nhom { flex-wrap: nowrap; margin-inline: -16px; padding-inline: 16px; overflow-x: auto; scrollbar-width: none; } .dau-tin .tin-nhom a { flex: none; } }
+@media (max-width: 759px) { .dau-tin .tin-nhom { flex-wrap: nowrap; justify-content: flex-start; margin-inline: -16px; padding-inline: 16px; overflow-x: auto; scrollbar-width: none; } .dau-tin .tin-nhom a { flex: none; } }
 @media (min-width: 900px) { .dau-tin { margin-top: 16px; } .dau-tin h1 { font-size: 40px; } }
 
 /* Bài viết */
 .bai { display: grid; }
 .bai-viet { min-width: 0; }
-.bai-viet h1 { font-size: 27px; font-weight: 800; line-height: 1.25; letter-spacing: -.03em; text-wrap: balance; }
+.bai-viet h1 { font-size: 27px; font-weight: 800; line-height: 1.25; letter-spacing: -.02em; text-wrap: balance; }
 .bai-viet__muc { margin-bottom: 8px; color: var(--chu-phu); font-size: 14.5px; }
 .bai-viet__muc a { color: var(--nhan); font-weight: 600; text-decoration: none; }
 .tra-loi { margin-top: 16px; padding: 16px; border-radius: 18px; background: var(--nen-nhat); }
@@ -51,7 +52,7 @@
 .bai-viet__chu { margin-top: 26px; }
 .bai-viet__chu > * { margin-block: 14px 0; }
 .bai-viet__chu > :first-child { margin-top: 0; }
-.bai-viet__chu h2 { margin-top: 34px; font-size: 22px; font-weight: 800; line-height: 1.3; letter-spacing: -.02em; text-wrap: balance; }
+.bai-viet__chu h2 { margin-top: 34px; font-size: 22px; font-weight: 800; line-height: 1.3; letter-spacing: -.01em; text-wrap: balance; }
 .bai-viet__chu h3 { margin-top: 24px; font-size: 18px; line-height: 1.4; }
 .bai-viet__chu :is(h2, h3) + * { margin-top: 10px; }
 .bai-viet__chu > p { text-wrap: pretty; }
@@ -64,7 +65,7 @@
 .nguon { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--vien); color: var(--chu-phu); font-size: 14px; line-height: 1.55; }
 
 /* Cột bên: gói hợp với bài */
-.ben h2 { font-size: 19px; font-weight: 800; line-height: 1.3; letter-spacing: -.02em; }
+.ben h2 { font-size: 19px; font-weight: 800; line-height: 1.3; letter-spacing: -.01em; }
 .ben .goi-ngan { margin-bottom: 0; }
 .ben .goi-ngan li { grid-template-columns: 1fr auto; }
 .ben .goi-ngan div { display: contents; }
