@@ -1,0 +1,33 @@
+﻿Tiêu đề: Nhà phố, chung cư cần mấy camera là đủ?
+Nhóm: Camera
+Ngày: 07/03/2025
+Mở đầu: Nhà phố thường cần 3 đến 6 camera, căn hộ chung cư 2 đến 4. Ưu tiên cổng và cửa chính trước, rồi mới thêm các chỗ khác.
+Chú thích ảnh: Bốn chỗ hay đặt camera ở nhà phố: cổng chính, gara, lối đi bên hông và sân sau.
+Gói: camera-3-trong-ngoai, camera-3-trong-nha, camera-3-ngoai-troi
+---
+## Nhà phố: 3 đến 6 chiếc
+| Chỗ đặt | Cần loại nào | Số chiếc |
+| Mặt tiền | Ngoài trời, góc rộng, nhìn đêm | 1 |
+| Cửa chính | Phát hiện được người | 1 |
+| Sân sau, cửa phụ | Ngoài trời, báo khi có chuyển động | 1 |
+| Phòng khách, cầu thang | Trong nhà | 1 đến 2 |
+| Chỗ để xe | Chống bụi, chống nước | 1 |
+Nhà nhỏ, không có sân sau thì bắt đầu bằng 3 chiếc: mặt tiền, cửa chính và phòng khách.
+## Căn hộ chung cư: 2 đến 4 chiếc
+Tòa nhà đã có an ninh chung, nên chủ yếu lo phần bên trong:
+- **Cửa chính:** thấy ai vào, ai ra.
+- **Phòng khách:** loại xoay được, nhìn cả phòng.
+- **Ban công**, nhất là khi nhà có trẻ nhỏ.
+- **Phòng trẻ nhỏ hoặc người già:** loại nói chuyện được hai chiều.
+## Mua theo bộ cho gọn
+gói: camera-3-trong-ngoai | Nhà phố: 1 chiếc ngoài cổng, 2 chiếc trong nhà
+gói: camera-3-trong-nha | Chung cư: cửa chính, phòng khách, phòng trẻ nhỏ
+gói: camera-3-ngoai-troi | Nhà nhiều lối vào, có sân hoặc kho
+Cần 4 chiếc trở lên thì lấy một bộ 3 rồi thêm chiếc lẻ.
+## Trước khi chốt số lượng
+1. Vẽ nhanh sơ đồ nhà, đánh dấu mọi lối ra vào.
+2. Đứng ở từng chỗ định gắn, xem có bị cột, cây hay mái hiên che không.
+3. Thử sóng WiFi ngay tại chỗ đó. Sóng yếu thì tính thêm [bộ Mesh](index.html#g-mesh).
+> Đừng chĩa camera vào nhà hàng xóm hay chỗ riêng tư. Nhà có người giúp việc thì nên báo cho họ biết.
+Chưa biết chọn loại nào cho từng chỗ thì đọc [camera xoay hay cố định](tin-camera-xoay-hay-co-dinh.html).
+**Nguồn:** [Nhà phố, chung cư: bao nhiêu camera là đủ?](https://fpt.vn/tin-tuc/nha-pho-chung-cu-lap-bao-nhieu-camera-la-du-11205.html), fpt.vn, đăng ngày 07/03/2025. Ảnh: fpt.vn.

@@ -1,0 +1,24 @@
+﻿Tiêu đề: Nhà thông minh cần Internet bao nhiêu Mbps?
+Nhóm: Chọn gói
+Ngày: 04/08/2026
+Mở đầu: Có 2, 3 món thì 30 đến 50 Mbps là chạy được. Từ 5 đến 10 món nên có 100 đến 200 Mbps. Nhiều hơn 10 món thì từ 300 Mbps trở lên.
+Gói: sky-f1, giga-f1, meta-f1
+---
+## Đồ thông minh tốn mạng ra sao
+Đèn, ổ cắm, cảm biến chỉ gửi vài tín hiệu nhỏ. Camera thì khác: nó gửi hình lên liên tục, nên nhà nhiều camera cần thêm băng thông tải lên.
+| Số món nối mạng | Tốc độ nên có |
+| 2 đến 3 | 30 đến 50 Mbps |
+| 5 đến 10 | 100 đến 200 Mbps |
+| Hơn 10 | Từ 300 Mbps |
+Đây là phần dành cho đồ thông minh. Cộng thêm tivi, điện thoại, laptop của cả nhà rồi mới chọn gói.
+## Phủ sóng quan trọng hơn tốc độ
+Công tắc ở sân sau, chuông cửa ngoài cổng, camera trên tầng ba: đồ thông minh nằm rải khắp nhà. Món nào ngoài vùng sóng là món đó im lặng.
+- Đặt modem cao, gần giữa nhà.
+- Nhà nhiều tầng thì thêm bộ Mesh để có nhiều điểm phát.
+- WiFi 6 giúp nhiều món nối cùng lúc đỡ chen nhau.
+Mesh và WiFi 6 là hai chuyện khác nhau. Mesh là thêm điểm phát, WiFi 6 là chuẩn sóng. Gói F1 của FPT có cả hai.
+gói: sky-f1 | Tải xuống 1 Gbps, kèm 1 bộ Mesh WiFi 6
+gói: meta-f1 | Tải lên 1 Gbps, hợp với nhà nhiều camera
+## Nhớ đặt mật khẩu tử tế
+Đồ thông minh nối mạng cả ngày. Hãy đặt mật khẩu WiFi dài, khó đoán, và đừng dùng chung với mật khẩu ứng dụng điều khiển. Khách tới chơi thì cho dùng [mạng WiFi riêng cho khách](tin-mang-wifi-cho-khach.html).
+**Nguồn:** [FPT Internet tốc độ cao cho nhà thông minh](https://fpt.vn/tin-tuc/internet-toc-do-cao-cho-nha-thong-minh-11421.html), fpt.vn, đăng ngày 04/08/2026. Ảnh: fpt.vn.

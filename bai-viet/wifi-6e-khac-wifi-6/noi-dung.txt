@@ -1,0 +1,25 @@
+﻿Tiêu đề: WiFi 6E khác gì WiFi 6?
+Nhóm: WiFi và Internet
+Ngày: 01/12/2026
+Mở đầu: WiFi 6E là WiFi 6 có thêm băng tần 6 GHz. Tốc độ tối đa trên giấy như nhau, khoảng 9,6 Gbps. Cái lợi là ít nhiễu ở nơi đông WiFi, đổi lại sóng 6 GHz yếu khi qua tường.
+Gói: sky, sky-f1, speedx1
+---
+## Khác ở đâu
+| Tiêu chí | WiFi 6 | WiFi 6E |
+| Băng tần | 2.4 và 5 GHz | 2.4, 5 và 6 GHz |
+| Tốc độ tối đa | 9,6 Gbps | 9,6 Gbps |
+| Nhiễu từ WiFi hàng xóm | Dễ gặp ở nơi đông | Ít hơn khi dùng 6 GHz |
+| Đi qua tường | Khá hơn | 6 GHz yếu khi gặp bê tông, cửa đóng kín |
+| Bảo mật | WPA2 hoặc WPA3 | Bắt buộc WPA3 |
+anh-2.jpg | WiFi 6 phủ rộng hơn, còn 6 GHz của WiFi 6E mạnh trong phạm vi gần.
+## Điện thoại của bạn có dùng được không
+Điện thoại WiFi 6 vẫn vào được bộ phát WiFi 6E, nhưng chỉ bằng băng 2.4 và 5 GHz. Muốn chạy trên 6 GHz thì cả bộ phát lẫn điện thoại phải hỗ trợ WiFi 6E trở lên.
+## Chọn loại nào
+**Chọn WiFi 6** khi nhà nhiều tầng, tường dày, hoặc phần lớn điện thoại, tivi trong nhà là đời cũ.
+**Nghĩ tới WiFi 6E** khi bạn ở chung cư ít vách ngăn, xung quanh dày đặc WiFi, và đã có máy đời mới.
+Nhà ít người, quanh nhà ít WiFi thì hai loại dùng gần như nhau.
+> Bộ phát 6E tốn điện hơn một chút vì chạy ba băng tần. Ở nhà nhiều tầng, nó cũng cần thêm bộ Mesh để sóng tới đủ các phòng.
+## Gói FPT dùng chuẩn nào
+Bảng giá trên trang này có gói WiFi 6 và gói WiFi 7, không có gói WiFi 6E. Nhà cần nhiều tầng có sóng thì xem [các gói kèm bộ Mesh](index.html#net), nhà đã có máy đời mới thì xem [nhóm WiFi 7](index.html#wifi7).
+Muốn nhìn cả năm đời WiFi một lúc, đọc [bảng so sánh các chuẩn](tin-cac-chuan-wifi-4-5-6-7.html).
+**Nguồn:** [So sánh WiFi 6E vs WiFi 6](https://fpt.vn/tin-tuc/so-sanh-wifi-6e-vs-wifi-6-16048.html), fpt.vn, đăng ngày 01/12/2026. Ảnh: fpt.vn.

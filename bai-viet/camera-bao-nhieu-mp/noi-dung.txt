@@ -1,0 +1,31 @@
+﻿Tiêu đề: Camera bao nhiêu MP là đủ nét cho nhà mình?
+Nhóm: Camera
+Ngày: 23/10/2026
+Mở đầu: Nhà ở, căn hộ, cửa hàng nhỏ dùng 2 MP hoặc 3 MP là đủ. Chỉ nên tính tới 5 MP hoặc 4K khi cần nhìn khu vực rộng hoặc phóng to chi tiết ở xa.
+Gói: camera-play-4, camera-iq4s, camera-3-trong-ngoai
+---
+## MP là gì
+MP là triệu điểm ảnh. Số càng cao, hình càng giữ được nhiều chi tiết, miễn là ống kính và ánh sáng theo kịp.
+| Mức | Cỡ hình | Hợp với |
+| 2 MP (Full HD) | 1920 × 1080 | Phòng nhỏ, căn hộ, cửa ra vào |
+| 3 MP (2K) | Nhiều điểm ảnh hơn 2 MP | Nhà ở, cửa hàng nhỏ |
+| 5 MP | Khoảng 5 triệu điểm ảnh | Cửa hàng, sân, chỗ cần phóng to |
+| 4K (khoảng 8,3 MP) | 3840 × 2160 | Không gian rộng, cần nhìn kỹ |
+## Nhiều MP hơn chưa chắc nét hơn
+- **Cảm biến và ống kính** quyết định camera thu được bao nhiêu ánh sáng.
+- **Ánh sáng:** tối quá hoặc bị nắng chiếu thẳng thì hình đều kém.
+- **Khoảng cách:** đặt quá xa thì nhiều MP cũng không đủ chi tiết.
+- **Đường mạng:** mạng yếu thì lúc xem trực tiếp hình bị giật hoặc giảm nét.
+## Hai mẫu camera FPT đều là 3 MP
+anh-2.jpg | IQ4S đặt ngoài trời, nhìn đêm có màu, chống bụi nước IP67.
+| | Play 4 | IQ4S |
+| Đặt ở | Trong nhà | Ngoài trời |
+| Nhìn đêm | Hồng ngoại 10 m | Hồng ngoại 30 m, thêm đèn để có hình màu |
+| Điểm riêng | Xoay ngang 355°, dọc 100°, báo tiếng trẻ khóc | Chống bụi nước IP67, còi hú, đèn rọi |
+| Nối mạng | WiFi 2.4 GHz | WiFi 2.4 GHz hoặc dây mạng |
+Cả hai đều phát hiện người, nói chuyện hai chiều và xem trên ứng dụng FPT Life.
+gói: camera-play-4 | Phòng khách, phòng trẻ nhỏ, quầy thu ngân
+gói: camera-iq4s | Cổng, sân, chỗ để xe
+## Khi nào mới cần 5 MP hoặc 4K
+Khi phải nhìn cả bãi xe, kho rộng, hoặc phóng to để xem chi tiết nhỏ. Đổi lại, thiết bị đắt hơn, video nặng hơn và cần mạng khỏe hơn. Trước khi tăng số MP, hãy xem lại chỗ đặt, góc nhìn và số camera. Đếm số camera cho nhà mình ở bài [nhà phố, chung cư cần mấy camera](tin-nha-pho-chung-cu-can-may-camera.html).
+**Nguồn:** [Camera bao nhiêu MP là đẹp?](https://fpt.vn/tin-tuc/camera-bao-nhieu-mp-la-dep-15637.html), fpt.vn, đăng ngày 23/10/2026. Ảnh: fpt.vn.

@@ -1,0 +1,33 @@
+﻿Tiêu đề: Ping bao nhiêu là tốt?
+Nhóm: WiFi và Internet
+Ngày: 05/10/2026
+Mở đầu: Dưới 30 ms là tốt cho phần lớn nhu cầu. Chơi game đối kháng nên giữ dưới 30 đến 50 ms. Trên 100 ms thì bạn sẽ thấy trễ rõ khi chơi game hoặc gọi video.
+Gói: f-game, sky, meta
+---
+## Ping đo cái gì
+Ping là thời gian dữ liệu đi từ máy bạn tới máy chủ rồi quay về, tính bằng mili giây (ms). Số càng nhỏ càng tốt.
+Ping khác với tốc độ. Gói vài trăm Mbps vẫn có thể ping cao nếu máy chủ ở xa hoặc sóng WiFi chập chờn.
+## Bảng tra nhanh
+| Ping | Mức | Bạn sẽ thấy |
+| Dưới 10 ms | Rất tốt | Phản hồi gần như tức thì |
+| 10 đến 30 ms | Tốt | Chơi game, gọi video thoải mái |
+| 30 đến 50 ms | Khá | Đủ cho phần lớn nhu cầu |
+| 50 đến 100 ms | Khá cao | Game có thể bắt đầu trễ |
+| 100 đến 150 ms | Cao | Trễ dễ nhận ra |
+| Trên 150 ms | Rất cao | Game và gọi video dễ giật |
+Lướt web, xem phim ít bị ảnh hưởng hơn vì nội dung được tải trước.
+## Vì sao ping cao
+- Ngồi xa modem nên sóng yếu.
+- Máy khác trong nhà đang tải tệp lớn hoặc xem 4K.
+- Ứng dụng tải ngầm: cập nhật Windows, chép dữ liệu lên mạng.
+- Máy chủ đặt quá xa, ví dụ ở châu Âu hay Bắc Mỹ.
+## Làm gì để ping thấp hơn
+1. Cắm dây mạng cho máy tính, máy chơi game.
+2. Không cắm được thì ngồi gần modem hơn.
+3. Tạm dừng các phần tải ngầm trước khi vào trận.
+4. Chọn máy chủ gần: Việt Nam, Singapore hoặc Đông Nam Á.
+> Ping trung bình thấp mà game vẫn giật thì nhìn thêm hai số: jitter (ping nhảy lên xuống) và packet loss (dữ liệu bị rơi trên đường).
+## Gói dành cho người chơi game
+gói: f-game | Tải xuống 1 Gbps, có Ultra Fast hỗ trợ hơn 50 game
+FPT công bố Ultra Fast có thể giảm độ trễ tới 16 ms, tùy game và điều kiện mạng. Khi nào nên lấy gói này thay vì Sky thì xem phần [Internet game thủ](index.html#game).
+**Nguồn:** [Ping là gì? Ping bao nhiêu là tốt?](https://fpt.vn/tin-tuc/ping-la-gi-ping-bao-nhieu-la-tot-15430.html), fpt.vn, đăng ngày 05/10/2026. Ảnh: fpt.vn.

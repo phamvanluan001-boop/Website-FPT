@@ -1,0 +1,26 @@
+﻿Tiêu đề: Văn phòng nên chọn Internet bao nhiêu Mbps?
+Nhóm: Chọn gói
+Ngày: 31/05/2026
+Mở đầu: Dưới 10 người làm việc với web và email thì 50 đến 100 Mbps là đủ. Hay họp video thì nhân đôi. Làm thiết kế, dựng phim thì nên từ 200 Mbps trở lên.
+Gói: super-300biz, super-500biz, lux500
+---
+## Tính theo số người và loại việc
+| Số người | Web, email | Họp video, làm trên đám mây | Thiết kế, tệp lớn |
+| Dưới 10 | 50 đến 100 Mbps | 100 đến 200 Mbps | 200 đến 300 Mbps |
+| 10 đến 20 | 100 đến 200 Mbps | 200 đến 400 Mbps | 400 đến 600 Mbps |
+| Trên 20 | 200 đến 400 Mbps | 400 đến 600 Mbps | 600 Mbps đến 1 Gbps |
+## Cần mấy bộ phát
+- Dưới 50 m² và dưới 10 người: một bộ phát hai băng tần.
+- Từ 50 đến 100 m² và hơn 10 người: nên dùng thiết bị WiFi 6.
+- Nhiều tầng, nhiều phòng họp: thêm bộ Mesh hoặc điểm phát nối dây.
+Máy tính bàn, máy in, máy chủ nên cắm dây. Nhường sóng WiFi cho laptop và điện thoại.
+## Ba việc nên làm ngay từ đầu
+**Tách mạng cho khách.** Khách vào một tên WiFi riêng, không chung với máy của nhân viên.
+**Hỏi về IP tĩnh.** Chỉ cần khi có máy chủ đặt tại chỗ hoặc xem camera từ xa theo kiểu cũ. Không có hai việc đó thì chưa cần trả thêm. Xem [IP động và IP tĩnh](tin-ip-dong-va-ip-tinh.html).
+**Để dư tốc độ.** Tuyển thêm vài người là số máy tăng ngay.
+gói: super-300biz | 300 Mbps, văn phòng nhỏ
+gói: super-500biz | 500 Mbps, văn phòng đông máy
+gói: lux500 | 500 Mbps, có UltraFast Gaming
+## Giấy tờ cần chuẩn bị
+Giấy phép kinh doanh, CCCD của người đại diện, hợp đồng thuê văn phòng. Người đại diện không tự ký thì thêm giấy ủy quyền. Xem [các gói cho doanh nghiệp](index.html#dn).
+**Nguồn:** [Giải pháp Wifi cho văn phòng](https://fpt.vn/tin-tuc/giai-phap-wifi-cho-van-phong-tu-fpt-11426.html), fpt.vn, đăng ngày 31/05/2026. Ảnh: fpt.vn.

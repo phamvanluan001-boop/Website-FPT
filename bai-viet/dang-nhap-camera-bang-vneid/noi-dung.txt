@@ -1,0 +1,24 @@
+﻿Tiêu đề: Ứng dụng camera FPT cho đăng nhập bằng VNeID
+Nhóm: Tin FPT
+Ngày: 13/03/2026
+Mở đầu: FPT Life, ứng dụng xem camera và quản lý thiết bị trong nhà, nay đăng nhập được bằng tài khoản VNeID. Bạn không phải nhớ thêm mật khẩu, và người khác khó chiếm tài khoản hơn.
+Gói: camera-play-4, camera-iq4s, camera-3-trong-ngoai
+---
+## Khác cách cũ ở chỗ nào
+| | Dùng mật khẩu | Dùng VNeID |
+| Phải nhớ | Thêm một mật khẩu | Tài khoản VNeID sẵn có |
+| Lớp bảo vệ | Tùy mật khẩu mạnh hay yếu | Mã OTP, vân tay hoặc khuôn mặt |
+| Rủi ro | Bị dò, bị lừa lấy mật khẩu | Giảm được hai rủi ro này |
+## Vì sao camera cần kỹ hơn
+Ai vào được tài khoản là xem được hình trong nhà bạn. Khi đăng nhập bằng VNeID, hệ thống đối chiếu người dùng với Cơ sở dữ liệu quốc gia về dân cư, nên biết đúng là chủ tài khoản.
+## Hình camera được lưu ở đâu
+Theo FPT, dữ liệu camera trên FPT Life được mã hóa và lưu trên máy chủ đặt tại Việt Nam, vận hành theo tiêu chuẩn Tier III. Đây là một chuẩn quốc tế cho trung tâm dữ liệu.
+## Ai đứng sau tính năng này
+FPT Telecom hợp tác với Trung tâm RAR thuộc Bộ Công an. Hai bên ký hợp đồng ngày 06/01/2026.
+## Dùng cho an toàn
+- Khóa màn hình điện thoại có cài VNeID và FPT Life.
+- Không đưa mã OTP cho ai, kể cả người tự xưng là nhân viên.
+- Không bấm đường link lạ mời đăng nhập VNeID.
+- Muốn người nhà cùng xem thì dùng tính năng chia sẻ, đừng cho mượn tài khoản.
+> FPT Life quản lý cả camera lẫn thiết bị nhà thông minh của FPT. Nhà nhiều thiết bị thì đọc thêm [Internet cho nhà thông minh](tin-internet-cho-nha-thong-minh.html).
+**Nguồn:** [FPT tích hợp VNeID vào ứng dụng quản lý camera và nhà thông minh](https://fpt.vn/tin-tuc/fpt-tich-hop-vneid-vao-ung-dung-quan-ly-camera-va-nha-thong-minh-14049.html), fpt.vn, đăng ngày 13/03/2026. Ảnh: fpt.vn.

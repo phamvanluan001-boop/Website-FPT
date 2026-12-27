@@ -1,0 +1,21 @@
+﻿Tiêu đề: Căn hộ 2 phòng ngủ nên chọn gói nào?
+Nhóm: Chọn gói
+Ngày: 23/06/2026
+Mở đầu: Nhà 2 đến 3 người, dùng cơ bản thì Giga hoặc Giga F1. Nhà 4 đến 5 người hay họp và học online thì Sky hoặc Sky F1. Bản F1 dành cho căn còn góc yếu sóng.
+Gói: giga-f1, sky, sky-f1
+---
+## Nhìn ba thứ trước khi chọn
+**Số người và số máy.** Căn 2 phòng ngủ thường rộng 65 đến 100 m², có 3 đến 4 người. Mỗi người vài máy, cộng tivi và đồ thông minh là đã nhiều.
+**Vách ngăn.** Ít vách, modem đặt ở phòng khách thì một modem thường lo được cả nhà. Vẫn còn phòng yếu sóng thì thêm Mesh.
+**Cách giải trí.** Tối nào cũng xem phim, xem bóng đá thì gói combo gộp luôn Internet và truyền hình, đỡ phải đăng ký hai lần.
+## Bảng chọn nhanh
+| Nhà bạn | Phòng nào cũng có sóng | Còn phòng yếu sóng |
+| 2 đến 3 người, dùng cơ bản | Giga | Giga F1 |
+| 4 đến 5 người, họp và học online | Sky | Sky F1 |
+gói: giga-f1 | 300 Mbps, kèm 1 bộ Mesh
+gói: sky | Tải xuống 1 Gbps, một modem
+gói: sky-f1 | Tải xuống 1 Gbps, kèm 1 bộ Mesh
+> Chưa biết nhà mình có góc yếu sóng không? Đặt modem ở phòng khách, đóng cửa phòng ngủ rồi mở một video ở đó. Xem trơn tru thì chưa cần Mesh.
+## Khi nào nên lấy combo
+Combo Sky có thêm truyền hình FPT Play, giá {combo-sky} mỗi tháng. Nhà không xem tivi thì gói Internet riêng là đủ, xem [bảng giá đủ các gói](index.html#bang-gia).
+**Nguồn:** [Tư vấn chọn gói mạng cho căn hộ 2 phòng ngủ](https://fpt.vn/tin-tuc/tu-van-chon-goi-mang-cho-can-ho-2-phong-ngu-gia-tot-2026-14659.html), fpt.vn, đăng ngày 23/06/2026. Ảnh: fpt.vn.

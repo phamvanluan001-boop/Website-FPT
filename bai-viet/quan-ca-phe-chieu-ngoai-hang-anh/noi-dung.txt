@@ -1,0 +1,27 @@
+﻿Tiêu đề: Quán cà phê muốn chiếu Ngoại hạng Anh cần chuẩn bị gì?
+Nhóm: Truyền hình
+Ngày: 08/01/2026
+Mở đầu: Cần ba thứ: xác nhận gói được phép chiếu ở nơi kinh doanh, gói FPT Play có Ngoại hạng Anh, và đường mạng đủ khỏe cho cả màn hình lẫn khách. Điều đầu tiên phải hỏi trước khi ký.
+Gói: combo-sky, combo-meta, super-300biz
+---
+## Hỏi quyền chiếu trước tiên
+Trang fpt.vn có giới thiệu Combo Sky và Combo Meta cho quán cà phê. Dù vậy, gói nào được chiếu cho khách xem thì phải theo hợp đồng của chính bạn.
+1. Nói rõ địa chỉ đăng ký là quán kinh doanh, không phải nhà ở.
+2. Hỏi gói đó được chiếu cho khách hay không, trên mấy màn hình.
+3. Ghi câu trả lời vào hợp đồng hoặc phụ lục, đừng chỉ nghe nói miệng.
+## Chọn gói theo quán
+| Quán của bạn | Gói nên hỏi | Ngoại hạng Anh xem trên |
+| Chưa có mạng FPT | Combo Sky hoặc Combo Meta | 2 thiết bị cùng lúc |
+| Đã có mạng, 1 màn hình | FPT Play V.VIP 1 | 1 thiết bị |
+| Đã có mạng, 2 màn hình | FPT Play V.VIP 2 | 2 thiết bị cùng lúc |
+gói: combo-sky | Tải xuống 1 Gbps, quán nhỏ và vừa
+gói: combo-meta | 1 Gbps cả hai chiều, quán đông khách hoặc hay livestream
+## Chuẩn bị đường mạng cho ngày có trận
+- **Tách mạng cho khách.** Màn hình và máy tính tiền dùng mạng riêng thì khách đông cũng ít bị ảnh hưởng. Cách làm ở bài [WiFi riêng cho khách](tin-mang-wifi-cho-khach.html).
+- **Cắm dây cho màn hình.** Tivi hoặc FPT Play Box nối dây mạng sẽ đỡ phụ thuộc vào sóng WiFi.
+- **Quán có sân, có lầu** thì hỏi thêm bộ Mesh để sóng đều hơn.
+- **Tivi đời cũ** không cài được ứng dụng thì dùng thêm FPT Play Box.
+## Canh thời gian
+Một mùa giải kéo dài khoảng 9 đến 10 tháng. Đăng ký xong thường cần 24 đến 48 giờ mới có mạng, tùy khu vực. Hãy làm sớm hơn trận lớn vài ngày để còn chạy thử hình và tiếng.
+> Quán cần IP tĩnh, nhiều máy hoặc nhiều chi nhánh thì xem nhóm [Internet cho cửa hàng, doanh nghiệp](index.html#cua-hang).
+**Nguồn:** [Đăng ký gói Ngoại hạng Anh cho quán cà phê](https://fpt.vn/tin-tuc/dang-ky-goi-ngoai-hang-anh-fpt-cho-quan-ca-phe-13667.html), fpt.vn, đăng ngày 08/01/2026. Ảnh: fpt.vn.

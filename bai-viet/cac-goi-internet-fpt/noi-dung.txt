@@ -1,0 +1,32 @@
+﻿Tiêu đề: Các gói Internet FPT khác nhau thế nào?
+Nhóm: Chọn gói
+Ngày: 01/07/2026
+Mở đầu: Khác nhau ở ba thứ: tốc độ tải xuống, tốc độ tải lên và số bộ Mesh kèm theo. Nhìn ba thứ đó theo đúng thứ tự nhà bạn cần là chọn được.
+Gói: giga, sky, meta
+---
+## Đọc tên gói
+- **Giga**: 300 Mbps cả hai chiều.
+- **Sky**: tải xuống 1 Gbps, tải lên 300 Mbps.
+- **Meta**: 1 Gbps cả hai chiều.
+- **F-Game**: dành cho người chơi game, có Ultra Fast.
+- **F1, F2** đứng sau tên gói: kèm thêm một hoặc hai bộ Mesh.
+- **Combo V.VIP**: Internet kèm truyền hình FPT Play.
+## Chọn theo người dùng
+| Bạn là | Gói nên xem |
+| Sinh viên, người ở một mình | Giga |
+| Người làm việc tại nhà | Sky |
+| Gia đình 4 đến 5 người | Sky hoặc Sky F1 |
+| Nhà nhiều tầng | Sky F2 |
+| Hay livestream, gửi dữ liệu lớn | Meta |
+| Chơi game nhiều | F-Game hoặc Meta |
+| Thích xem truyền hình, bóng đá | Combo Sky |
+gói: giga | 300 Mbps cả hai chiều
+gói: sky | Tải xuống 1 Gbps
+gói: meta | 1 Gbps cả hai chiều
+## Ba lỗi hay gặp khi chọn
+**Chỉ nhìn tốc độ.** Gói nhanh mà sóng không tới phòng ngủ thì vẫn chậm.
+**Bỏ qua tải lên.** Người livestream hoặc gửi video cho khách mới thấy con số này quan trọng thế nào.
+**Trả tiền cho thứ không dùng.** Nhà không mở tivi thì chưa cần combo.
+## Xem giá nơi bạn ở
+Giá tháng thay đổi theo khu vực. Vào [bảng giá](index.html#bang-gia), chọn tỉnh hoặc phường, cả bảng đổi theo. Chưa chắc chọn gì thì xem phần [chọn gói theo căn nhà](index.html#chon-theo-nha).
+**Nguồn:** [Bảng giá các gói Internet FPT cho cá nhân, gia đình](https://fpt.vn/tin-tuc/cac-goi-internet-10083.html), fpt.vn, đăng ngày 01/07/2026. Ảnh: fpt.vn.

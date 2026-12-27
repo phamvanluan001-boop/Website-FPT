@@ -1,0 +1,26 @@
+﻿Tiêu đề: Modem và router khác nhau thế nào?
+Nhóm: WiFi và Internet
+Ngày: 03/12/2026
+Mở đầu: Modem nhận tín hiệu từ sợi cáp của nhà mạng. Router chia mạng đó cho các máy trong nhà. Modem WiFi đi kèm gói cước làm cả hai việc, nên nhiều nhà không cần mua thêm router.
+Gói: sky, sky-f1, meta-f1
+---
+## Mỗi thiết bị làm việc gì
+**Modem quang** (còn gọi là ONT) đổi tín hiệu ánh sáng trong cáp quang thành dữ liệu để máy móc dùng được.
+**Router** nhận mạng đã có sẵn rồi chia cho điện thoại, laptop, tivi bằng dây hoặc bằng WiFi.
+**Modem WiFi** gộp cả hai việc trong một hộp. Điện thoại, tivi nối thẳng vào nó là có mạng.
+## Router có thay được modem không
+Không. Router thường không cắm được cáp quang nên vẫn cần modem quang đứng trước. Ngược lại, đã có modem WiFi thì không bắt buộc phải có router.
+## Khi nào nên mua thêm
+| Tình huống | Nên nghĩ tới |
+| Phòng xa, tầng trên yếu sóng | Bộ Mesh, hoặc Access Point nối dây |
+| Nhiều máy vào cùng lúc, thiết bị cũ không theo kịp | Modem hoặc router chuẩn mới hơn |
+| Cần tính năng riêng, ví dụ quản lý giờ lên mạng của trẻ | Router có tính năng đó |
+| Phòng nào cũng dùng tốt | Không cần mua gì |
+Thêm router không làm gói cước nhanh lên. Nó chỉ giúp những chỗ trước đây sóng yếu.
+## Thử ba việc trước khi mua
+1. Đưa modem ra chỗ thoáng, gần giữa nhà.
+2. Cắm dây mạng từ modem vào laptop rồi đo tốc độ.
+3. Đo lại bằng WiFi ở phòng xa nhất.
+> Cắm dây thì nhanh mà phòng xa lại chậm: nhà bạn thiếu sóng, không thiếu tốc độ. Lúc này thêm bộ phát hợp lý hơn đổi gói.
+Đọc thêm: [Access Point là gì](tin-access-point-la-gi.html) và [Mesh hay bộ kích sóng](tin-mesh-hay-bo-kich-song.html).
+**Nguồn:** [So sánh Modem Wi-Fi vs Router Wi-Fi](https://fpt.vn/tin-tuc/modem-wifi-vs-router-wifi-16082.html), fpt.vn, đăng ngày 03/12/2026. Ảnh: fpt.vn.

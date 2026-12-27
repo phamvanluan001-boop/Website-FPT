@@ -1,0 +1,24 @@
+﻿Tiêu đề: Homestay nên dùng Internet bao nhiêu Mbps?
+Nhóm: Chọn gói
+Ngày: 01/04/2026
+Mở đầu: Homestay 1 đến 3 phòng cần khoảng 100 Mbps, 4 đến 7 phòng cần 200 đến 300 Mbps, trên 8 phòng nên có từ 300 Mbps tới 1 Gbps.
+Gói: super-300biz, sky-f2, meta-f1
+---
+## Tính theo số phòng
+| Quy mô | Tốc độ nên có |
+| 1 đến 3 phòng | 100 Mbps |
+| 4 đến 7 phòng | 200 đến 300 Mbps |
+| Trên 8 phòng | 300 Mbps đến 1 Gbps |
+Mỗi phòng thường có 2 đến 3 khách, ai cũng mang điện thoại, nhiều người mang thêm laptop. Kiểu phòng giường tầng còn đông hơn. Buổi tối là lúc mọi người cùng về phòng và cùng mở mạng.
+## Sóng phải tới từng phòng
+Nhà nhiều tầng, nhiều phòng thì một modem ở quầy lễ tân khó phủ hết. Cần thêm điểm phát ở gần nơi khách ngủ.
+- Mỗi tầng nên có một điểm phát.
+- Chọn thiết bị hai băng tần và WiFi 6. Theo fpt.vn, loại này chịu được 20 đến 30 thiết bị cùng lúc.
+- Bật chuẩn bảo mật WPA3 nếu thiết bị hỗ trợ.
+- Tách một mạng riêng cho máy tính, camera của nhà, khách dùng mạng khác.
+anh-2.jpg | Gói Super 300Biz kèm bộ định tuyến riêng và một bộ phát WiFi.
+## Chọn gói
+gói: super-300biz | 300 Mbps, có bộ định tuyến và bộ phát riêng cho nơi đông người
+gói: sky-f2 | Homestay nhỏ trong nhà ở, cần sóng nhiều tầng
+Nhà có vài phòng cho thuê thì gói gia đình kèm Mesh thường đã ổn. Từ 8 phòng trở lên, hoặc có quán cà phê bên dưới, nên hỏi gói doanh nghiệp. Các gói này nằm ở [phần Internet doanh nghiệp](index.html#dn).
+**Nguồn:** [Homestay có cần Internet tốc độ cao không?](https://fpt.vn/tin-tuc/homestay-co-can-internet-toc-do-cao-11427.html), fpt.vn, đăng ngày 01/04/2026. Ảnh: fpt.vn.

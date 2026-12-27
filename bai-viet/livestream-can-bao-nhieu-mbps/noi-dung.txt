@@ -1,0 +1,28 @@
+﻿Tiêu đề: Livestream cần tải lên bao nhiêu Mbps?
+Nhóm: Chọn gói
+Ngày: 24/03/2026
+Mở đầu: Bán hàng qua livestream nên có từ 10 Mbps tải lên trở lên, còn dư càng tốt. Con số cần nhìn là tốc độ tải lên, không phải tải xuống.
+Gói: meta, meta-f1, sky
+---
+## Vì sao là tải lên
+Người xem kéo hình về, còn bạn đẩy hình đi. Gói có tải xuống rất cao mà tải lên thấp thì buổi live vẫn nhòe và đứng hình.
+## Mức tham khảo theo từng nền tảng
+| Chất lượng hình | YouTube | Facebook | TikTok |
+| 720p, 30 hình/giây | 4 Mbps | 2 đến 5,4 Mbps | 5 Mbps |
+| 720p, 60 hình/giây | 6 Mbps | 3 đến 8 Mbps | 6,2 Mbps |
+| 1080p, 30 hình/giây | 10 Mbps | 4 đến 8 Mbps | 6,2 Mbps |
+| 1080p, 60 hình/giây | 12 Mbps | 6 đến 12 Mbps | 7,4 Mbps |
+| 4K, 30 hình/giây | 30 Mbps | | |
+| 4K, 60 hình/giây | 35 Mbps | | |
+Bảng này chỉ tính một buổi live. Trong nhà còn người họp video hay gửi tệp thì cộng thêm vào.
+## Chọn gói
+gói: sky | Tải lên 300 Mbps, dư cho một buổi live
+gói: meta | Tải lên 1 Gbps, hợp khi live nhiều máy hoặc 4K
+Sky đã đủ cho người mới bắt đầu. Meta đáng tiền khi shop có vài phòng live chạy cùng lúc.
+## Mẹo cho buổi live êm
+- Cắm dây mạng từ modem tới máy live. Dây ổn định hơn sóng.
+- Phải dùng WiFi thì đứng gần modem, bớt vật cản.
+- Đo tốc độ ngay tại chỗ sẽ live, bằng đúng chiếc máy sẽ dùng.
+- Tạm dừng các máy đang tải tệp nặng.
+Chưa rõ Mbps là gì? Đọc [Mbps khác MB/s thế nào](tin-mbps-va-mbs-khac-nhau.html).
+**Nguồn:** [Livestream cần tốc độ mạng bao nhiêu?](https://fpt.vn/tin-tuc/livestream-can-toc-do-mang-bao-nhieu-10385.html), fpt.vn, đăng ngày 24/03/2026. Ảnh: fpt.vn.

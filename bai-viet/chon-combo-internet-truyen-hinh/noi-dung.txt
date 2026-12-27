@@ -1,0 +1,25 @@
+﻿Tiêu đề: Nên chọn combo Internet truyền hình nào?
+Nhóm: Chọn gói
+Ngày: 31/07/2026
+Mở đầu: Nhà 1 đến 2 người chọn Combo Giga. Nhà 3 đến 5 người chọn Combo Sky. Cần tải lên mạnh để livestream hay làm việc online thì chọn Combo Meta.
+Gói: combo-giga, combo-sky, combo-meta
+---
+## Trong combo có gì
+- Đường Internet cáp quang và modem WiFi 6.
+- FPT Play với gần 120 kênh truyền hình, phim điện ảnh, phim bộ, hoạt hình.
+- Trọn vẹn Ngoại hạng Anh.
+Xem được trên tivi thông minh, điện thoại, máy tính bảng, máy tính và FPT Play Box.
+## Ba combo chính
+| Combo | Tải xuống | Tải lên | Hợp với |
+| Giga V.VIP | 300 Mbps | 300 Mbps | 1 đến 2 người, xem truyền hình cơ bản |
+| Sky V.VIP | 1 Gbps | 300 Mbps | 3 đến 5 người, nhiều máy cùng lúc |
+| Meta V.VIP | 1 Gbps | 1 Gbps | Livestream bán hàng, làm việc online |
+gói: combo-giga | Nhà ít người, ít thiết bị
+gói: combo-sky | Nhà đông người, nhiều màn hình
+gói: combo-meta | Cần tải lên cao
+Ở các phường của Hà Nội và TP.HCM, Combo Giga không nằm trong bảng giá chung. Hãy xem từ Combo Sky, hoặc hỏi nhân viên.
+## Combo có lợi hơn mua riêng không
+Combo Sky hơn Internet Sky {chênh combo-sky sky} mỗi tháng, tốc độ như nhau. Đó là phần trả thêm cho truyền hình. Nhà xem truyền hình đều thì đáng, còn cả tháng không mở tivi thì thôi.
+> Hỏi rõ trước khi ký: tài khoản xem được trên mấy thiết bị cùng lúc, và Ngoại hạng Anh xem được trên mấy thiết bị.
+Đã có mạng rồi, chỉ muốn xem bóng đá? Đọc bài [gói nào xem được Ngoại hạng Anh](tin-goi-nao-xem-ngoai-hang-anh.html).
+**Nguồn:** [Nên chọn Combo Internet - Truyền hình FPT nào?](https://fpt.vn/tin-tuc/nen-chon-combo-internet-truyen-hinh-fpt-nao-14961.html), fpt.vn, đăng ngày 31/07/2026. Ảnh: fpt.vn.

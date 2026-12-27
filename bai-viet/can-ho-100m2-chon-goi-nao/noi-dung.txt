@@ -1,0 +1,24 @@
+﻿Tiêu đề: Căn hộ 100 m² nên chọn gói Internet nào?
+Nhóm: Chọn gói
+Ngày: 26/06/2026
+Mở đầu: Nhà thiết kế mở, ít vách ngăn thì một bộ Mesh là vừa, chọn Giga F1 hoặc Sky F1. Nhiều phòng, tường bê tông hay hành lang dài thì lấy Sky F2 để có hai bộ.
+Gói: giga-f1, sky-f1, sky-f2
+Chú thích ảnh: Bên trái dùng một modem, bên phải có thêm bộ Mesh ở các phòng xa.
+---
+## Căn 100 m² thường ra sao
+Cỡ này hay có 2 đến 3 phòng ngủ, phòng khách, bếp và ban công riêng. Tường bê tông, vách thạch cao và cửa gỗ đều làm sóng yếu đi khi đi qua.
+Nhà thường có 4 đến 6 người, cùng lúc 20 đến 35 thiết bị: điện thoại, laptop, tivi, máy tính bảng và đồ thông minh. Nhiều phòng, nhiều máy nên một modem hay hụt ở phòng cuối.
+## Chọn theo mặt bằng
+gói: giga-f1 | Nhà mở, ít vách ngăn, nhu cầu vừa phải. Kèm 1 bộ Mesh
+gói: sky-f1 | 1 đến 2 phòng ngủ, nhiều máy dùng cùng lúc. Kèm 1 bộ Mesh
+gói: sky-f2 | Nhiều phòng ngủ, tường bê tông, hành lang dài. Kèm 2 bộ Mesh
+Sky F2 hơn Sky F1 {chênh sky-f2 sky-f1} mỗi tháng. Nếu đang phân vân vì phòng cuối hay mất sóng, khoản chênh này đáng tiền hơn là nâng tốc độ.
+## Đặt modem và Mesh
+1. Modem ở phòng khách hoặc kệ giữa nhà, chỗ thoáng.
+2. Đừng để trong hộc tủ tivi, đừng để sát đất.
+3. Mesh ở giữa hành lang hoặc ngay cửa phòng ngủ, nơi vẫn bắt được sóng tốt từ modem.
+4. Tivi phòng khách và laptop ở gần nên bắt sóng 5 GHz. Máy ở xa, sau vách và đồ thông minh hợp với sóng 2.4 GHz.
+Hai loại sóng này khác nhau thế nào, xem [bài về băng tần WiFi](tin-bang-tan-2-4-5-6-ghz.html).
+## Ở chung cư cần lưu ý gì
+Thời gian triển khai thường 24 đến 48 giờ sau khi xong hợp đồng điện tử, và còn tùy giờ làm việc của ban quản lý tòa nhà. Hãy hỏi trước ban quản lý về giờ thi công và đường đi dây.
+**Nguồn:** [Căn hộ 100m² nên lắp mạng gì?](https://fpt.vn/tin-tuc/can-ho-100m-nen-lap-mang-gi-wifi-fpt-cho-can-dien-tich-lon-14701.html), fpt.vn, đăng ngày 26/06/2026. Ảnh: fpt.vn.

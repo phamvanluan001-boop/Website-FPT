@@ -1,0 +1,30 @@
+﻿Tiêu đề: Đăng ký gói nào để xem Ngoại hạng Anh tại nhà?
+Nhóm: Truyền hình
+Ngày: 31/07/2026
+Mở đầu: Nhà chưa có mạng FPT thì chọn combo Internet kèm FPT Play. Nhà đã có mạng thì chỉ cần thêm gói FPT Play V.VIP 1 hoặc V.VIP 2. FPT Play có bản quyền giải này tại Việt Nam đến hết mùa 2030/31.
+Gói: combo-giga, combo-sky, combo-meta
+---
+## Nhà bạn đã có mạng hay chưa
+| Nhà bạn | Nên đăng ký | Ngoại hạng Anh xem được trên |
+| Chưa có mạng FPT | Combo Internet và FPT Play | 2 thiết bị cùng lúc |
+| Đã có mạng, xem một chỗ | FPT Play V.VIP 1 | 1 thiết bị |
+| Đã có mạng, xem hai chỗ | FPT Play V.VIP 2 | 2 thiết bị cùng lúc |
+Các kênh và phim khác thì cả ba cách đều xem được trên 5 thiết bị cùng lúc. V.VIP 1 và V.VIP 2 là gói nội dung, không kèm đường truyền Internet.
+## Chọn combo theo số người
+gói: combo-giga | 300 Mbps, hợp nhà ít người
+gói: combo-sky | Tải xuống 1 Gbps, hợp nhà đông người, nhiều màn hình
+gói: combo-meta | 1 Gbps cả hai chiều, cho người hay livestream, gửi tệp lớn
+Ba gói đều đủ nhanh để xem bóng đá. Khác nhau ở chỗ lúc đó trong nhà còn bao nhiêu người dùng mạng. So kỹ hơn thì đọc [chọn combo Internet truyền hình](tin-chon-combo-internet-truyen-hinh.html).
+## Xem được những gì
+- Đủ 380 trận mỗi mùa, phát trực tiếp.
+- Xem lại cả trận hoặc chỉ xem đoạn tóm tắt.
+- Nhiều luồng bình luận tiếng Việt để chọn.
+- Hình Full HD hoặc 4K, tùy trận và tùy thiết bị.
+Mở được trên tivi thông minh, điện thoại, máy tính bảng, máy tính và đầu thu FPT Play Box. Tivi đời cũ không cài được ứng dụng thì cắm thêm FPT Play Box.
+## Các bước đăng ký
+1. Chọn gói, để lại họ tên, số điện thoại và địa chỉ.
+2. Nhân viên gọi xác nhận gói, tra hạ tầng ở địa chỉ đó và hẹn lịch.
+3. Nhân viên kỹ thuật tới đặt modem, nối FPT Play Box nếu bạn có đăng ký.
+4. Kích hoạt tài khoản FPT Play rồi xem.
+> Combo đang có ưu đãi riêng, xem ở phần [khuyến mãi](index.html#km). Mỗi ưu đãi một điều kiện, nên hỏi rõ trước khi ký.
+**Nguồn:** [Gói Internet truyền hình nào xem được Ngoại hạng Anh?](https://fpt.vn/tin-tuc/lap-goi-internet-truyen-hinh-nao-xem-duoc-ngoai-hang-anh-14965.html), fpt.vn, đăng ngày 31/07/2026. Ảnh: fpt.vn.

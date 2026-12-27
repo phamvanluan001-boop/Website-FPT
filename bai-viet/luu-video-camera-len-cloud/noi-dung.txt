@@ -1,0 +1,35 @@
+﻿Tiêu đề: Lưu video camera lên Cloud khác thẻ nhớ thế nào?
+Nhóm: Camera
+Ngày: 25/06/2026
+Mở đầu: Cloud gửi video lên máy chủ của nhà cung cấp, nên camera bị tháo mất thì video đã gửi vẫn còn. Thẻ nhớ rẻ hơn và không cần mạng để ghi, nhưng mất camera là mất luôn video.
+Gói: camera-play-4, camera-iq4s, camera-3-trong-ngoai
+---
+## So hai cách
+| | Thẻ nhớ | Cloud |
+| Video nằm ở | Trong camera | Máy chủ của nhà cung cấp |
+| Cần mạng để ghi | Không | Có |
+| Camera bị lấy mất | Mất video | Vẫn còn phần đã gửi |
+| Tiền | Mua thẻ | Trả theo gói |
+| Khi đầy | Phải thay thẻ hoặc bị ghi đè | Quá số ngày của gói thì bị ghi đè |
+## Video đi đường nào
+anh-2.jpg | Các camera gửi hình lên Cloud, bạn xem lại bằng ứng dụng trên điện thoại.
+1. Camera quay và nén video cho nhẹ.
+2. Video đi qua mạng nhà bạn lên máy chủ.
+3. Bạn mở ứng dụng, chọn camera, kéo tới giờ cần xem.
+Có hai kiểu ghi: ghi suốt cả ngày, hoặc chỉ ghi khi có chuyển động. Kiểu sau nhẹ mạng và tốn ít chỗ hơn.
+## Nên lưu mấy ngày
+- **Nhà ở:** 7 ngày, nếu chỉ cần xem lại chuyện vừa xảy ra.
+- **Cửa hàng, văn phòng nhỏ:** 14 đến 30 ngày.
+- **Doanh nghiệp:** 60 đến 90 ngày, khi cần giữ làm bằng chứng lâu hơn.
+Đây là các mức thường gặp. Số ngày và giá của camera FPT xem ở phần [camera](index.html#camera). Có chuyện thì tải đoạn video về máy ngay, vì quá hạn là bị ghi đè.
+## Có lo bị lộ hình không
+Nơi làm kỹ sẽ mã hóa video cả lúc gửi lẫn lúc lưu, nên hỏi trước điều này. Phần còn lại là ở mình:
+- Đặt mật khẩu mạnh, không dùng chung với tài khoản khác.
+- Bật đăng nhập hai lớp nếu ứng dụng có.
+- Chia sẻ quyền xem cho người nhà, đừng đưa tài khoản cho người ngoài.
+- Thỉnh thoảng xem lại những máy nào đang đăng nhập.
+Ứng dụng FPT Life còn cho [đăng nhập bằng VNeID](tin-dang-nhap-camera-bang-vneid.html).
+## Khi nào thẻ nhớ vẫn hợp hơn
+Khi nơi đặt camera không có Internet ổn định, ví dụ kho ở xa, hoặc bạn không muốn trả thêm hằng tháng. Lúc đó hãy tính trước [thẻ chứa được mấy ngày](tin-the-nho-camera-64gb.html).
+> Camera chỉ lưu Cloud thì mất mạng là không ghi được. Hỏi trước xem mẫu bạn chọn có ghi tạm vào thẻ không.
+**Nguồn:** [Cloud Camera là gì?](https://fpt.vn/tin-tuc/cloud-camera-la-gi-hieu-ro-truoc-khi-lap-camera-luu-dam-may-14697.html), fpt.vn, đăng ngày 25/06/2026. Ảnh: fpt.vn.

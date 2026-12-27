@@ -1,0 +1,25 @@
+﻿Tiêu đề: Internet Giga và Sky khác nhau ở đâu?
+Nhóm: Chọn gói
+Ngày: 22/07/2026
+Mở đầu: Khác ở tốc độ tải xuống. Giga là 300 Mbps, Sky là 1 Gbps. Tải lên của hai gói bằng nhau, cùng 300 Mbps, và đều kèm modem WiFi 6.
+Gói: giga, sky, sky-f1
+---
+## Đặt cạnh nhau
+| | Giga | Sky |
+| Tải xuống | 300 Mbps | 1 Gbps |
+| Tải lên | 300 Mbps | 300 Mbps |
+| Modem | WiFi 6 | WiFi 6 |
+| Giá toàn quốc | {giga@toan-quoc} | {sky@toan-quoc} |
+| Phường ở Hà Nội | {giga@ha-noi-noi-thanh} | {sky@ha-noi-noi-thanh} |
+| Phường ở TP.HCM | {giga@tp-hcm-noi-thanh} | {sky@tp-hcm-noi-thanh} |
+Giá mỗi tháng, đã gồm VAT, chưa gồm phí hòa mạng.
+## Tốc độ tải xuống dùng vào việc gì
+Xem phim, tải game, tải tài liệu, cập nhật phần mềm. Một tệp 10 GB, tính theo lý thuyết, Giga cần khoảng 4 phút rưỡi còn Sky khoảng 1 phút 20 giây.
+Tải lên thì dùng khi gửi tệp, họp video, livestream. Hai gói bằng nhau ở khoản này. Cần tải lên mạnh hơn thì xem Internet Meta, 1 Gbps cả hai chiều.
+## Vậy khi nào chọn Giga
+Khi nơi bạn ở Giga rẻ hơn, và nhà chỉ lướt web, học online, xem một, hai tivi. Còn nơi nào hai gói cùng giá thì Sky có lợi hơn.
+gói: giga | Đủ cho nhà ít người, dùng vừa phải
+gói: sky | Hợp với nhà nhiều máy, hay tải tệp lớn
+## F1, F2, F3 nghĩa là gì
+Chữ F kèm số cho biết trong gói có thêm mấy bộ Mesh. F1 có một bộ, F2 có hai, F3 có ba. Tốc độ vẫn như gói gốc. Nhà nhiều tầng nên nhìn con số này trước, rồi mới nhìn tốc độ.
+**Nguồn:** [So sánh gói GIGA và SKY FPT](https://fpt.vn/tin-tuc/so-sanh-goi-giga-va-sky-fpt-14879.html), fpt.vn, đăng ngày 22/07/2026. Ảnh: fpt.vn.

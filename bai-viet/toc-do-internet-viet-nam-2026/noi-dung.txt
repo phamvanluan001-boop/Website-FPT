@@ -1,0 +1,26 @@
+﻿Tiêu đề: Internet Việt Nam đứng thứ mấy thế giới năm 2026?
+Nhóm: WiFi và Internet
+Ngày: 01/12/2026
+Mở đầu: Tháng 10/2026, Internet cố định của Việt Nam đứng thứ 7 thế giới với 320,28 Mbps, Internet di động đứng thứ 11 với 196,17 Mbps. Đây là số liệu của Ookla, đơn vị làm công cụ đo Speedtest.
+Gói: giga, sky, meta
+---
+## Đứng cạnh các nước trong khu vực
+| Nước | Cố định (Mbps) | Hạng | Di động (Mbps) | Hạng |
+| Singapore | 489,51 | 1 | 169,50 | 15 |
+| Việt Nam | 320,28 | 7 | 196,17 | 11 |
+| Thái Lan | 306,26 | 8 | 133,31 | 36 |
+| Malaysia | 187,81 | 44 | 169,05 | 17 |
+| Philippines | 121,11 | 65 | 68,32 | 73 |
+| Indonesia | 54,74 | 111 | 74,07 | 63 |
+Trong Đông Nam Á, Việt Nam đứng thứ hai về Internet cố định và dẫn đầu về di động.
+## Chưa đầy hai năm, số đo tăng gấp đôi
+| Thời điểm | Internet cố định | Hạng thế giới |
+| Tháng 12/2024 | 159,32 Mbps | 35 |
+| Tháng 7/2026 | 307,11 Mbps | 7 |
+| Tháng 10/2026 | 320,28 Mbps | 7 |
+Một phần nhờ cáp quang. Theo Bộ Khoa học và Công nghệ, cáp quang đã tới 100% xã, phường và khoảng 86% hộ gia đình đang dùng. Sóng 5G phủ khoảng 91,9% dân số vào tháng 6/2026.
+## Con số này nói gì về mạng nhà bạn
+Đây là số trung vị: một nửa số lần đo cao hơn, một nửa thấp hơn. Nó không phải tốc độ tối đa, cũng không phải tốc độ của một gói cụ thể.
+Muốn so với nhà mình, hãy đo khi cắm dây mạng hoặc đứng gần modem. Đo ở phòng xa thì bạn đang đo sóng WiFi nhiều hơn là đo đường truyền. Số đo thấp hơn hẳn so với gói? Xem [vì sao đo được ít hơn số ghi trên gói](tin-mbps-va-mbs-khac-nhau.html).
+> Xếp hạng thay đổi theo từng tháng. Số trong bài là kỳ tháng 10/2026.
+**Nguồn:** [Xếp hạng tốc độ Internet Việt Nam so với thế giới](https://fpt.vn/tin-tuc/xep-hang-toc-do-internet-viet-nam-16051.html), fpt.vn, đăng ngày 01/12/2026. Ảnh: fpt.vn.

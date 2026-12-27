@@ -1,0 +1,30 @@
+﻿Tiêu đề: Access Point là gì, nhà nào nên dùng?
+Nhóm: WiFi và Internet
+Ngày: 23/11/2026
+Mở đầu: Access Point là bộ phát WiFi nối dây mạng về modem. Nó đưa sóng tới chỗ modem không với tới và chạy ổn định vì lấy mạng qua dây. Hợp nhà nhiều tầng, văn phòng và quán.
+Gói: sky-f1, sky-f2, lux500
+---
+## Hoạt động ra sao
+anh-2.jpg | Internet vào modem, modem nối dây sang Access Point, Access Point phát WiFi cho các máy.
+Access Point lấy mạng qua dây rồi phát WiFi ngay tại chỗ nó đứng. Việc quản lý và chia mạng vẫn do modem lo. Thêm Access Point cũng không làm gói cước nhanh lên.
+## So với các cách khác
+| Thiết bị | Lấy mạng bằng | Hợp khi |
+| Access Point | Dây mạng | Kéo được dây tới nơi cần sóng |
+| Mesh | Sóng hoặc dây | Nhà nhiều tầng, cần sóng đều nhiều phòng |
+| Bộ kích sóng | Sóng | Chỉ một góc nhỏ yếu sóng, khó đi dây |
+| Router | Dây từ modem | Cần chia và quản lý mạng |
+Riêng hai loại ở giữa có [bài so sánh Mesh và bộ kích sóng](tin-mesh-hay-bo-kich-song.html).
+## Cần mấy bộ
+Nhà ở thường một đến hai bộ là đủ, tùy diện tích và số tầng. Văn phòng, quán thì tính theo diện tích và số người dùng cùng lúc.
+## Đặt ở đâu
+- Giữa khu cần sóng, trên cao hoặc gần trần.
+- Không để trong tủ kín, sau vật lớn hoặc cạnh thiết bị gây nhiễu.
+- Không đặt hai bộ quá gần nhau.
+- Các bộ dùng chung tên WiFi và mật khẩu, đi lại trong nhà không phải chọn lại mạng.
+Có loại nhận điện luôn qua dây mạng, gọi là PoE. Loại này hợp gắn trần vì chỉ cần một sợi dây.
+> Đang xây hoặc sửa nhà thì đi sẵn dây mạng lên từng tầng. Sau này muốn thêm bộ phát chỉ việc cắm vào.
+## Gói có kèm thêm bộ phát
+gói: sky-f1 | Tải xuống 1 Gbps, kèm 1 bộ Mesh
+gói: sky-f2 | Tải xuống 1 Gbps, kèm 2 bộ Mesh
+gói: lux500 | Dành cho quán cà phê, phòng game
+**Nguồn:** [Access Point là gì?](https://fpt.vn/tin-tuc/access-point-la-gi-15954.html), fpt.vn, đăng ngày 23/11/2026. Ảnh: fpt.vn.

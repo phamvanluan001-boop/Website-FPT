@@ -1,0 +1,27 @@
+﻿Tiêu đề: WiFi 4, 5, 6, 6E và 7 khác nhau thế nào?
+Nhóm: WiFi và Internet
+Ngày: 30/10/2026
+Mở đầu: Số càng lớn thì chuẩn càng mới, tốc độ tối đa cao hơn và phục vụ nhiều máy tốt hơn. Đa số gia đình dùng WiFi 6 là hợp. WiFi 7 đáng xem khi bạn đã có máy hỗ trợ.
+Gói: sky, meta, speedx1
+---
+## Bảng so sánh
+| Chuẩn | Ra mắt | Băng tần | Tốc độ tối đa |
+| WiFi 4 | 2009 | 2.4 và 5 GHz | 600 Mbps |
+| WiFi 5 | 2013 | 5 GHz | 6,9 Gbps |
+| WiFi 6 | 2019 | 2.4 và 5 GHz | 9,6 Gbps |
+| WiFi 6E | 2021 | 2.4, 5 và 6 GHz | 9,6 Gbps |
+| WiFi 7 | 2024 | 2.4, 5 và 6 GHz | 46 Gbps |
+Đây là con số tối đa trên giấy. Tốc độ bạn nhận được còn tùy gói cước, máy đang dùng, khoảng cách và tường ngăn.
+## Máy cũ có dùng được modem mới không
+Được. Modem WiFi 6 vẫn nhận điện thoại WiFi 4, WiFi 5, nhưng máy nào chạy theo chuẩn của máy đó. Muốn dùng hết tính năng mới thì cả modem lẫn máy phải cùng chuẩn.
+## Xem máy mình đang ở chuẩn nào
+- **Máy tính Windows:** mở Settings, vào Network & Internet, chọn Wi-Fi, mở thuộc tính của mạng rồi tìm dòng Protocol. Dòng này ghi 802.11n là WiFi 4, 802.11ac là WiFi 5, 802.11ax là WiFi 6, 802.11be là WiFi 7.
+- **Điện thoại:** nhiều máy không hiện thẳng tên chuẩn. Hãy tra thông số theo đúng tên máy trên trang của hãng.
+## Nên chọn chuẩn nào
+**WiFi 5** đủ cho học, xem phim, làm việc tại nhà ở mức thường.
+**WiFi 6** hợp nhà có nhiều điện thoại, laptop, tivi và camera cùng nối mạng.
+**WiFi 6E** hợp nơi có quá nhiều WiFi hàng xóm, khi máy của bạn đã hỗ trợ.
+**WiFi 7** hợp người hay truyền tệp rất lớn và muốn dùng lâu dài.
+> Đổi chuẩn mới không tự chữa được chỗ khuất sóng. Nhà nhiều tầng, tường dày vẫn cần thêm bộ phát.
+Các gói Internet cá nhân trên trang này đi kèm modem WiFi 6, nhóm SpeedX dùng WiFi 7. Xem [khi nào nên lấy WiFi 7](index.html#wifi-6-hay-7).
+**Nguồn:** [Các chuẩn WiFi phổ biến hiện nay](https://fpt.vn/tin-tuc/cac-chuan-wifi-15746.html), fpt.vn, đăng ngày 30/10/2026. Ảnh: fpt.vn.

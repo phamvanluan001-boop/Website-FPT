@@ -1,0 +1,30 @@
+﻿Tiêu đề: Nên mua Mesh hay bộ kích sóng WiFi?
+Nhóm: WiFi và Internet
+Ngày: 15/12/2026
+Mở đầu: Một phòng yếu sóng thì bộ kích sóng là đủ và đỡ tốn. Nhiều phòng, nhiều tầng cùng yếu thì nên dùng Mesh. Cả hai chỉ mở rộng vùng sóng, không làm gói cước nhanh lên.
+Gói: giga-f1, sky-f1, sky-f2
+---
+## Hai loại làm việc khác nhau
+**Bộ kích sóng** (repeater) bắt sóng từ modem rồi phát tiếp. Chỉ cần mua một cái, thường không phải kéo dây, nhưng tốc độ ở phía sau nó hay giảm.
+**Mesh** gồm nhiều bộ làm việc với nhau như một hệ thống, thường dùng chung một tên WiFi. Các bộ nối nhau bằng sóng hoặc bằng dây mạng, nối dây thì ổn định hơn.
+## Chọn theo tình trạng nhà bạn
+| Nhà bạn | Nên chọn |
+| Một phòng hoặc một góc yếu, gần đó vẫn có sóng tốt | Bộ kích sóng |
+| Nhiều phòng, nhiều tầng đều yếu | Mesh |
+| Đã có dây mạng tới nơi cần sóng | Access Point, hoặc Mesh nối dây |
+| Nhà hai tầng, cả hai tầng vẫn ổn | Chưa cần mua gì |
+Nhà hai tầng mà chỉ yếu một phòng thì cũng không bắt buộc dùng Mesh.
+## Lỗi hay gặp: đặt ngay chỗ mất sóng
+anh-2.jpg | Đặt ở quãng giữa, nơi vẫn còn bắt được sóng tốt.
+Thiết bị phải bắt được sóng thì mới có cái để phát tiếp. Đặt ngay trong phòng đã mất sóng thì mua loại nào cũng không ăn thua. Hãy đặt ở quãng giữa modem và phòng đó, chỗ thoáng, không trong tủ.
+Vài điều khác nên nhớ:
+- Đừng nối tiếp nhiều bộ kích sóng, mạng sẽ khó ổn định.
+- Bộ Mesh mua thêm phải tương thích với hệ đang dùng.
+- Đừng chỉ nhìn vạch sóng, hãy đo tốc độ tại chỗ bạn hay ngồi.
+> Trước khi mua, thử đưa modem lên cao, ra chỗ thoáng gần giữa nhà. Có khi vậy là đủ.
+## Gói có sẵn bộ Mesh
+gói: giga-f1 | 300 Mbps, kèm 1 bộ Mesh
+gói: sky-f1 | Tải xuống 1 Gbps, kèm 1 bộ Mesh
+gói: sky-f2 | Tải xuống 1 Gbps, kèm 2 bộ Mesh
+Sky F1 hơn Sky {chênh sky-f1 sky} mỗi tháng. Nhà ba tầng cần mấy bộ thì xem [bài riêng về nhà 3 tầng](tin-wifi-cho-nha-3-tang.html).
+**Nguồn:** [So sánh Mesh WiFi và Repeater](https://fpt.vn/tin-tuc/mesh-wifi-va-repeater-16198.html), fpt.vn, đăng ngày 15/12/2026. Ảnh: fpt.vn.

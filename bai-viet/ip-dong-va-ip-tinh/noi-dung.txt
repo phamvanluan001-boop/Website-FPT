@@ -1,0 +1,29 @@
+﻿Tiêu đề: IP động và IP tĩnh: bạn cần loại nào?
+Nhóm: WiFi và Internet
+Ngày: 01/12/2026
+Mở đầu: Nhà ở dùng IP động là đủ, máy tự nhận địa chỉ và bạn không phải làm gì. IP tĩnh dành cho nơi cần truy cập từ xa vào máy chủ, camera hoặc phần mềm qua một địa chỉ cố định.
+Gói: super-300biz-plus, super-500biz-plus, sky
+---
+## Địa chỉ IP là gì
+Mỗi thiết bị vào mạng cần một địa chỉ để dữ liệu biết đường gửi tới. Địa chỉ đó gọi là IP. IP động được cấp tự động và có thể đổi, IP tĩnh thì giữ nguyên.
+| Tiêu chí | IP động | IP tĩnh |
+| Địa chỉ | Có thể đổi theo thời gian | Giữ cố định |
+| Cài đặt | Tự động | Phải khai báo và theo dõi |
+| Chi phí | Thường có sẵn | Có thể tốn thêm phí |
+| Tốc độ | Như nhau | Như nhau |
+| An toàn | Không tự an toàn hơn | Không tự an toàn hơn |
+anh-2.jpg | Khác nhau giữa IP tĩnh và IP động.
+## Khi nào cần IP tĩnh
+- Cửa hàng, công ty có máy chủ đặt tại chỗ.
+- Nhiều chi nhánh nối với nhau qua VPN.
+- Phần mềm chỉ cho đăng nhập từ một địa chỉ IP đã khai báo.
+- Ổ lưu trữ mạng (NAS) hoặc hệ thống camera phải mở thẳng từ xa.
+Lướt web, họp video, xem phim, chơi game đều không cần.
+## Xem camera từ xa có cần IP tĩnh không
+Thường là không. Camera gia đình xem được qua ứng dụng của hãng, không cần biết địa chỉ IP nhà bạn.
+> IP giữ nguyên nhiều ngày chưa chắc là IP tĩnh. Muốn biết chắc thì xem lại thông tin dịch vụ hoặc hỏi nhà mạng.
+## Gói doanh nghiệp có IP tĩnh
+gói: super-300biz-plus | Hợp nơi có 40 đến 50 thiết bị
+gói: super-500biz-plus | Hợp nơi có 50 đến 70 thiết bị
+Các gói tên có chữ Plus kèm sẵn IP tĩnh. Bảng đầy đủ ở phần [Internet doanh nghiệp](index.html#dn).
+**Nguồn:** [IP động là gì?](https://fpt.vn/tin-tuc/ip-dong-la-gi-16034.html), fpt.vn, đăng ngày 01/12/2026. Ảnh: fpt.vn.

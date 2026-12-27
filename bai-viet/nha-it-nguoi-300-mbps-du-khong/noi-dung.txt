@@ -1,0 +1,23 @@
+﻿Tiêu đề: Nhà ít người, gói 300 Mbps có đủ không?
+Nhóm: Chọn gói
+Ngày: 09/12/2026
+Mở đầu: Đủ, với nhà 2 đến 4 người. Mức này lo được họp video, phim 4K, game online và đồ thông minh. Chỉ nên lên 1 Gbps khi hay tải tệp lớn hoặc nhiều máy chạy nặng cùng lúc.
+Gói: giga, sky, giga-f1
+Chú thích ảnh: Modem WiFi 6 đi kèm gói Internet FPT.
+---
+## 300 Mbps làm được những gì
+- Họp qua Zoom, Google Meet, Microsoft Teams.
+- Xem phim Full HD và 4K.
+- Lướt web, chơi game online.
+- Chạy camera, loa, ổ cắm thông minh.
+Những việc này diễn ra cùng một buổi tối vẫn ổn, vì mỗi việc chỉ lấy một phần nhỏ băng thông. Bảng so ở trang chủ cho biết [mỗi việc cần bao nhiêu Mbps](index.html#bao-nhieu-mbps).
+## Khi nào 1 Gbps đáng tiền
+Bạn thường tải tệp vài chục GB, hoặc cả nhà mỗi người một màn hình 4K trong khi có máy đang tải nặng. Lúc đó Sky giúp rút ngắn thời gian chờ.
+Còn nếu hai gói cùng giá ở nơi bạn ở thì chọn Sky luôn, không cần nghĩ nhiều.
+gói: giga | 300 Mbps, kèm modem WiFi 6
+gói: sky | Tải xuống 1 Gbps, kèm modem WiFi 6
+## Phòng ngủ xa bị yếu sóng thì sao
+Đừng vội nâng tốc độ. Phòng xa yếu là do sóng không tới, nên cần thêm bộ Mesh. Gói Giga F1 giữ nguyên 300 Mbps và có sẵn một bộ, giá {giga-f1} mỗi tháng.
+## Có nên lấy combo không
+Chỉ nên lấy khi nhà thật sự xem truyền hình hoặc theo dõi Ngoại hạng Anh. Nhà ít người, ít mở tivi thì gói Internet riêng gọn hơn. Xem thêm [combo hay Internet riêng](index.html#combo-hay-internet).
+**Nguồn:** [Gói Internet giá rẻ cho gia đình ít người](https://fpt.vn/tin-tuc/goi-internet-gia-re-cho-gia-dinh-it-nguoi-16138.html), fpt.vn, đăng ngày 09/12/2026. Ảnh: fpt.vn.

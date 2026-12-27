@@ -1,0 +1,25 @@
+﻿Tiêu đề: Mạng WiFi riêng cho khách để làm gì?
+Nhóm: WiFi và Internet
+Ngày: 24/12/2026
+Mở đầu: Để khách vào được Internet mà không cần biết mật khẩu chính, cũng khó chạm tới máy móc trong nhà. Mạng khách dùng chung đường truyền nên không phải đăng ký thêm gói. Hợp nhà hay có khách, quán, homestay và văn phòng.
+Gói: sky, super-300biz, lux500
+---
+## Bạn được gì
+- **Giữ kín mật khẩu chính.** Đổi hoặc tắt mạng khách lúc nào cũng được, máy trong nhà không bị ảnh hưởng.
+- **Tách khách khỏi đồ trong nhà.** Khi bật cách ly, khách khó vào được máy in, thư mục dùng chung hay camera của bạn.
+- **Giới hạn được tốc độ hoặc giờ dùng,** nếu modem có hỗ trợ.
+## Ba điều cần biết trước
+1. Khách vẫn dùng chung đường truyền. Đông người vào cùng lúc thì mạng của bạn cũng chậm theo.
+2. Một số camera, loa, máy in chỉ điều khiển được khi ở cùng mạng với điện thoại. Hãy thử trước khi chuyển chúng sang mạng khách.
+3. Mạng khách không thay cho mật khẩu mạnh ở mạng chính.
+## Dùng sao cho yên tâm
+- Đặt tên dễ nhận ra như WiFi-Khach, không ghi tên bạn hay số nhà.
+- Chọn bảo mật WPA3, thiết bị chưa hỗ trợ thì dùng WPA2.
+- Không dùng lại mật khẩu của mạng chính.
+- In mã QR cho khách quét, đỡ phải đọc mật khẩu.
+- Đổi mật khẩu sau khi đã cho nhiều người.
+- Không còn khách thì tắt đi.
+> Không rành cài đặt thì hỏi kỹ thuật viên ngay hôm bàn giao mạng.
+## Quán và homestay nên chọn gói nào
+Quán đông khách cần gói chịu được nhiều máy cùng lúc, xem [gói cho cửa hàng, văn phòng](index.html#cua-hang). Nhà cho thuê theo ngày thì đọc [homestay cần bao nhiêu Mbps](tin-internet-cho-homestay.html).
+**Nguồn:** [Guest Network là gì?](https://fpt.vn/tin-tuc/guest-network-la-gi-16325.html), fpt.vn, đăng ngày 24/12/2026. Ảnh: fpt.vn.

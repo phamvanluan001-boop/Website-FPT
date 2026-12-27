@@ -1,0 +1,59 @@
+<!doctype html>
+<!-- {{NGUON}} -->
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{TIEU_DE_THE}}</title>
+{{DAU_TRANG}}<link rel="icon" href="assets/bieu-tuong.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/trang.css">
+<link rel="stylesheet" href="css/tin-tuc.css">
+<script src="js/goi-cuoc.js" defer></script>
+<script src="js/chung.js" defer></script>
+<script src="js/do-luong.js" defer></script>
+<script src="js/form-dang-ky.js" defer></script>
+</head>
+<body>
+
+{{DAU}}
+<main id="noi-dung" class="khung">
+<nav class="duong-dan" aria-label="Đường dẫn"><ol><li><a href="index.html">Trang chủ</a></li><li><a href="tin-tuc.html">Tin tức</a></li><li><a href="tin-tuc.html#{{MA_NHOM}}">{{NHOM}}</a></li></ol></nav>
+
+<div class="bai">
+<article class="bang bai-viet">
+<p class="bai-viet__muc"><a href="tin-tuc.html#{{MA_NHOM}}">{{NHOM}}</a> · {{NGAY}}</p>
+<h1>{{TIEU_DE}}</h1>
+{{HET_HAN}}<div class="tra-loi"><b>Trả lời nhanh</b><p>{{MO_DAU}}</p></div>
+{{ANH}}{{TRONG_BAI}}<div class="bai-viet__chu">
+{{NOI_DUNG}}
+</div>
+<div class="chot toi">
+<div>{{LOI_MOI}}</div>
+<button class="nut nut--to" type="button" data-mo="#hop-dang-ky" data-nguon="cuoi-bai">Đăng ký tư vấn</button>
+</div>
+{{NGUON_BAI}}
+</article>
+
+<aside class="ben{{LOP_BEN}}">
+<section class="bang" aria-labelledby="t-ben">
+<h2 id="t-ben">{{TIEU_DE_GOI}}</h2>
+<ul class="goi-ngan">
+{{GOI}}
+</ul>
+<p class="ghi-chu">{{GHI_GOI}}</p>
+<p class="ben__hoi">Vẫn phân vân? <button class="nut-chu" type="button" data-mo="#hop-goi-y">Trả lời 4 câu để được gợi ý</button></p>
+</section>
+</aside>
+</div>
+
+<section class="bang" aria-labelledby="t-lien-quan">
+<div class="dau-khoi"><h2 class="tieu-de" id="t-lien-quan">Đọc tiếp</h2><a class="xem-them" href="tin-tuc.html">Xem tất cả bài</a></div>
+<div class="luoi-tin">
+{{LIEN_QUAN}}
+</div>
+</section>
+</main>
+
+{{CUOI}}
+</body>
+</html>

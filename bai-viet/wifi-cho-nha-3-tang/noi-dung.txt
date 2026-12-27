@@ -1,0 +1,28 @@
+﻿Tiêu đề: Nhà 3 tầng cần mấy bộ phát WiFi?
+Nhóm: Chọn gói
+Ngày: 17/04/2026
+Mở đầu: Thường là một modem và thêm một đến hai bộ Mesh. Sóng WiFi lan ngang tốt hơn đi lên, lại phải xuyên qua từng lớp sàn bê tông, nên một modem ở tầng 1 khó lo nổi tầng 3.
+Gói: sky-f1, sky-f2, meta-f1
+Chú thích ảnh: Mỗi tầng có một điểm phát thì sóng đều hơn là dồn hết vào một chỗ.
+---
+## Vì sao tầng 3 hay yếu sóng
+Modem được làm ra để phủ sóng theo chiều ngang. Muốn lên tầng trên, sóng phải đi qua từng lớp sàn bê tông. Vì vậy đổi sang modem đắt tiền hơn chưa chắc đã cứu được tầng 3.
+Mỗi tầng lại có việc riêng. Tầng 1 có tivi, tầng 2 là phòng ngủ, tầng 3 có khi là phòng làm việc. Chỗ nào cũng cần sóng ổn, khó trông vào một điểm phát duy nhất.
+## Ba cách làm
+| Cách | Hợp với | Điều cần biết |
+| Một modem | Cầu thang hở, thông tầng, mỗi tầng nhỏ | Nhà ngăn nhiều phòng thì tầng 3 thường yếu |
+| Modem và bộ Mesh | Phần lớn nhà 3 tầng | Đi từ tầng 1 lên tầng 3, điện thoại tự chuyển sang bộ phát gần hơn |
+| Kéo dây mạng lên từng tầng rồi gắn bộ phát | Nhà đang xây hoặc sửa lại | Dây không bị bê tông cản nên ổn định hơn, đổi lại phải đi dây |
+## Đặt ở đâu
+- Modem cao ít nhất 1 m so với sàn, ở chỗ thoáng, gần giữa nhà.
+- Bộ Mesh ở hành lang tầng 2 hoặc đầu cầu thang. Đây là cầu nối từ tầng 1 lên tầng 3.
+- Không để thiết bị trong tủ kín, dưới gầm cầu thang hay sát góc tường.
+- Tránh lò vi sóng và đồ kim loại lớn.
+anh-2.jpg | Sóng từ tầng 1 yếu dần khi đi qua từng lớp sàn.
+## Chọn gói nào
+gói: sky-f1 | Nhà cỡ vừa, ít phòng ngăn. Kèm 1 bộ Mesh
+gói: sky-f2 | Muốn sóng đều hơn giữa các tầng. Kèm 2 bộ Mesh
+gói: meta-f1 | Hay họp video, gửi tệp lớn. Tải lên 1 Gbps
+> Theo fpt.vn, nhà 3 tầng cỡ trung bình nên bắt đầu với 2 bộ phát thêm. Nhà nhỏ, cầu thang thoáng thì một bộ có khi đã đủ. Kỹ thuật viên xem nhà rồi mới chốt số bộ.
+Cần nhiều bộ hơn số có sẵn trong gói thì mua thêm lẻ, giá ghi ở [bảng phí lần đầu](index.html#tien-lan-dau). Chưa biết nên chọn Mesh hay bộ kích sóng thì đọc [bài so sánh hai loại](tin-mesh-hay-bo-kich-song.html).
+**Nguồn:** [Giải pháp wifi cho nhà 3 tầng](https://fpt.vn/tin-tuc/giai-phap-wifi-cho-nha-3-tang-14277.html), fpt.vn, đăng ngày 17/04/2026. Ảnh: fpt.vn.

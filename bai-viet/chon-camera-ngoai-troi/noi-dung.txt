@@ -1,0 +1,34 @@
+﻿Tiêu đề: Chọn camera ngoài trời: chống nước, nhìn đêm, chỗ gắn
+Nhóm: Camera
+Ngày: 09/11/2026
+Mở đầu: Xem ba thứ: chuẩn chống nước từ IP66 trở lên, nhìn được ban đêm, và sóng mạng tới được chỗ gắn. Đặt cao khoảng 3 đến 4 m, tránh nắng chiếu thẳng vào ống kính.
+Gói: camera-iq4s, camera-3-ngoai-troi, camera-3-trong-ngoai
+---
+## IP66 và IP67 nghĩa là gì
+- **IP66:** kín bụi, chịu được tia nước mạnh.
+- **IP67:** kín bụi, chịu được ngâm nước tạm thời.
+Đó là kết quả thử theo tiêu chuẩn. Khi dùng thật vẫn phải che kín dây nguồn và đầu nối để nước không lọt vào.
+anh-2.jpg | Camera IQ4S đạt chuẩn IP67, dùng được ở cổng, sân trước, hành lang ngoài trời.
+## Nhìn đêm: đen trắng hay có màu
+Hồng ngoại cho hình đen trắng, còn đèn rọi cho hình có màu. IQ4S có cả hai: hồng ngoại tới 30 m và đèn rọi. Mặt người, biển số rõ tới đâu còn tùy khoảng cách và ánh sáng. Hãy xem thử cả ban ngày lẫn ban đêm rồi mới gắn chặt.
+## WiFi hay dây mạng
+| | WiFi | Dây mạng |
+| Đi dây | Ít hơn | Phải kéo dây tới camera |
+| Độ ổn định | Tùy sóng | Ít bị nhiễu |
+| Hợp với | Chỗ gần modem | Chỗ xa modem |
+Camera WiFi vẫn cần dây điện. Mang điện thoại ra đúng chỗ định gắn để thử sóng, đừng chỉ thử cạnh modem.
+## Gắn ở đâu trước
+1. Cổng và cửa ra vào.
+2. Sân trước, gara.
+3. Lối đi bên hông nhà.
+4. Sân sau, cửa phụ.
+5. Ban công, sân thượng.
+## Chỗ nên tránh
+- Nắng chiếu thẳng vào ống kính, hoặc sát đèn sáng.
+- Sau tán cây: lá che hình và làm camera báo nhầm.
+- Thấp trong tầm tay với, dễ bị tháo.
+- Hướng vào cửa sổ, sân nhà người khác.
+gói: camera-iq4s | Một chiếc cho cổng hoặc sân
+gói: camera-3-ngoai-troi | Nhà nhiều lối vào, kho, sân vườn
+Chưa rõ cần mấy chiếc thì đọc [nhà phố, chung cư cần mấy camera](tin-nha-pho-chung-cu-can-may-camera.html).
+**Nguồn:** [Kinh nghiệm chọn camera ngoài trời](https://fpt.vn/tin-tuc/lap-camera-ngoai-troi-15834.html), fpt.vn, đăng ngày 09/11/2026. Ảnh: fpt.vn.

@@ -1,0 +1,28 @@
+﻿Tiêu đề: Mạng PON là gì, XGS-PON khác GPON ra sao?
+Nhóm: WiFi và Internet
+Ngày: 16/12/2026
+Mở đầu: PON là cách đưa một sợi cáp quang tới nhiều nhà bằng bộ chia không cần điện. GPON tải xuống khoảng 2,5 Gbps, XGS-PON lên tới 10 Gbps cả hai chiều. Đó là tốc độ của cả tuyến cáp, không phải của riêng một nhà.
+Gói: speedx1, combo-speedx2, combo-speedx10
+---
+## Cáp quang về nhà bạn thế nào
+anh-2.jpg | Tín hiệu đi từ thiết bị của nhà mạng, qua bộ chia, tới modem của từng nhà.
+1. Thiết bị ở trạm phát tín hiệu ánh sáng vào sợi cáp.
+2. Bộ chia tách ra nhiều nhánh, thường từ 8 đến 64. Bộ này không cần cắm điện nên ít tốn kém khi vận hành.
+3. Modem ở nhà bạn nhận tín hiệu rồi đổi thành WiFi và mạng dây.
+Nhiều nhà chung một sợi nhưng tốc độ không bị chia đều cứng nhắc. Hệ thống phân theo nhu cầu lúc đó và theo gói của từng nhà.
+## Các đời PON
+| Loại | Tải xuống | Tải lên |
+| GPON | 2,488 Gbps | 1,244 Gbps |
+| XG-PON | 10 Gbps | 2,5 Gbps |
+| XGS-PON | 10 Gbps | 10 Gbps |
+| 50G-PON | 50 Gbps | 12,5 đến 50 Gbps |
+Chữ S trong XGS-PON là "đối xứng": tải lên nhanh bằng tải xuống. Người hay gửi tệp lớn, livestream hoặc lưu dữ liệu lên mạng được lợi ở điểm này.
+> Bảng trên là tốc độ của cả tuyến cáp. Nhà bạn dùng được bao nhiêu là theo gói đã đăng ký.
+## PON và cáp quang có phải là một
+Không hẳn. Cáp quang tới tận nhà (FTTH) là cách kéo dây. PON là công nghệ chia tín hiệu chạy trên sợi dây đó.
+## Bạn có cần quan tâm không
+Dùng gói 300 Mbps hoặc 1 Gbps để học, làm việc, xem phim thì không cần để ý nhà mình chạy đời nào. Khi muốn lên 2 Gbps hoặc 10 Gbps thì mới cần: nhóm SpeedX chạy trên XGS-PON, và nhân viên phải tra xem địa chỉ của bạn có hạ tầng này chưa.
+gói: speedx1 | 1 Gbps cả hai chiều, WiFi 7
+gói: combo-speedx2 | 2 Gbps cả hai chiều, kèm truyền hình
+gói: combo-speedx10 | 10 Gbps cả hai chiều, kèm truyền hình
+**Nguồn:** [Mạng PON là gì?](https://fpt.vn/tin-tuc/mang-pon-la-gi-16226.html), fpt.vn, đăng ngày 16/12/2026. Ảnh: fpt.vn.

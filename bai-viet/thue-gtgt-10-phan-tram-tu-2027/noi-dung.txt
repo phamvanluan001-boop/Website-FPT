@@ -1,0 +1,26 @@
+﻿Tiêu đề: Thuế GTGT về 10% từ 2027, cước Internet có đổi không?
+Nhóm: Tin FPT
+Ngày: 26/12/2026
+Mở đầu: Từ 01/01/2027, những khoản đang tính thuế 8% trở lại mức 10%. Dịch vụ viễn thông vốn không nằm trong nhóm được giảm thuế, nên phần cước Internet ít có khả năng đổi vì lý do này. FPT Telecom chưa liệt kê khoản nào thay đổi.
+Chú thích ảnh: Quầy giao dịch của FPT Telecom.
+Gói: giga, sky, combo-sky
+---
+## FPT Telecom thông báo gì
+Thông báo đăng ngày 26/12/2026 có hai ý:
+- Từ 00h00 ngày 01/01/2027, hàng hóa và dịch vụ đang được giảm thuế từ 10% xuống 8% sẽ quay lại mức 10%.
+- Việc này có thể làm thay đổi tổng số tiền khách phải thanh toán.
+Thông báo không kèm danh sách gói cước hay số tiền cụ thể.
+## Vì sao có mức 8%
+Đó là chính sách giảm thuế tạm thời theo Nghị quyết 204/2025/QH15 và Nghị định 174/2025/NĐ-CP, chỉ áp dụng đến hết ngày 31/12/2026. Sau đó áp dụng lại mức 10% của Luật Thuế giá trị gia tăng năm 2024.
+Không phải thứ gì cũng được giảm. Phụ lục I của Nghị định 174 liệt kê các nhóm không được giảm, trong đó có **viễn thông**.
+## Với hóa đơn của bạn
+| Khoản | Có thể đổi vì thuế không |
+| Cước Internet | Ít khả năng, vì viễn thông không thuộc nhóm được giảm |
+| Thiết bị, camera và các khoản khác | Có thể, tùy khoản đó đang tính 8% hay 10% |
+Đây là cách hiểu theo văn bản. Con số cuối cùng vẫn là số ghi trên hợp đồng và hóa đơn của FPT Telecom.
+## Nên làm gì
+1. **Đang dùng mạng:** so dòng thuế suất trên hóa đơn tháng 12/2026 với tháng 01/2027.
+2. **Sắp đăng ký:** hỏi giá áp dụng từ 01/01/2027 và giá đó đã gồm thuế chưa.
+3. **Trả trước nhiều tháng:** hỏi rõ phần tiền cho các tháng của năm 2027 tính thuế thế nào.
+> Giá trên trang này đã gồm thuế. Nhân viên sẽ xác nhận lại trước khi bạn ký.
+**Nguồn:** [Thông báo điều chỉnh thuế suất thuế giá trị gia tăng từ ngày 01/01/2027](https://fpt.vn/tin-tuc/thong-bao-ve-viec-dieu-chinh-thue-suat-thue-gia-tri-gia-tang-tu-ngay-01-01-2027-16370.html), fpt.vn, đăng ngày 26/12/2026, và Nghị định 174/2025/NĐ-CP. Ảnh: fpt.vn.

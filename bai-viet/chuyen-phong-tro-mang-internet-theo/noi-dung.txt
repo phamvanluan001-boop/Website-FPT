@@ -1,0 +1,29 @@
+﻿Tiêu đề: Chuyển phòng trọ có mang Internet theo được không?
+Nhóm: Đăng ký
+Ngày: 14/09/2026
+Mở đầu: Được, nếu chỗ mới có hạ tầng FPT. Phí chuyển là 220.000đ mỗi lần, thường mất 1 đến 2 ngày làm việc. Đừng hủy hợp đồng cũ khi chưa biết chỗ mới có kéo được mạng hay không.
+Gói: giga, sky, combo-giga
+---
+## Khi nào chuyển được
+Cùng tỉnh hay khác tỉnh đều được, miễn là chỗ mới có hạ tầng FPT. Khu trọ đông phòng, ngõ sâu hoặc chung cư có khi phải khảo sát tận nơi.
+Gói đang dùng có thể giữ nguyên nếu hợp với hạ tầng và chính sách ở nơi mới.
+## Báo chuyển bằng ứng dụng Hi FPT
+1. Mở Hi FPT, vào **Tài khoản**.
+2. Chọn **Thông tin hợp đồng**, rồi **Thay đổi thông tin**.
+3. Chọn mục đổi địa chỉ, nhập địa chỉ phòng mới và gửi đi.
+4. FPT Telecom tra hạ tầng rồi gọi lại hẹn ngày.
+Không quen dùng ứng dụng thì tới quầy giao dịch FPT, mang theo CCCD của người đứng tên hợp đồng.
+## Mang theo những gì
+- Modem và cục nguồn.
+- Bộ Mesh nếu có.
+- FPT Play Box và thiết bị khác của gói.
+- CCCD của người đứng tên, kèm hợp đồng nếu còn giữ.
+## Nên chuyển hay đăng ký mới
+| Tình huống | Nên làm |
+| Chỗ mới có hạ tầng, gói cũ vẫn hợp | Chuyển đường truyền theo |
+| Chỗ mới đã có sẵn Internet | Hỏi cách xử lý hợp đồng cũ rồi mới quyết |
+| Chỗ mới chưa có hạ tầng | Hỏi FPT Telecom phương án khác |
+| Nhu cầu đã khác trước nhiều | Xem lại các gói đang có ở nơi mới |
+> Phí 220.000đ đã gồm VAT và có thể khác theo khu vực. Báo trước ngày dọn vài hôm để không bị ngắt quãng.
+Lần đầu đăng ký cho phòng trọ thì xem [giấy tờ và điều cần hỏi khi thuê nhà](index.html#thue-nha).
+**Nguồn:** [Chuyển phòng trọ có chuyển mạng FPT được không?](https://fpt.vn/tin-tuc/chuyen-phong-tro-co-chuyen-mang-fpt-duoc-khong-15275.html), fpt.vn, đăng ngày 14/09/2026. Ảnh: fpt.vn.

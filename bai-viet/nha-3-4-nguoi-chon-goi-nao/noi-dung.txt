@@ -1,0 +1,19 @@
+﻿Tiêu đề: Gia đình 3 đến 4 người chọn Giga hay Sky?
+Nhóm: Chọn gói
+Ngày: 28/08/2026
+Mở đầu: Nhà có 3, 4 điện thoại, một tivi và vài laptop thì Giga là đủ. Hay họp online, có nhiều tivi 4K, chơi game hoặc tải tệp lớn thì chọn Sky.
+Gói: giga, sky, sky-f1
+---
+## Đếm thử đồ nối mạng trong nhà
+Một gia đình 3 đến 4 người thường có 3 đến 4 điện thoại, 1 đến 3 laptop và một tivi. Có nhà thêm camera, máy tính bảng, máy chơi game.
+Con số quan trọng hơn là bao nhiêu máy chạy cùng lúc vào buổi tối.
+## Hai tình huống hay gặp
+**Nhà dùng vừa phải.** Lướt web, học online, xem phim trên một tivi. Giga 300 Mbps dư sức.
+**Nhà dùng nhiều.** Hai người họp cùng lúc, phòng nào cũng có tivi 4K, có người chơi game hoặc tải tệp nặng. Sky tải xuống 1 Gbps sẽ thoải mái hơn.
+gói: giga | 300 Mbps cả hai chiều
+gói: sky | Tải xuống 1 Gbps, tải lên 300 Mbps
+> Ở nhiều khu vực hai gói này đang cùng giá. Bấm [chọn khu vực ở bảng giá](index.html#bang-gia) để xem nơi bạn ở.
+## Nhà nhiều tầng thì xem bản F1
+Cùng số người nhưng ở nhà 2, 3 tầng thì sóng là chuyện phải lo trước. Giga F1 và Sky F1 kèm thêm một bộ Mesh, đặt ở tầng trên để nối sóng. Sky F1 hơn Sky {chênh sky-f1 sky} mỗi tháng.
+Số bộ phát cho từng kiểu nhà có trong bài [nhà 3 tầng cần mấy bộ phát](tin-wifi-cho-nha-3-tang.html).
+**Nguồn:** [Gói Internet FPT cho hộ gia đình 3-4 người](https://fpt.vn/tin-tuc/goi-internet-fpt-cho-ho-gia-dinh-3-4-nguoi-15172.html), fpt.vn, đăng ngày 28/08/2026. Ảnh: fpt.vn.

@@ -1,0 +1,32 @@
+﻿Tiêu đề: Thẻ nhớ 64 GB lưu được mấy ngày camera?
+Nhóm: Camera
+Ngày: 26/10/2026
+Mở đầu: Khoảng 1 đến 6 ngày nếu camera ghi liên tục, tùy mức ghi hình. Ở mức 2 Mbps thì được gần 3 ngày. Camera chỉ ghi khi có chuyển động thì lưu được lâu hơn.
+Gói: camera-play-4, camera-iq4s, camera-3-trong-ngoai
+---
+## Thẻ 64 GB, ghi suốt ngày đêm
+| Mức ghi hình | Mỗi ngày tốn | Lưu được khoảng |
+| 1 Mbps | 10,8 GB | 5,9 ngày |
+| 2 Mbps | 21,6 GB | 3 ngày |
+| 4 Mbps | 43,2 GB | 1,5 ngày |
+| 6 Mbps | 64,8 GB | 1 ngày |
+Mức ghi hình (bitrate) là lượng dữ liệu camera tạo ra mỗi giây, thường xem được trong phần cài đặt của camera. Thực tế lưu được ít hơn bảng một chút, vì thẻ không dùng hết được cả 64 GB.
+## Thẻ cỡ khác, cùng mức 2 Mbps
+| Thẻ | Lưu được khoảng |
+| 32 GB | 1,5 ngày |
+| 128 GB | 5,9 ngày |
+| 256 GB | 11,9 ngày |
+| 512 GB | 23,7 ngày |
+## Tự tính cho camera nhà mình
+1. Xem mức ghi hình của camera, ví dụ 2 Mbps.
+2. Nhân với 10,8 để ra số GB mỗi ngày: 2 × 10,8 = 21,6.
+3. Lấy dung lượng thẻ chia cho số đó: 64 ÷ 21,6 được gần 3 ngày.
+Muốn giữ 7 ngày ở mức 2 Mbps thì cần khoảng 151 GB, nên chọn thẻ 256 GB.
+## Làm sao để lưu lâu hơn
+- Đổi sang chỉ ghi khi có chuyển động.
+- Dùng chuẩn nén H.265 nếu camera có. Chuẩn này nhẹ hơn H.264 khoảng 15 đến 40%.
+- Giảm mức ghi hình một chút, nhưng đừng giảm tới mức không nhìn rõ mặt người.
+> Nên mua loại thẻ bền dành cho camera, trên vỏ có chữ High Endurance. Xem trước camera nhận thẻ lớn nhất là bao nhiêu GB.
+## Không muốn lo thẻ đầy
+Thẻ nằm trong camera, nên mất camera là mất cả video. Cách khác là lưu lên Cloud: video nằm trên máy chủ và xem lại bằng điện thoại. So hai cách ở bài [Cloud khác thẻ nhớ thế nào](tin-luu-video-camera-len-cloud.html).
+**Nguồn:** [Thẻ nhớ camera 64GB lưu được bao nhiêu ngày?](https://fpt.vn/tin-tuc/the-nho-camera-64gb-luu-duoc-bao-nhieu-ngay-15651.html), fpt.vn, đăng ngày 26/10/2026. Ảnh: fpt.vn.

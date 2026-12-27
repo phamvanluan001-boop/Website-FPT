@@ -1,0 +1,26 @@
+﻿Tiêu đề: Có nên chờ WiFi 8 không?
+Nhóm: WiFi và Internet
+Ngày: 01/12/2026
+Mở đầu: Không cần chờ. WiFi 8 chưa bán, dự kiến năm 2028 mới có sản phẩm đầu tiên và từ 2029 mới phổ biến. WiFi 6 hoặc WiFi 7 lúc này đã đủ cho nhu cầu của gia đình.
+Gói: sky, meta, speedx1
+---
+## WiFi 8 mới ở điểm nào
+WiFi 8 nhắm tới độ ổn định, không nhắm tới tốc độ tối đa cao hơn WiFi 7. Mục tiêu đặt ra là tốc độ truyền tốt hơn ít nhất 25% trong một số điều kiện sóng, ví dụ khi máy ở xa bộ phát.
+| Tiêu chí | WiFi 7 | WiFi 8 (dự kiến) |
+| Mục tiêu chính | Tốc độ và hiệu suất | Độ ổn định |
+| Khi bị nhiễu | Tự né sang kênh trống | Các bộ phát nhường nhau để bớt nhiễu |
+| Đi từ tầng 1 lên tầng 3 | Đôi lúc mất vài giây để chuyển bộ phát | Chuyển êm hơn |
+| Mua được chưa | Có từ 2024 | Chưa bán |
+anh-2.jpg | WiFi 8 hướng tới việc giữ sóng ổn định hơn khi qua nhiều vách ngăn.
+## Lộ trình dự kiến
+- **2026 đến 2027:** chốt tiêu chuẩn kỹ thuật.
+- **2028:** những bộ phát và điện thoại đầu tiên.
+- **Từ 2029:** bắt đầu phổ biến, giá dễ mua hơn.
+Các mốc và thông số này còn có thể thay đổi cho tới khi tiêu chuẩn được chốt.
+## Mua thiết bị bây giờ có bị lỗi thời không
+Không đáng lo. WiFi 8 vẫn nhận các máy WiFi 5, 6 và 7. Điện thoại, laptop mua hôm nay sau này vẫn vào được bộ phát WiFi 8, chỉ là chạy theo chuẩn của máy.
+## Vậy lúc này chọn gì
+gói: sky | Modem WiFi 6, đủ để học, họp, xem phim 4K, chơi game
+gói: speedx1 | WiFi 7, 1 Gbps cả hai chiều, hợp nhà nhiều thiết bị
+Phân vân giữa hai nhóm này thì xem [WiFi 6 hay WiFi 7](index.html#wifi-6-hay-7).
+**Nguồn:** [So sánh WiFi 8 vs WiFi 7](https://fpt.vn/tin-tuc/so-sanh-wifi-8-vs-wifi-7-16047.html), fpt.vn, đăng ngày 01/12/2026. Ảnh: fpt.vn.

@@ -1,0 +1,32 @@
+﻿Tiêu đề: Mbps và MB/s khác nhau thế nào?
+Nhóm: WiFi và Internet
+Ngày: 22/12/2026
+Mở đầu: 1 MB/s bằng 8 Mbps. Gói cước tính theo Mbps, còn máy tính hay hiện tốc độ tải theo MB/s. Vì vậy gói 300 Mbps tải tối đa khoảng 37,5 MB/s là đúng, không phải mạng chậm.
+Gói: giga, sky, meta
+---
+## Đổi qua lại rất dễ
+Lấy số Mbps chia cho 8 thì ra MB/s. Chữ **b** thường là bit, chữ **B** hoa là byte, và 1 byte bằng 8 bit.
+| Gói cước | Tải tối đa trên giấy |
+| 100 Mbps | 12,5 MB/s |
+| 300 Mbps | 37,5 MB/s |
+| 1 Gbps | 125 MB/s |
+Ví dụ, tải một tệp 1 GB bằng mạng 100 Mbps mất khoảng 80 giây nếu mọi thứ lý tưởng. Thực tế thường lâu hơn, vì còn tùy máy chủ, thiết bị và sóng WiFi.
+## Bao nhiêu Mbps thì làm được gì
+| Tốc độ | Dùng cho |
+| 1 đến 5 Mbps | Lướt web, gửi email |
+| 5 đến 40 Mbps | Xem video HD, họp trực tuyến |
+| 40 đến 100 Mbps | Xem phim 4K, chơi game, tải tệp lớn |
+| 100 đến 500 Mbps | Nhà đông người, nhiều máy cùng lúc |
+| 1 Gbps | Tải dữ liệu lớn, livestream, nhiều việc nặng một lúc |
+Các gói cá nhân trên trang này bắt đầu từ 300 Mbps. Muốn tính theo số người và số máy nhà mình thì xem [nhà bạn cần bao nhiêu Mbps](index.html#bao-nhieu-mbps).
+## Vì sao đo được ít hơn số ghi trên gói
+**Đứng xa modem.** Tường, cửa kính, đồ đạc đều làm sóng yếu đi.
+**Máy đời cũ.** Máy chưa hỗ trợ WiFi 6 thì không dùng hết tốc độ của gói.
+**Nhiều người cùng dùng.** Tốc độ của gói được chia cho cả nhà.
+**Loại đường truyền.** Cáp quang ổn định hơn cáp đồng đời trước.
+## Tự đo cho đúng
+1. Nối máy tính với modem bằng dây mạng. Không có dây thì đứng gần modem.
+2. Tạm dừng tải tệp và xem video trên các máy khác.
+3. Đo vài lần vào các giờ khác nhau rồi so lại.
+Kết quả có ba số: tải xuống, tải lên và ping. Số cuối nghĩa là gì thì đọc [ping bao nhiêu là tốt](tin-ping-bao-nhieu-la-tot.html).
+**Nguồn:** [Mbps là gì? Khác gì MBps?](https://fpt.vn/tin-tuc/mbps-10893.html), fpt.vn, đăng ngày 18/02/2025, và [100 Mbps là nhanh hay chậm?](https://fpt.vn/tin-tuc/100-mbps-la-nhanh-hay-cham-16295.html), đăng ngày 22/12/2026. Ảnh: fpt.vn.

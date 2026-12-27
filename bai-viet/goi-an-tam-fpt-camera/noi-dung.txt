@@ -1,0 +1,29 @@
+﻿Tiêu đề: Gói An Tâm của FPT Camera có gì mới?
+Nhóm: Camera
+Ngày: 06/08/2026
+Mở đầu: Đây là gói lưu video lên Cloud theo sự kiện: camera giữ lại những đoạn có chuyện đáng xem thay vì ghi suốt ngày. Có mức 7, 15 và 30 ngày, thời gian lưu dài gấp đôi trước đây.
+Gói: camera-play-4, camera-iq4s, camera-3-trong-ngoai
+---
+## Lưu theo sự kiện là sao
+Trước đây nhiều người ghi hình cả ngày rồi tua lại để tìm. Với gói này, AI nhận ra việc đáng chú ý, lưu đoạn đó và báo về điện thoại:
+- Có người xuất hiện.
+- Xe ra vào.
+- Thú cưng di chuyển.
+- Tiếng trẻ khóc.
+Nhờ vậy tìm lại nhanh hơn, không phải xem hàng giờ video.
+## Chọn mức nào
+| Mức | Gợi ý |
+| 7 ngày | Nhà ở, chỉ cần xem lại vài hôm |
+| 15 ngày | Nhà hay đi vắng, cửa hàng nhỏ |
+| 30 ngày | Cửa hàng, kho cần tra lại lâu |
+## Nhà có từ hai camera trở lên
+Hãy hỏi bản **An Tâm Max**. Theo fpt.vn, một gói Max dùng chung cho mọi camera ở cùng địa chỉ và cùng đường truyền Internet, không phải mua riêng cho từng chiếc.
+## Đổi máy khi camera hỏng
+FPT áp dụng chính sách 1 đổi 1 trọn đời cho khách còn duy trì gói An Tâm. Điều kiện nằm ở chữ "duy trì". Trước khi ký nên hỏi rõ trường hợp nào được đổi, và nếu ngừng gói thì sao.
+## Hỏi gì trước khi đăng ký
+1. Giá gói hiện tại, trả theo tháng hay theo năm.
+2. Camera mình đang có dùng được gói này không.
+3. Lưu được mấy ngày, dùng cho mấy camera.
+> Giá camera trên trang này là giá thiết bị, chưa gồm gói Cloud. Xem ở phần [camera](index.html#camera).
+Còn phân vân giữa Cloud và thẻ nhớ thì đọc [hai cách lưu khác nhau thế nào](tin-luu-video-camera-len-cloud.html).
+**Nguồn:** [FPT Camera ra mắt Gói An Tâm](https://fpt.vn/tin-tuc/fpt-camera-ra-mat-goi-an-tam-khi-cam-viet-hieu-nguoi-viet-14991.html), fpt.vn, đăng ngày 06/08/2026. Ảnh: fpt.vn.

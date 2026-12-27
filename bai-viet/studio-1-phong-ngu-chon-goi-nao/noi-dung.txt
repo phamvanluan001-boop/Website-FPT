@@ -1,0 +1,25 @@
+﻿Tiêu đề: Studio, căn 1 phòng ngủ nên chọn gói nào?
+Nhóm: Chọn gói
+Ngày: 24/06/2026
+Mở đầu: Một, hai người ở căn nhỏ thì gói 300 Mbps là đủ, và thường chưa cần Mesh. Nơi nào Giga và Sky cùng giá thì lấy Sky để tải xuống nhanh hơn.
+Gói: giga, sky, f-game
+---
+## Căn nhỏ có lợi thế gì
+Studio là một không gian mở, ít vách ngăn nên sóng đi khắp nhà khá dễ. Căn 1 phòng ngủ thường rộng 40 đến 60 m², từ chỗ đặt modem tới góc xa cũng không quá dài.
+Người ở ít nhưng máy móc không ít: điện thoại, laptop, tivi, camera, loa thông minh, robot hút bụi. Vì vậy hãy tính theo việc bạn làm mỗi ngày, đừng chỉ nhìn diện tích.
+## Chọn theo việc hay dùng
+| Bạn hay dùng mạng để | Gói nên xem |
+| Lướt web, mạng xã hội, xem phim | Giga, 300 Mbps |
+| Họp online cả ngày, gửi tệp nặng, có 3 đến 4 người | Sky, tải xuống 1 Gbps |
+| Chơi game nhiều, hay livestream | F-Game, có Ultra Fast giúp giảm độ trễ |
+gói: giga | 300 Mbps cả hai chiều, đủ cho một, hai người
+gói: sky | Tải xuống 1 Gbps, hợp khi làm việc tại nhà
+gói: f-game | Dành cho người chơi game thường xuyên
+## Có cần Mesh không
+Phần lớn căn 1 phòng ngủ chỉ cần một modem đặt đúng chỗ. Nên nghĩ tới Mesh khi:
+- tường ngăn phòng ngủ là bê tông dày;
+- bạn muốn sóng ra tới ban công hoặc vào tận phòng tắm.
+Trước khi thêm thiết bị, thử chuyển modem ra kệ cao giữa nhà đã. Cách này không tốn tiền.
+## Nếu bạn đang thuê
+Căn nhỏ thường là nhà thuê. Lúc đăng ký có nơi cần thêm hợp đồng thuê, và khi dọn đi có thể [chuyển mạng tới chỗ mới](tin-chuyen-phong-tro-mang-internet-theo.html) nếu nơi đó có hạ tầng.
+**Nguồn:** [Tư vấn gói mạng FPT cho căn hộ studio](https://fpt.vn/tin-tuc/tu-van-goi-mang-fpt-cho-can-ho-studio-toc-do-cao-gia-tot-14671.html), fpt.vn, đăng ngày 24/06/2026, và [bài cho căn hộ 1 phòng ngủ](https://fpt.vn/tin-tuc/tu-van-goi-mang-fpt-cho-can-ho-1-phong-ngu-bang-gia-2026-14648.html), đăng ngày 22/06/2026. Ảnh: fpt.vn.

@@ -1,0 +1,30 @@
+﻿Tiêu đề: Đăng ký Internet FPT gồm những bước nào?
+Nhóm: Đăng ký
+Ngày: 01/06/2026
+Mở đầu: Sáu bước: chọn gói, tra hạ tầng, ký hợp đồng, thanh toán, kéo cáp rồi thử mạng. Bạn cần CCCD và địa chỉ rõ ràng. Xong thủ tục thì thường 24 đến 48 giờ là có mạng.
+Gói: giga, sky, combo-sky
+Chú thích ảnh: Có thể đăng ký tại phòng giao dịch, hoặc để lại số điện thoại để nhân viên gọi lại.
+---
+## Sáu bước từ lúc hỏi tới lúc có mạng
+1. **Chọn gói.** Bạn để lại số điện thoại và phường, xã. Nhân viên gọi lại, hỏi nhu cầu rồi báo gói, giá và tiền trả lần đầu.
+2. **Tra hạ tầng.** Kỹ thuật xem địa chỉ của bạn kéo cáp được chưa và đi dây theo đường nào.
+3. **Ký hợp đồng.** Ký tại nhà, tại phòng giao dịch, hoặc ký điện tử.
+4. **Thanh toán.** Trả từng tháng hoặc trả trước, tối đa 12 tháng, tùy chính sách ở nơi bạn.
+5. **Kéo cáp, đặt modem.** Thường trong 24 đến 48 giờ sau khi xong thủ tục.
+6. **Thử mạng và bàn giao.** Bạn cùng kỹ thuật viên đo tốc độ và thử WiFi ở từng phòng. Họ chỉ luôn cách xem gói cước trong ứng dụng Hi FPT.
+> Có nơi ký hợp đồng điện tử và đóng phí luôn lúc bàn giao. Hãy hỏi trước để biết hôm đó cần chuẩn bị gì.
+## Chuẩn bị giấy tờ
+| Bạn là | Cần có |
+| Cá nhân | CCCD hoặc ảnh chụp CCCD, số điện thoại, địa chỉ |
+| Người thuê nhà | Như trên, có nơi cần thêm hợp đồng thuê hoặc xác nhận của chủ nhà |
+| Doanh nghiệp | Bản sao giấy phép kinh doanh, CCCD người đại diện, con dấu hoặc chữ ký điện tử |
+## Tiền phải trả
+Phí hòa mạng thường là 299.000đ, thu một lần. Mức này có thể khác theo khu vực, gói và thời điểm. Cước tháng thì tùy gói, ví dụ Internet Sky là {sky} và Combo Sky là {combo-sky} ở khu vực bạn đang chọn.
+Muốn biết tổng tiền hôm bàn giao, [tính thử ở đây](index.html#tien-lan-dau).
+## Để không phải chờ lâu
+- Ghi địa chỉ thật rõ: số nhà, ngõ, tầng, phòng.
+- Chụp sẵn hai mặt CCCD.
+- Hẹn giờ bạn chắc chắn có nhà.
+- Nghe máy khi kỹ thuật viên gọi xác nhận lịch.
+Mỗi nơi chờ một khác, xem [đăng ký xong bao lâu có mạng](tin-bao-lau-co-mang-sau-khi-dang-ky.html).
+**Nguồn:** [Quy trình đăng ký gói cước Internet FPT chi tiết](https://fpt.vn/tin-tuc/quy-trinh-dang-ky-goi-cuoc-internet-fpt-chi-tiet-12174.html), fpt.vn, đăng ngày 01/06/2026. Ảnh: fpt.vn.

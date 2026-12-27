@@ -1,0 +1,28 @@
+﻿Tiêu đề: Ở nhà nên dùng 5G hay WiFi?
+Nhóm: WiFi và Internet
+Ngày: 01/12/2026
+Mở đầu: Ở nhà thì WiFi hợp hơn: nhiều máy dùng chung một gói, tivi và laptop đều vào được, điện thoại cũng thường đỡ hao pin. Ra ngoài hoặc đang di chuyển thì dùng 5G.
+Gói: giga, sky, combo-giga
+---
+## Việc nào dùng mạng nào
+| Bạn đang | Nên dùng |
+| Xem phim trên tivi ở nhà | WiFi |
+| Chơi game tại nhà | WiFi, hoặc cắm dây mạng |
+| Học, họp online tại nhà | WiFi |
+| Xem phim, chơi game khi ra ngoài | 5G |
+| Làm việc ngoài quán | 5G hoặc WiFi của quán |
+## Khác nhau ở đâu
+**Nguồn phát.** 5G lấy sóng từ trạm của nhà mạng di động. WiFi lấy mạng từ cáp quang vào nhà rồi phát quanh modem.
+**Tiền.** 5G tính theo gói di động của từng SIM. WiFi trả một khoản mỗi tháng cho cả nhà, không phải mua dung lượng riêng cho từng máy.
+**Độ ổn định.** 5G yếu đi khi bạn ở sâu trong tòa nhà hoặc nơi quá đông người. WiFi phụ thuộc chỗ đặt modem và tường ngăn, nên bạn tự chỉnh được.
+**Pin.** Khi sóng tốt, WiFi thường đỡ hao pin hơn. Ở nơi 5G yếu, điện thoại phải dò sóng nhiều nên nhanh hết pin.
+## Ba điều hay nhầm
+1. **WiFi 5 GHz không phải mạng 5G.** 5 GHz là băng tần của modem, xem [bài về băng tần](tin-bang-tan-2-4-5-6-ghz.html).
+2. **Bật cả hai không làm mạng nhanh gấp đôi.** Điện thoại thường ưu tiên WiFi, mất WiFi mới chuyển sang 5G.
+3. **5G không phải lúc nào cũng nhanh hơn.** Tốc độ còn tùy vùng phủ sóng và số người đang dùng quanh đó.
+> Đi công tác, bạn có thể phát WiFi từ điện thoại 5G cho laptop dùng tạm. Để ý dung lượng nếu xem video lâu.
+## Nhà ít người có cần gói lớn không
+Không. Nhà 2 đến 4 người thường vẫn thoải mái với 300 Mbps, xem [nhà ít người nên chọn gói nào](tin-nha-it-nguoi-300-mbps-du-khong.html).
+gói: giga | 300 Mbps cả hai chiều
+gói: combo-giga | 300 Mbps, kèm truyền hình FPT Play
+**Nguồn:** [So sánh 5G vs WiFi](https://fpt.vn/tin-tuc/so-sanh-5g-vs-wifi-16031.html), fpt.vn, đăng ngày 01/12/2026. Ảnh: fpt.vn.

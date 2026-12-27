@@ -1,0 +1,22 @@
+﻿Tiêu đề: Nhà đông người ở chung cư nên dùng gói nào?
+Nhóm: Chọn gói
+Ngày: 27/06/2026
+Mở đầu: Nhà 4 người thường hợp với Sky hoặc Sky F1. Nhà 5 đến 6 người, 3 đến 4 phòng ngủ nên xem Sky F2 vì có hai bộ Mesh.
+Gói: sky, sky-f1, sky-f2
+---
+## Nghẽn vào giờ nào
+Nhà đông người có 20 đến 30 thiết bị nối mạng, nhưng không phải lúc nào cũng chạy hết. Đông nhất là buổi tối và cuối tuần: tivi mở phim, con học online, người lớn lướt điện thoại hoặc họp nốt việc.
+Vì vậy hãy chọn gói theo giờ đông nhất, không theo lúc cả nhà đi vắng.
+## Chọn theo số người và số phòng
+| Nhà bạn | Gói nên xem | Vì sao |
+| 4 người, 1 đến 3 phòng ngủ | Sky hoặc Sky F1 | Tải xuống 1 Gbps đủ cho nhiều máy cùng lúc |
+| 5 đến 6 người, 3 đến 4 phòng ngủ | Sky F2 | Có hai bộ Mesh để sóng vào được các phòng xa |
+| Có người livestream, gửi tệp lớn | Meta F1 | Tải lên 1 Gbps |
+gói: sky-f1 | Tải xuống 1 Gbps, kèm 1 bộ Mesh
+gói: sky-f2 | Tải xuống 1 Gbps, kèm 2 bộ Mesh
+## Tốc độ cao mà phòng ngủ vẫn chậm?
+Khi đó vấn đề thường nằm ở sóng, không ở gói. Nâng tốc độ không làm sóng đi xuyên tường tốt hơn. Thêm một bộ Mesh ở hành lang có ích hơn.
+Muốn tính cho chắc, dùng [phần đếm Mbps](index.html#bao-nhieu-mbps) ở trang chủ: bấm số tivi, số máy đang họp và số điện thoại, trang gợi ý gói luôn.
+## Bao lâu có mạng
+Sau khi xong giấy tờ, thời gian triển khai thường 24 đến 48 giờ. Chung cư có quy định giờ thi công riêng, nên hỏi ban quản lý trước khi hẹn ngày.
+**Nguồn:** [Gia đình đông người ở chung cư thì nên dùng gói mạng nào?](https://fpt.vn/tin-tuc/gia-dinh-dong-nguoi-o-chung-cu-thi-nen-dung-goi-mang-nao-14706.html), fpt.vn, đăng ngày 27/06/2026. Ảnh: fpt.vn.

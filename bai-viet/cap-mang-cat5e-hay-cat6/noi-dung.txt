@@ -1,0 +1,29 @@
+﻿Tiêu đề: Dây mạng Cat5e hay Cat6, nên đi loại nào?
+Nhóm: WiFi và Internet
+Ngày: 27/11/2026
+Mở đầu: Gói 300 Mbps tới 1 Gbps thì dây Cat5e còn tốt là đủ, thay Cat6 không làm mạng nhanh hơn. Xây nhà mới hoặc đi dây âm tường thì nên chọn Cat6 để sau này khỏi phải thay.
+Gói: sky, meta, speedx1
+---
+## So hai loại
+| Tiêu chí | Cat5e | Cat6 |
+| Chạy 1 Gbps | Tới 100 m | Tới 100 m |
+| Chạy 10 Gbps | Không bảo đảm | Khoảng 37 đến 55 m |
+| Chống nhiễu | Đủ cho nhà ở | Tốt hơn |
+| Đi dây | Mềm, dễ luồn | Dày và cứng hơn |
+| Giá | Thường thấp hơn | Thường cao hơn |
+Cần 10 Gbps trên đoạn dài tới 100 m thì phải dùng Cat6A.
+anh-2.jpg | Ruột của Cat5e, Cat6 và Cat6A. Nhiều dây Cat6 có lõi nhựa ở giữa để tách các cặp dây.
+## Chọn theo trường hợp
+- **Dây Cat5e cũ vẫn tốt, gói tới 1 Gbps:** giữ nguyên.
+- **Nối tivi, camera, máy tính bàn trong nhà:** Cat5e là đủ.
+- **Xây mới, đi dây âm tường:** Cat6.
+- **Văn phòng hay chép tệp lớn giữa các máy:** Cat6.
+## Khi mua và đi dây
+1. Đọc chữ in trên vỏ dây: Cat5e, Cat6 hay Cat6A. Màu vỏ và độ dày không nói lên loại dây.
+2. Chọn lõi đồng nguyên chất, tránh loại nhôm mạ đồng (ký hiệu CCA).
+3. Đầu bấm và ổ cắm phải hợp với loại dây.
+4. Đừng bẻ gập, kéo căng hoặc cho dây chạy sát dây điện lớn.
+> Hãy xem cả cổng mạng. Thiết bị chỉ có cổng 100 Mbps thì cắm dây nào cũng không quá 100 Mbps.
+## Muốn kéo thêm dây khi đăng ký
+Nói trước với nhân viên để kỹ thuật viên mang đủ dây. Tiền kéo thêm tính theo mét, ghi ở [bảng các khoản trả lần đầu](index.html#tien-lan-dau). Có dây lên tầng trên rồi thì gắn [Access Point](tin-access-point-la-gi.html) là có WiFi ổn định.
+**Nguồn:** [So sánh cáp mạng Cat5e và Cat6](https://fpt.vn/tin-tuc/so-sanh-cap-mang-cat5e-va-cat6-16013.html), fpt.vn, đăng ngày 27/11/2026. Ảnh: fpt.vn.

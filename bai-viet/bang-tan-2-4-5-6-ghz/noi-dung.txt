@@ -1,0 +1,26 @@
+﻿Tiêu đề: Nên dùng WiFi 2.4 GHz, 5 GHz hay 6 GHz?
+Nhóm: WiFi và Internet
+Ngày: 18/11/2026
+Mở đầu: Ở xa modem hoặc sau vài lớp tường thì dùng 2.4 GHz. Ở gần, xem phim hay họp thì dùng 5 GHz. Băng 6 GHz chỉ có trên máy WiFi 6E, WiFi 7 và hợp khi ngồi gần bộ phát.
+Gói: sky, sky-f1, speedx1
+---
+## So nhanh ba băng tần
+| Tiêu chí | 2.4 GHz | 5 GHz | 6 GHz |
+| Tốc độ | Thấp hơn | Cao | Rất cao |
+| Tầm phủ | Rộng | Vừa | Hẹp hơn |
+| Qua tường | Tốt | Vừa | Kém |
+| Nhiễu | Dễ gặp | Ít hơn | Ít máy cũ dùng chung |
+| Máy hỗ trợ | Hầu hết | Đa số máy đời mới | WiFi 6E, WiFi 7 |
+anh-2.jpg | Cùng một chỗ đặt modem: sóng 5 GHz (bên trái) yếu đi sau tường, sóng 2.4 GHz (bên phải) vẫn sang được phòng bên.
+## Việc nào dùng băng nào
+- **Camera, ổ cắm, công tắc thông minh:** 2.4 GHz. Các món này cần tầm xa hơn là tốc độ.
+- **Xem phim 4K, họp video, tải tệp:** 5 GHz, khi ngồi gần modem.
+- **Chơi game online:** 5 GHz hoặc 6 GHz ở cự ly gần. Cắm dây mạng thì ổn định hơn nữa.
+- **Chép tệp rất lớn bằng máy đời mới:** 6 GHz.
+## Có phải tự chọn không
+Nhiều modem phát chung một tên WiFi cho các băng tần rồi tự đưa máy vào băng hợp lý. Khi đó bạn không phải làm gì.
+Nếu thấy hai tên WiFi riêng, một tên có khi kèm chữ 5G, hãy chọn theo bảng trên. Chữ "5G" ở đây nghĩa là 5 GHz, [không phải mạng di động 5G](tin-5g-hay-wifi.html).
+## Vẫn yếu sóng thì sao
+2.4 GHz đi xa hơn nhưng cũng có giới hạn. Nhà nhiều tầng, nhiều phòng nên [chọn gói theo căn nhà](index.html#chon-theo-nha) để có đủ bộ phát ngay từ đầu.
+> Bluetooth và lò vi sóng cũng dùng khoảng 2.4 GHz. Đặt modem xa bếp giúp đỡ nhiễu.
+**Nguồn:** [Băng tần WiFi là gì?](https://fpt.vn/tin-tuc/bang-tan-wifi-la-gi-15897.html), fpt.vn, đăng ngày 18/11/2026. Ảnh: fpt.vn.
