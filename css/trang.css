@@ -144,6 +144,65 @@ ul, ol { padding: 0; list-style: none; }
 .ket-qua .nut { margin-top: 12px; }
 @media (min-width: 900px) { .hop__trong { padding: 34px 38px 32px; } .hop h2 { font-size: 27px; } .hop__dong { top: 26px; right: 26px; } }
 
+/* Hộp đăng ký: form bên trái, bên phải là thiết bị bày trên kệ. Điện thoại thì cảnh thành dải ngang phía trên */
+.hop--dk { width: min(820px, 100% - 24px); border-radius: 16px; }
+.hop--dk .hop__trong { display: grid; padding: 0; }
+.hop--dk .don { align-content: center; gap: 12px; padding: 16px 18px 18px; }
+.hop--dk h2 { margin: 0; color: var(--nhan-dam); font-size: 25px; font-weight: 700; line-height: 1.15; letter-spacing: -.02em; }
+.hop--dk .hop__dong { z-index: 2; top: 12px; right: 12px; background: #fff; }
+.hop__mo { text-align: center; text-wrap: balance; line-height: 1.5; }
+.hop__uu-dai { padding: 10px 14px; border-radius: 10px; background: var(--cam-nhat); color: var(--cam-chu); font-size: 14.5px; line-height: 1.45; text-align: center; }
+@media (max-width: 759px) and (max-height: 700px) { .hop__canh { display: none; } .hop--dk .don { padding-top: 26px; } .hop--dk .hop__dong { background: var(--nen); } .hop--dk h2 { margin-inline: 40px; } }
+@media (min-width: 760px) {
+  .hop--dk .hop__trong { grid-template-columns: 1.08fr 1fr; min-height: 560px; }
+  .hop--dk .don { padding: 32px 30px; }
+  .hop--dk h2 { font-size: 30px; }
+}
+
+/* Laptop màn hình thấp: hai ô chọn nằm cạnh nhau để khỏi phải cuộn */
+@media (min-width: 760px) and (max-height: 760px) {
+  .hop--dk .hop__trong { min-height: 0; }
+  .hop--dk .don { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px 12px; padding-block: 22px; }
+  .hop--dk .don > :not(.o:has(select)) { grid-column: 1 / -1; }
+}
+
+/* Cảnh trong hộp đăng ký: hai thiết bị trên bục tròn, camera gắn trần, phía sau là logo FPT.
+   Kích thước tính bằng cqw (phần trăm bề ngang cảnh). --mx, --my do js/chung.js đổi theo con trỏ chuột. */
+.hop__canh { --mx: 0; --my: 0; position: relative; height: 114px; overflow: hidden; container-type: inline-size; background: radial-gradient(80% 45% at 50% 40%, #fff, transparent), linear-gradient(165deg, #eef5ff, #cfe2fb 60%, #a9caf3); }
+.hop__canh > * { position: absolute; }
+.hop__canh img { display: block; width: 100%; height: auto; }
+/* Logo FPT: nét vẽ lấy từ assets/bieu-tuong-fpt.svg. Ba mảng trồi lên lần lượt rồi vệt sáng chạy qua */
+.hop__logo { left: 5cqw; top: 24px; width: 30cqw; height: auto; overflow: visible; filter: drop-shadow(0 8px 12px rgba(16, 60, 120, .22)); translate: calc(var(--mx) * -7px) calc(var(--my) * -7px); transition: translate .5s ease-out; }
+.hop__logo > path { animation: hien-manh .9s cubic-bezier(.16, 1, .3, 1) both; }
+.hop__logo > path:nth-of-type(2) { animation-delay: .1s; }
+.hop__logo > path:nth-of-type(3) { animation-delay: .2s; }
+.hop__vet { transform: skewX(-13deg); animation: vet-sang 5s 1.3s ease-in-out infinite; }
+.hop__tran { display: none; transform-origin: 84% 4%; filter: drop-shadow(-6px 10px 10px rgba(8, 22, 70, .35)); animation: ha-tran .9s .35s cubic-bezier(.16, 1, .3, 1) backwards, quay-tran 7s 1.3s ease-in-out infinite; }
+.hop__buc { width: var(--rong); bottom: var(--cao); translate: calc(var(--mx) * var(--lech)) calc(var(--my) * var(--lech) * .5); transition: translate .5s ease-out; animation: len-buc 1s cubic-bezier(.16, 1, .3, 1) both; }
+.hop__buc img { position: relative; z-index: 2; width: var(--may); margin: 0 auto calc(var(--rong) * -.03); }
+.hop__buc::before, .hop__buc::after { content: ""; position: absolute; left: 0; width: 100%; }
+/* thân bục */
+.hop__buc::before { top: 100%; height: 420px; margin-top: calc(var(--rong) * -.01); border-radius: 0 0 50% 50% / 0 0 24px 24px; background: linear-gradient(rgba(22, 105, 178, 0), rgba(22, 105, 178, .3) 260px), linear-gradient(90deg, #b9cfee, #fff 30%, #eaf2fd 58%, #a9c4ea); }
+/* mặt bục, kèm bóng của thiết bị ở giữa */
+.hop__buc::after { z-index: 1; bottom: calc(var(--rong) * -.12); height: calc(var(--rong) * .24); border-radius: 50%; background: radial-gradient(42% 40% at 52% 50%, rgba(24, 44, 110, .6), rgba(24, 44, 110, .22) 62%, transparent), linear-gradient(100deg, #dfe8ff, #fff 45%, #e3ebff); }
+.hop__buc--router { --rong: 24cqw; --may: 14cqw; --cao: 20px; --lech: 4px; left: 38cqw; animation-delay: .12s; }
+.hop__buc--cam { --rong: 25cqw; --may: 15cqw; --cao: 12px; --lech: 9px; left: 58cqw; animation-delay: .24s; }
+@keyframes hien-manh { from { transform: translateY(22px); opacity: 0; } }
+@keyframes vet-sang { 0% { translate: 0; } 35%, 100% { translate: 96px; } }
+@keyframes ha-tran { from { translate: 0 -110%; } }
+@keyframes quay-tran { 0%, 12%, 100% { rotate: 0deg; } 42%, 58% { rotate: 9deg; } 88% { rotate: -4deg; } }
+@keyframes len-buc { from { transform: translateY(70%); opacity: 0; } }
+@media (max-width: 759px) and (max-height: 700px) { .hop__canh { display: none; } }
+@media (min-width: 760px) {
+  .hop__canh { order: 1; height: auto; }
+  .hop__logo { left: 7cqw; top: 19%; width: 86cqw; }
+  .hop__tran { display: block; left: 10cqw; top: -10px; width: 34cqw; }
+  .hop__buc--router { --rong: 45cqw; --may: 29cqw; --cao: 20%; left: 5cqw; }
+  .hop__buc--cam { --rong: 50cqw; --may: 34cqw; --cao: 9%; left: 45cqw; }
+}
+@media (min-width: 760px) and (max-height: 760px) { .hop__logo { left: 11cqw; width: 78cqw; } .hop__tran { width: 29cqw; } .hop__buc--router { --cao: 17%; --may: 27cqw; } .hop__buc--cam { --cao: 8%; --may: 32cqw; } }
+@media (prefers-reduced-motion: reduce) { .hop__canh *, .hop__canh ::after { animation: none !important; transition: none; } }
+
 /* Chân trang: nền chuyển từ màu trang sang xanh, logo lớn chạy hết bề ngang, ba thiết bị lơ lửng quanh logo */
 .chan { position: relative; margin-top: 20px; padding-block: 56px calc(28px + var(--cao-day) + env(safe-area-inset-bottom, 0px)); overflow: clip; background: radial-gradient(60% 420px at 50% 100%, rgba(255, 214, 184, .9), transparent), linear-gradient(var(--nen), #dfe7fd 38%, #b3c7fd 74%, #8fadfb); color: var(--nhan-dam); font-size: 15px; }
 .chan .khung { display: grid; gap: 32px; }

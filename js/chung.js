@@ -105,7 +105,7 @@
       e.preventDefault();
       $$('dialog[open]').forEach(d => { if (d !== hop) d.close(); });
       const o = $('[name=service]', hop);
-      if (o) { o.value = nut.dataset.chon || ''; $('form', hop).dataset.guiDon = nut.dataset.nguon || 'popup'; $('[data-bao]', hop).textContent = ''; }
+      if (o) { o.value = nut.dataset.chon || ''; $('form', hop).dataset.guiDon = nut.dataset.nguon || 'popup'; $('[data-bao]', hop).textContent = ''; uuDaiHop(); }
       if (!hop.open) hop.showModal();
       // Máy tính: đặt sẵn con trỏ vào ô đầu. Điện thoại thì không, vì bàn phím sẽ che mất form.
       if (o && matchMedia('(hover: hover) and (pointer: fine)').matches) $('input[name=name]', hop).focus();
@@ -118,6 +118,22 @@
     if (menu?.open && (!menu.contains(e.target) || e.target.closest('a'))) menu.open = false;
   });
   addEventListener('keydown', e => { const menu = $('.menu-dt'); if (e.key === 'Escape' && menu?.open) { menu.open = false; $('summary', menu).focus(); } });
+
+  // Câu ưu đãi trong hộp đăng ký chỉ áp dụng cho combo truyền hình: khách chọn gói khác thì ẩn đi.
+  function uuDaiHop() {
+    const cau = $('[data-uu-dai-hop]'), ten = $('#hop-dang-ky [name=service]')?.value;
+    if (cau) cau.hidden = !!ten && !Object.keys(GOI).some(ma => GOI[ma].ten === ten && ma.startsWith('combo-'));
+  }
+  $('#hop-dang-ky [name=service]')?.addEventListener('change', uuDaiHop);
+  addEventListener('gui-don-xong', uuDaiHop);
+
+  // Cảnh trong hộp đăng ký nghiêng nhẹ theo con trỏ chuột.
+  const hopDk = $('.hop--dk'), canhDk = $('.hop__canh');
+  if (canhDk && matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)').matches) hopDk.addEventListener('pointermove', e => {
+    const k = hopDk.getBoundingClientRect();
+    canhDk.style.setProperty('--mx', ((e.clientX - k.left) / k.width * 2 - 1).toFixed(2));
+    canhDk.style.setProperty('--my', ((e.clientY - k.top) / k.height * 2 - 1).toFixed(2));
+  });
 
   // Gửi xong form tự xóa trắng: đặt lại đúng khu vực khách đang xem.
   addEventListener('gui-don-xong', veGia);
