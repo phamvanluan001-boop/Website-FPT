@@ -2,6 +2,8 @@
 
 Trang tĩnh, không cần cài gì. Xem bằng tiện ích Live Server trong VS Code, hoặc mở thẳng `index.html`.
 
+Bản xem thử: https://phamvanluan001-boop.github.io/Website-FPT/. Mỗi lần đẩy lên GitHub, bản này tự đổi theo sau vài phút.
+
 ## Muốn sửa gì thì mở tệp nào
 
 | Muốn sửa | Mở tệp |
