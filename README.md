@@ -14,7 +14,7 @@ Bản xem thử: https://phamvanluan001-boop.github.io/Website-FPT/. Mỗi lần
 | Bài viết | Thư mục `bai-viet`, đọc `bai-viet/HUONG-DAN.txt`. Đừng sửa tệp `tin-*.html`, lần chạy sau sẽ ghi đè |
 | Màu, cỡ chữ chung | `css/trang.css`. Đầu tệp có hai bảng màu: `:root` là nền sáng, `:root[data-mau="toi"]` là nền tối. Đổi màu nào thì xem cả hai nền |
 | Kiểu dáng riêng trang chủ, riêng tin tức và bài viết | `css/trang-chu.css` (màu chỉ trang chủ dùng nằm ở đầu tệp), `css/tin-tuc.css` |
-| Banner đầu trang chủ (ba mảnh nghiêng) | Chữ, giá, ảnh: mục `Banner` trong `index.html`. Màu, cỡ ảnh: mục `Banner` trong `css/trang-chu.css` |
+| Banner đầu trang chủ (ba mảnh nghiêng) | Chữ, giá, ảnh: mục `Banner` trong `index.html`. Màu, cỡ ảnh: mục `Banner` trong `css/trang-chu.css`. Thời gian tự chuyển: `CHO_DAU`, `CHO_SAU` trong `js/trang-chu.js` |
 | Hiệu ứng khi rê chuột và khi bấm nút, thẻ | `css/hieu-ung.css`, các biến ở đầu tệp |
 | Nút đổi nền sáng, nền tối | `js/nen-toi.js` |
 | Trang tin tức: lọc theo nhóm, số bài hiện lúc đầu | `js/tin-tuc.js` |

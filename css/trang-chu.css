@@ -32,10 +32,10 @@
 
 /* Banner: chữ bên trái, ba mảnh nghiêng theo logo FPT bên phải. Mảnh đang chọn mở rộng, người trong ảnh nhô lên khỏi mảnh.
    Mọi cỡ trong tranh tính theo chiều rộng .bia__canh (cqw), nên co giãn cùng nhau. --c là chiều cao mảnh đang chọn. */
-.bia { position: relative; touch-action: pan-y pinch-zoom; display: grid; gap: 44px; margin-top: 10px; padding: 24px 18px 0; overflow: hidden; overflow: clip; border-radius: var(--bo); background: radial-gradient(70% 60% at 88% 100%, var(--bia-am), transparent), linear-gradient(115deg, var(--bia-1), var(--bia-2) 55%, var(--bia-3)); }
+.bia { --nhip: .85s cubic-bezier(.45, 0, .15, 1); position: relative; contain: layout; touch-action: pan-y pinch-zoom; display: grid; gap: 44px; margin-top: 10px; padding: 24px 18px 0; overflow: hidden; overflow: clip; border-radius: var(--bo); background: radial-gradient(70% 60% at 88% 100%, var(--bia-am), transparent), linear-gradient(115deg, var(--bia-1), var(--bia-2) 55%, var(--bia-3)); }
 .bia__chu { display: grid; }
-.tam { grid-area: 1 / 1; align-self: center; transition: opacity .3s .12s, translate .45s .12s cubic-bezier(.16, 1, .3, 1), visibility 0s .12s; }
-.tam[inert] { visibility: hidden; opacity: 0; translate: -18px 0; transition: opacity .15s, translate .15s, visibility 0s .15s; }
+.tam { grid-area: 1 / 1; align-self: center; transition: opacity .35s .15s, translate .55s .15s cubic-bezier(.16, 1, .3, 1), visibility 0s .15s; }
+.tam[inert] { visibility: hidden; opacity: 0; translate: -14px 0; transition: opacity .2s, translate .2s, visibility 0s .2s; }
 .tam h2 { color: var(--nhan-dam); font-size: clamp(26px, 7.6vw, 34px); font-weight: 800; line-height: 1.14; letter-spacing: -.025em; text-wrap: balance; }
 .tam__y { margin-top: 8px; color: var(--chu-vua); font-size: 15px; line-height: 1.5; text-wrap: pretty; }
 .tam__y b { color: var(--nhan-dam); font-weight: 700; }
@@ -45,8 +45,9 @@
 .tam__nut .nut { flex: 1; min-height: 48px; padding-inline: 8px; font-size: 15px; }
 .tam__dk { margin-top: 9px; color: var(--chu-phu); font-size: 13px; }
 
-.bia__canh { --c: max(50cqw, 142px); container-type: inline-size; display: flex; align-items: end; gap: 8px; min-width: 0; padding: 0 5%; }
-.manh { position: relative; flex: 1 1 0; min-width: 0; height: calc(var(--c) * .87); padding: 0; border: 0; background: none; color: #fff; cursor: pointer; transform: skewX(-13deg); transition: flex-grow .6s cubic-bezier(.22, 1, .36, 1), height .6s cubic-bezier(.22, 1, .36, 1), translate .35s cubic-bezier(.22, 1, .36, 1), filter .2s; -webkit-tap-highlight-color: transparent; }
+.bia__canh { --c: max(50cqw, 142px); container-type: inline-size; display: flex; align-items: end; gap: var(--ke, 8px); min-width: 0; padding: 0 5%; }
+.bia__canh::before { content: ""; flex: none; width: 0; height: var(--c); margin-right: calc(var(--ke, 8px) * -1); } /* cột vô hình cao bằng mảnh lớn nhất: lúc các mảnh đổi cỡ, khung banner và phần dưới trang không nhúc nhích */
+.manh { position: relative; flex: 1 1 0; min-width: 0; height: calc(var(--c) * .87); padding: 0; border: 0; background: none; color: #fff; cursor: pointer; transform: skewX(-13deg); transition: flex-grow var(--nhip), height var(--nhip), translate .35s cubic-bezier(.22, 1, .36, 1), filter .2s; -webkit-tap-highlight-color: transparent; }
 .manh[aria-selected=true] { flex-grow: 5.4; height: var(--c); cursor: default; }
 .manh__nen { position: absolute; inset: 0 0 -30px; overflow: hidden; border-radius: calc(var(--c) * .17) 10px 0 0; background: linear-gradient(var(--m1), var(--m2)); }
 .manh__nen::before, .manh__nen::after { content: ""; position: absolute; border-radius: calc(var(--c) * .14) 8px; background: rgba(255, 255, 255, .11); } /* ô nghiêng chìm như ảnh gói của FPT */
@@ -57,8 +58,8 @@
 .manh--tang { --m1: #22b455; --m2: #0c7a36; }
 .manh__cat { position: absolute; inset: 0; clip-path: inset(-60cqw 0 0 var(--ho, 0px)); pointer-events: none; } /* hai bên cắt theo mép mảnh, phía trên để nhô ra */
 .manh--combo { --ho: -30cqw; } /* tấm vé được thò ra bên trái */
-.manh__anh { position: absolute; bottom: calc(var(--ha, 0) * -1cqw); left: 50%; width: calc(var(--to) * 1cqw); margin-left: calc((var(--to) / -2 + var(--dich, 0)) * 1cqw); transform: skewX(13deg); transform-origin: 50% 100%; transition: opacity .3s .1s, translate .6s .05s cubic-bezier(.16, 1, .3, 1); }
-.manh:not([aria-selected=true]) .manh__anh { opacity: 0; translate: 0 36px; transition: opacity .12s, translate .2s; }
+.manh__anh { position: absolute; bottom: calc(var(--ha, 0) * -1cqw); left: 50%; width: calc(var(--to) * 1cqw); margin-left: calc((var(--to) / -2 + var(--dich, 0)) * 1cqw); transform: skewX(13deg); transform-origin: 50% 100%; transition: opacity .4s .1s, translate .75s .1s cubic-bezier(.16, 1, .3, 1); }
+.manh:not([aria-selected=true]) .manh__anh { opacity: 0; translate: 5cqw 0; transition: opacity .4s, translate 0s .4s; }
 .manh__anh img { display: block; width: 100%; height: auto; }
 .manh--combo .manh__anh { --to: 86; --dich: 2; --ha: .6; }
 .manh--wifi7 .manh__anh { --to: 94; --dich: 5; --ha: 9.5; }
@@ -70,8 +71,8 @@
 .manh__anh .manh__may { position: absolute; filter: drop-shadow(0 6px 10px rgba(20, 20, 40, .28)); }
 .manh--wifi7 .manh__may { left: 15%; bottom: 20%; width: 14%; }
 .manh--tang .manh__may { left: -21%; bottom: 10%; width: 39%; }
-.manh__ten { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: end; padding: 14px 0 9px; transition: opacity .3s .25s; }
-.manh[aria-selected=true] .manh__ten { opacity: 0; transition: opacity .1s; }
+.manh__ten { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: end; padding: 14px 0 9px; transition: opacity .3s .5s; }
+.manh[aria-selected=true] .manh__ten { opacity: 0; transition: opacity .2s; }
 .manh__ten b { writing-mode: vertical-rl; rotate: 180deg; font-size: 12px; font-weight: 700; line-height: 1.15; white-space: nowrap; }
 .manh__ten .bt { display: none; width: 26px; height: 26px; margin-bottom: auto; transform: skewX(13deg); }
 @media (min-width: 600px) {
@@ -91,7 +92,7 @@
 }
 @media (min-width: 1000px) {
   .bia { grid-template-columns: 1fr 1.42fr; min-height: 400px; margin-top: 16px; padding: 40px 20px 0 44px; }
-  .bia__canh { --c: 48cqw; gap: 12px; }
+  .bia__canh { --c: 48cqw; --ke: 12px; }
   .tam h2 { font-size: 35px; }
   .tam__y { max-width: 345px; margin-top: 12px; font-size: 16.5px; }
   .tam__gia { margin-top: 14px; font-size: 16px; }
