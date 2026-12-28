@@ -32,7 +32,7 @@ Bản xem thử: https://phamvanluan001-boop.github.io/Website-FPT/, cũng tự 
 | Thẻ gói lật, mũi tên lướt ngang, mục lục, chọn gói theo căn nhà (trang chủ và hai trang vùng dùng chung) | `js/the-goi.js` |
 | Trang hiện khi khách mở địa chỉ không có trên web | `404.html`. Đường dẫn trong tệp này phải bắt đầu bằng dấu `/` |
 | Tệp nào được đưa lên hosting | Đầu tệp `cong-cu/dong-goi.ps1`. Có thư mục mới cho web thì thêm tên vào `$ThuMuc` |
-| Chuyển về https, nén, thời gian trình duyệt giữ ảnh | `.htaccess`. Gõ sai một chữ là cả web ngừng chạy |
+| Chuyển về https, địa chỉ gọn không có `.html`, nén, thời gian trình duyệt giữ ảnh | `.htaccess`. Gõ sai một chữ là cả web ngừng chạy |
 
 ## Hai chỗ còn để trống
 
@@ -51,6 +51,7 @@ Bản xem thử: https://phamvanluan001-boop.github.io/Website-FPT/, cũng tự 
 - **Ảnh:** hai kỹ thuật viên bên tủ cáp, quầy giao dịch, văn phòng Bắc Từ Liêm và Hải Phòng lấy từ fpt.vn; văn phòng Ba Đình, Cầu Giấy, Thái Bình, Bắc Ninh lấy từ chungta.vn, báo nội bộ của FPT; nhóm bốn kỹ thuật viên ở banner lấy từ trang fptservice; hình ba nhân viên tách từ poster của TINPNC do chủ trang gửi; phong cảnh lấy từ Wikimedia Commons, tên tác giả ghi ở cuối mỗi trang. Đổi ảnh nào thì sửa dòng nguồn của ảnh đó.
 - **Ảnh phải nét:** xem ảnh gốc ở cỡ thật trước, thấy rõ mặt người và chữ trên biển mới dùng. Ảnh bìa có khung cam của fpt.vn thường bị bệt, đừng cắt từ đó. Tệp ảnh cần rộng ít nhất gấp rưỡi bề rộng nó hiện trên trang, nhỏ hơn thì mờ trên màn hình laptop.
 - **Bài viết** viết lại từ fpt.vn, cuối mỗi bài có tên bài gốc, ngày đăng và nguồn ảnh. Đừng xóa dòng này.
+- **Địa chỉ trên web thật không có `.html`:** https://fptnetwork.vn/internet-fpt-ha-noi. Trong tệp trên máy vẫn viết `internet-fpt-ha-noi.html` để xem được bằng Live Server; `cong-cu/dong-goi.ps1` bỏ đuôi khi đưa lên, `.htaccess` lo phần máy chủ. Link cũ có `.html` tự chuyển sang link gọn. Link dán vào quảng cáo thì dùng dạng gọn.
 - **Tiêu đề trang** (`<title>`) không kết thúc bằng "FPT Telecom", dễ bị hiểu là trang của công ty.
 - **Không dùng trên trang chủ, trang Hà Nội, trang miền Bắc:** "lắp đặt", "lắp mạng", "chính thức", "hỗ trợ kỹ thuật", số 1800 hoặc 1900, hướng dẫn sửa lỗi mạng, so sánh với nhà mạng khác. Trang dễ bị Google từ chối khi chạy quảng cáo.
 - Chính sách bảo mật hứa giữ thông tin khách tối đa 12 tháng kể từ lần liên hệ cuối. Quá hạn thì xóa trong Gmail và Google Sheet.

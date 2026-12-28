@@ -58,6 +58,9 @@ if (-not $chu.Contains('<link rel="canonical" href="https://fptnetwork.vn/">')) 
 [xml]$soDo = [IO.File]::ReadAllText((Join-Path $Ra 'sitemap.xml'))
 foreach ($d in @($soDo.urlset.url)) { $p = $d.loc -replace '^https://fptnetwork\.vn/', ''; if ($p -and -not $co.Contains($p)) { $loi += "sitemap.xml: không có trang $($d.loc)" } }
 
+# Bản đóng gói dùng địa chỉ gọn, phải có phần này trong .htaccess thì khách mới mở được trang
+if (-not [IO.File]::ReadAllText((Join-Path $Ra '.htaccess')).Contains('RewriteRule ^([\w-]+)$ $1.html [L]')) { $loi += '.htaccess: thiếu phần địa chỉ gọn, các liên kết không có .html sẽ hỏng' }
+
 $loi = @($loi | Where-Object { $_ } | Select-Object -Unique)
 if ($loi.Count) {
   Write-Host "DỪNG: có $($loi.Count) lỗi, chưa đưa gì lên web."
@@ -84,5 +87,17 @@ function Sua-DuongDan([string]$Ten, [string]$Mau) {
   if ($moi -cne $chu) { [IO.File]::WriteAllBytes($duong, $Latin.GetBytes($moi)) }
 }
 foreach ($ten in $co) { if ($ten -match '\.html$') { Sua-DuongDan $ten '(\s(?:href|src)="/?)((?:css|js)/[^"?]+\.(?:css|js))(")' } }
+
+# Địa chỉ gọn: trên web thật mọi liên kết bỏ đuôi .html (tin-tuc.html#wifi thành /tin-tuc#wifi, index.html thành /).
+# Tệp trên máy giữ đuôi .html để xem được bằng Live Server. Máy chủ tìm đúng tệp nhờ .htaccess.
+$gon = { param($m) $t = $m.Groups[2].Value; if (-not $co.Contains("$t.html")) { $m.Value } else { $m.Groups[1].Value + '/' + $(if ($t -ne 'index') { $t }) } }
+foreach ($ten in $co) {
+  if ($ten -notmatch '\.html$|^sitemap\.xml$') { continue }
+  $duong = Join-Path $Ra $ten
+  $chu = $Latin.GetString([IO.File]::ReadAllBytes($duong))
+  $moi = [regex]::Replace($chu, '(\shref=")/?([\w-]+)\.html(?=[#?"])', $gon)
+  $moi = [regex]::Replace($moi, '(https://fptnetwork\.vn)/([\w-]+)\.html(?=[#?"<])', $gon)
+  if ($moi -cne $chu) { [IO.File]::WriteAllBytes($duong, $Latin.GetBytes($moi)) }
+}
 
 Write-Host "ĐẠT: $($co.Count) tệp sẵn sàng đưa lên web, $($ma.Count) tệp CSS/JS có mã phiên bản."

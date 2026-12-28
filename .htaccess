@@ -17,6 +17,19 @@ RewriteCond %{HTTP_HOST} ^fptnetwork\.vn$ [NC]
 RewriteCond %{HTTPS} !=on
 RewriteCond %{HTTP:X-Forwarded-Proto} !=https
 RewriteRule ^ https://fptnetwork.vn%{REQUEST_URI} [L,R=301]
+
+# Địa chỉ gọn: /internet-fpt-ha-noi thay cho /internet-fpt-ha-noi.html
+# Link cũ có .html tự chuyển sang link gọn, phần sau dấu ? của quảng cáo được giữ nguyên
+RewriteCond %{THE_REQUEST} \s/index\.html[?\s]
+RewriteRule ^index\.html$ https://fptnetwork.vn/ [L,R=301]
+RewriteCond %{THE_REQUEST} \s/[\w-]+\.html[?\s]
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^(?!404\.|google)([\w-]+)\.html$ https://fptnetwork.vn/$1 [L,R=301]
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^([\w-]+)/$ https://fptnetwork.vn/$1 [L,R=301]
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^([\w-]+)$ $1.html [L]
 </IfModule>
 
 <IfModule mod_mime.c>
