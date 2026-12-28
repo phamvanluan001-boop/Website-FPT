@@ -18,22 +18,26 @@
   $$('[data-ngay-uu-dai]').forEach(e => { e.textContent = UU_DAI.den.split('-').reverse().join('/'); });
 
   // ---------- Giá theo khu vực ----------
-  let vung = CHUNG;
-  try { vung = sessionStorage.getItem(NHO) || CHUNG; } catch { /* máy khách chặn lưu */ }
-  if (!window.KHU_VUC.some(v => v[0] === vung)) vung = CHUNG;
-  const gia = (ma, noi = vung) => GOI[ma].gia[noi] ?? GOI[ma].gia[CHUNG];
+  // Mục đầu của KHU_VUC là mục mặc định. Trang Hà Nội có lựa chọn dạng "mã giá|tên phường" (js/ha-noi.js), trang khác chỉ lấy phần mã giá.
+  const coVung = ma => window.KHU_VUC.some(v => v[0] === ma);
+  let vung = null;
+  try { vung = sessionStorage.getItem(NHO); } catch { /* máy khách chặn lưu */ }
+  vung = [vung, vung?.split('|')[0]].find(coVung) || window.KHU_VUC[0][0];
+  const nho = () => { try { sessionStorage.setItem(NHO, vung); } catch { /* bỏ qua */ } };
+  if (window.CHON_VUNG) nho(); // từ trang của một vùng qua trang chủ thì vẫn thấy đúng giá vùng đó
+  const gia = (ma, noi = vung) => GOI[ma].gia[noi.split('|')[0]] ?? GOI[ma].gia[CHUNG];
   const sauGiam = ma => Math.round(gia(ma) * (1 - UU_DAI.giam));
 
   $$('select[data-chon-vung]').forEach(o => {
     window.KHU_VUC.forEach(([ma, ten]) => o.add(new Option(ten, ma)));
-    o.addEventListener('change', () => { vung = o.value; try { sessionStorage.setItem(NHO, vung); } catch { /* bỏ qua */ } veGia(); });
+    o.addEventListener('change', () => { vung = o.value; nho(); veGia(); });
   });
 
   // Chỗ nào trên trang cần giá thì ghi thuộc tính, không ghi số cứng:
   //   data-gia-cua="sky"            giá gói Sky ở khu vực đang chọn
   //   data-gia-tai="sky ha-noi-..." giá gói Sky ở một khu vực cố định
   //   data-gia-min="giga sky"       giá thấp hơn trong các gói
-  //   data-chenh="sky-f1 sky"       gói trước hơn gói sau bao nhiêu
+  //   data-chenh="sky-f1 sky"       gói trước hơn gói sau bao nhiêu, thêm mã khu vực ở cuối nếu muốn cố định một nơi
   function veGia() {
     const tenVung = window.KHU_VUC.find(v => v[0] === vung)[1];
     $$('select[data-chon-vung]').forEach(o => { o.value = vung; });
@@ -49,7 +53,7 @@
     $$('[data-giam-cua]').forEach(e => { e.textContent = tien(sauGiam(e.dataset.giamCua)); });
     $$('[data-gia-tai]').forEach(e => { e.textContent = chuGia(gia(...e.dataset.giaTai.split(' '))); });
     $$('[data-gia-min]').forEach(e => { e.textContent = tien(Math.min(...e.dataset.giaMin.split(' ').map(ma => gia(ma)).filter(Boolean))); });
-    $$('[data-chenh]').forEach(e => { const [a, b] = e.dataset.chenh.split(' '); e.textContent = tien(gia(a) - gia(b)); });
+    $$('[data-chenh]').forEach(e => { const [a, b, noi] = e.dataset.chenh.split(' '); e.textContent = tien(gia(a, noi) - gia(b, noi)); });
     goiY();
     veO();
     dispatchEvent(new Event('doi-vung'));
@@ -85,11 +89,11 @@
     goc.addEventListener('change', veO);
     return o;
   });
-  // Ghi lựa chọn hiện tại lên nút. Ô nhỏ ở đầu trang bỏ tên tỉnh cũ cho vừa chỗ.
+  // Ghi lựa chọn hiện tại lên nút. Ô nhỏ ở đầu trang bỏ tên tỉnh cũ, bỏ chữ "Phường ..., Hà Nội" cho vừa chỗ.
   function veO() {
     oChon.forEach(({ goc, nut, khung, ten }) => {
       const chu = goc.selectedOptions[0]?.text || '';
-      nut.textContent = khung.matches('.vung-tren') && !chu.startsWith('TP.HCM') ? chu.replace(/ \(.*/, '') : chu;
+      nut.textContent = khung.matches('.vung-tren') && !chu.startsWith('TP.HCM') ? window.CHON_VUNG?.ngan?.[goc.value] || chu.replace(/ \(.*/, '').replace(/^(?:Phường|Xã) (.*), Hà Nội$/, '$1') : chu;
       nut.setAttribute('aria-label', ten + ': ' + chu);
     });
   }
@@ -108,6 +112,7 @@
   function loaiO(goc) {
     if (goc.matches('[data-chon-vung]')) {
       const thapNhat = ma => tien(Math.min(...['giga', 'sky'].map(g => gia(g, ma)).filter(Boolean)));
+      if (window.CHON_VUNG) return { ...window.CHON_VUNG, dong: x => window.CHON_VUNG.dong(x, thapNhat) }; // trang của một vùng: js/ha-noi.js, js/mien-bac.js
       return {
         ten: 'Bạn ở khu vực nào?', tim: 'Tìm tỉnh, thành phố, tên cũ', loi: 'Giá ghi kèm là cước Internet thấp nhất mỗi tháng.',
         het: 'Chưa có nơi này trong bảng giá. Bạn chọn “Toàn quốc”, nhân viên sẽ báo đúng giá khi gọi lại.',
@@ -154,7 +159,7 @@
         dong.append(chu);
         if (tin.gia) dong.append(tao('i', '', tin.gia));
         khoi.append(dong);
-        cacDong.push({ dong, phu, tin, giaTri: x.value, tim: boDau(loai.nhom ? x.text : x.text + ' ' + ten), khac: tin.khac.map(k => [k, boDau(k)]) });
+        cacDong.push({ dong, phu, tin, giaTri: x.value, tim: boDau([x.text, loai.nhom ? tin.tim : ten].join(' ')), khac: tin.khac.map(k => [k].flat()).map(k => [k[0], boDau(k.at(-1))]) }); // khac: tên khác để tìm, hoặc [chữ hiện ra, chữ để tìm]
       });
       return khoi;
     }));
@@ -169,10 +174,12 @@
     if (loai.tim && matchMedia('(hover: hover) and (pointer: fine)').matches) oTim.focus();
   }
 
-  // Tìm không cần dấu, gõ liền hay rời đều được: "da lat", "tphcm", "kien giang"
-  const khop = (chu, tim) => tim.split(' ').every(t => (' ' + chu).includes(' ' + t)) || (tim.length > 2 && chu.replace(/ /g, '').startsWith(tim.replace(/ /g, '')));
+  // Tìm không cần dấu, gõ liền hay rời đều được: "da lat", "tphcm", "kien giang".
+  // Có nơi đúng cả cụm "ha dong" thì chỉ hiện nơi đó, không hiện nơi có chữ "ha" và chữ "dong" nằm rời nhau.
+  const dungCum = (chu, tim) => (' ' + chu).includes(' ' + tim);
+  const khopRoi = (chu, tim) => tim.split(' ').every(t => (' ' + chu).includes(' ' + t)) || (tim.length > 2 && chu.replace(/ /g, '').startsWith(tim.replace(/ /g, '')));
   function loc() {
-    const tim = boDau(oTim.value);
+    const tim = boDau(oTim.value), khop = cacDong.some(d => dungCum(d.tim, tim) || d.khac.some(k => dungCum(k[1], tim))) ? dungCum : khopRoi;
     let so = 0;
     cacDong.forEach(d => {
       const thayKhac = tim && !khop(d.tim, tim) ? d.khac.find(k => khop(k[1], tim)) : null, co = !tim || khop(d.tim, tim) || !!thayKhac;
@@ -182,7 +189,7 @@
     $$('.chon__nhom', dsChon).forEach(k => { k.hidden = !$('.chon__dong:not([hidden])', k); });
     const het = $('.chon__het', bangChon);
     het.textContent = so ? '' : het.dataset.loi;
-    if (!so && cacDong[0].giaTri === CHUNG) { cacDong[0].dong.hidden = cacDong[0].dong.parentElement.hidden = false; } // luôn còn một mục để chọn
+    if (!so && cacDong[0].giaTri === window.KHU_VUC[0][0]) { cacDong[0].dong.hidden = cacDong[0].dong.parentElement.hidden = false; } // luôn còn một mục để chọn
     if (bangChon.open) { dsChon.scrollTop = 0; tro(cacDong.find(d => !d.dong.hidden)); }
   }
   function tro(d) {
@@ -327,6 +334,6 @@
     }, { passive: true });
   }
 
-  window.TRANG = { $, $$, GOI, UU_DAI, conUuDai, tien, chuGia, gia, sauGiam, themGoi };
+  window.TRANG = { $, $$, GOI, UU_DAI, conUuDai, tien, chuGia, gia, sauGiam, themGoi, vung: () => vung, chonVung: ma => { vung = ma; nho(); veGia(); } };
   veGia();
 })();

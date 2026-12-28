@@ -2,6 +2,7 @@
 // Nguồn: bảng 27 gói ở dự án web trước, cập nhật 25/12/2026. Đơn vị: đồng mỗi tháng, đã gồm VAT, chưa gồm phí hòa mạng.
 // 'toan-quoc' là giá chung. Khu vực nào khác giá chung mới phải ghi thêm. Ghi 0 thì trang hiện "Liên hệ".
 // xuong, len: tốc độ tải xuống, tải lên, tính bằng Mbps.
+window.NGAY_GIA = '28/12/2026'; // ngày đối chiếu giá gần nhất, hiện trên phiếu báo giá ở trang Hà Nội và miền Bắc
 window.GOI_CUOC = {
   // Combo truyền hình
   'combo-giga': { ten: 'Combo Giga V.VIP', nhom: 'combo', xuong: 300, len: 300, gia: { 'toan-quoc': 220000, 'ha-noi-noi-thanh': 0, 'tp-hcm-noi-thanh': 0 } },
@@ -67,8 +68,11 @@ window.TEN_KHAC = {
   'binh-duong': ['Thủ Dầu Một', 'Dĩ An', 'Thuận An'], 'an-giang': ['Long Xuyên', 'Rạch Giá', 'Phú Quốc'], 'da-nang': ['Hội An', 'Tam Kỳ'],
   'dak-lak': ['Buôn Ma Thuột', 'Tuy Hòa'], 'dong-nai': ['Biên Hòa', 'Long Khánh'], 'dong-thap': ['Mỹ Tho', 'Cao Lãnh', 'Sa Đéc'],
   'gia-lai': ['Pleiku', 'Quy Nhơn'], 'hue': ['Thừa Thiên Huế'], 'khanh-hoa': ['Nha Trang', 'Cam Ranh', 'Phan Rang'],
-  'lam-dong': ['Đà Lạt', 'Bảo Lộc', 'Phan Thiết', 'Gia Nghĩa'], 'lao-cai': ['Sa Pa'], 'nghe-an': ['Vinh'], 'phu-tho': ['Việt Trì', 'Vĩnh Yên'],
-  'quang-ninh': ['Hạ Long', 'Móng Cái', 'Cẩm Phả'], 'quang-tri': ['Đông Hà', 'Đồng Hới'], 'tay-ninh': ['Tân An']
+  'lam-dong': ['Đà Lạt', 'Bảo Lộc', 'Phan Thiết', 'Gia Nghĩa'], 'nghe-an': ['Vinh'], 'quang-tri': ['Đông Hà', 'Đồng Hới'], 'tay-ninh': ['Tân An'],
+  'hai-phong': ['Thủy Nguyên', 'Đồ Sơn', 'Kiến An', 'Cát Bà', 'Chí Linh', 'Kinh Môn'], 'quang-ninh': ['Hạ Long', 'Móng Cái', 'Cẩm Phả', 'Uông Bí', 'Đông Triều', 'Quảng Yên'],
+  'bac-ninh': ['Từ Sơn', 'Thuận Thành', 'Quế Võ', 'Việt Yên', 'Hiệp Hòa'], 'hung-yen': ['Mỹ Hào', 'Phố Nối', 'Văn Giang', 'Phố Hiến'], 'ninh-binh': ['Tam Điệp', 'Phủ Lý', 'Duy Tiên', 'Ý Yên'],
+  'phu-tho': ['Việt Trì', 'Vĩnh Yên', 'Phúc Yên', 'Lương Sơn'], 'thai-nguyen': ['Sông Công', 'Phổ Yên', 'Đại Từ'], 'tuyen-quang': ['Đồng Văn', 'Mèo Vạc', 'Sơn Dương'],
+  'lao-cai': ['Sa Pa', 'Nghĩa Lộ', 'Bảo Thắng'], 'lang-son': ['Đồng Đăng', 'Hữu Lũng', 'Lộc Bình'], 'son-la': ['Mộc Châu', 'Mai Sơn'], 'dien-bien': ['Điện Biên Phủ', 'Mường Lay']
 };
 
 // Ưu đãi cho các gói combo. Qua ngày "den" thì mọi chỗ nhắc ưu đãi tự ẩn, chữ ngày trên trang cũng lấy từ đây.

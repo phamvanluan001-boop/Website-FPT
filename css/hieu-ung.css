@@ -127,7 +127,7 @@
 
 @media (prefers-reduced-motion: no-preference) {
   /* Nút đăng ký chính thỉnh thoảng có vệt sáng lướt qua, cả trên điện thoại */
-  .tra-gia .nut:not(:hover) { background: var(--vet-nut) 100% 0 / 250% 100% no-repeat border-box, var(--nut-nen) border-box var(--nut-mau); animation: luot-sang-cho 6s ease-in-out infinite; }
+  :is(.tra-gia, .phieu) .nut:not(:hover) { background: var(--vet-nut) 100% 0 / 250% 100% no-repeat border-box, var(--nut-nen) border-box var(--nut-mau); animation: luot-sang-cho 6s ease-in-out infinite; }
   .thanh-day__dk { background: var(--vet-nut) 100% 0 / 250% 100% no-repeat, var(--nut-nen) var(--nut-mau); animation: luot-sang-cho 6s 2s ease-in-out infinite; transition: scale .18s ease-out; }
 
   /* Bấm thì lún nhẹ */

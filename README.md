@@ -11,10 +11,15 @@ Bản xem thử: https://phamvanluan001-boop.github.io/Website-FPT/. Mỗi lần
 | Giá, khu vực, hạn ưu đãi combo | `js/goi-cuoc.js` |
 | Chữ trên trang chủ, thẻ gói, cẩm nang, câu hỏi thường gặp | `index.html` |
 | Đầu trang, chân trang, số điện thoại, nút Zalo và gọi, thanh dưới điện thoại | `index.html`, rồi chạy `tao-bai-viet.cmd` và để trống tiêu đề. Công cụ chép sang mọi trang khác |
+| Trang Hà Nội, trang miền Bắc (dùng chạy quảng cáo) | Chữ, văn phòng: `internet-fpt-ha-noi.html`, `internet-fpt-mien-bac.html`. Kiểu dáng: `css/dia-phuong.css`. Phiếu báo giá, văn phòng gần khách: `js/dia-phuong.js` |
+| Phường, xã Hà Nội và tên cũ, văn phòng gần từng nơi | `js/ha-noi.js`. Danh sách 14 tỉnh miền Bắc: `js/mien-bac.js` |
 | Bài viết | Thư mục `bai-viet`, đọc `bai-viet/HUONG-DAN.txt`. Đừng sửa tệp `tin-*.html`, lần chạy sau sẽ ghi đè |
 | Màu, cỡ chữ chung | `css/trang.css`. Đầu tệp có hai bảng màu: `:root` là nền sáng, `:root[data-mau="toi"]` là nền tối. Đổi màu nào thì xem cả hai nền |
 | Kiểu dáng riêng trang chủ, riêng tin tức và bài viết | `css/trang-chu.css` (màu chỉ trang chủ dùng nằm ở đầu tệp), `css/tin-tuc.css` |
-| Banner đầu trang chủ (ba mảnh nghiêng) | Chữ, giá, ảnh: mục `Banner` trong `index.html`. Màu, cỡ ảnh: mục `Banner` trong `css/trang-chu.css`. Thời gian tự chuyển: `CHO_DAU`, `CHO_SAU` trong `js/trang-chu.js` |
+| Banner đầu trang chủ (ba mảnh nghiêng) | Chữ, giá, ảnh: mục `Banner` trong `index.html`. Màu, cỡ ảnh: mục `Banner` trong `css/trang-chu.css`. Thời gian tự chuyển: `CHO_DAU`, `CHO_SAU` trong `js/bia.js` |
+| Banner của trang Hà Nội, trang miền Bắc (ba ô cửa nghiêng, đổi ba cảnh) | Chữ: ba khối `class="tam"` đầu mỗi trang. Độ cao, cỡ ảnh: đầu tệp `css/dia-phuong.css`. Cách chuyển dùng chung `js/bia.js`, lần đầu chờ lâu hơn thì sửa `data-cho-dau`. Ảnh: `cua-*.webp` là cảnh từng nơi (khách miền Bắc chọn tỉnh nào thì ô giữa hiện `cua-<mã tỉnh>.webp`), `doi-ngu*.webp` là nhóm kỹ thuật viên đã tách nền |
+| Hình ba nhân viên trên trang Hà Nội, trang miền Bắc | Khối `VUNG:BA-NGUOI` trong `internet-fpt-ha-noi.html` (sửa ở đây rồi chạy `tao-bai-viet.cmd`, trang miền Bắc tự chép). Cỡ, vị trí từng người: `.ba-nguoi` trong `css/dia-phuong.css`. Ảnh đã tách nền: `assets/anh/vung/doi-*.webp` |
+| Ba ảnh văn phòng trên trang Hà Nội, trang miền Bắc | Khối `class="vp-that"` trong từng trang, kèm dòng nguồn ảnh cuối trang. Ảnh: `assets/anh/vung/chi-nhanh-*.webp`, cắt khung 5:3, rộng từ 620 điểm |
 | Hiệu ứng khi rê chuột và khi bấm nút, thẻ | `css/hieu-ung.css`, các biến ở đầu tệp |
 | Nút đổi nền sáng, nền tối | `js/nen-toi.js` |
 | Trang tin tức: lọc theo nhóm, số bài hiện lúc đầu | `js/tin-tuc.js` |
@@ -22,6 +27,7 @@ Bản xem thử: https://phamvanluan001-boop.github.io/Website-FPT/. Mỗi lần
 | Mã đo lường | Đầu tệp `js/do-luong.js` |
 | Cách gợi ý gói theo 4 câu | Hàm `chonGoi` trong `js/chung.js` |
 | Phần "Cần bao nhiêu Mbps", phần tính tiền, bảng giá | `js/trang-chu.js` |
+| Thẻ gói lật, mũi tên lướt ngang, mục lục, chọn gói theo căn nhà (trang chủ và hai trang vùng dùng chung) | `js/the-goi.js` |
 
 ## Phải làm trước khi đưa lên mạng
 
@@ -37,6 +43,12 @@ Bản xem thử: https://phamvanluan001-boop.github.io/Website-FPT/. Mỗi lần
 
 - **Ưu đãi có hạn, trang tự gỡ khi qua ngày.** Combo giảm 30% hoặc 30.000 FGold: hết 31/01/2027, sửa ở `UU_DAI` trong `js/goi-cuoc.js`. Quay số tivi: hết 15/01/2027, tìm `2027-01-15` trong `index.html`. Bài viết ưu đãi có dòng `Hết hạn` riêng trong `noi-dung.txt`.
 - **Giá** lấy từ bảng 27 gói của trang fptservice, 38 khu vực. Hai trang không tự đồng bộ: đổi giá ở trang này thì nhớ đổi cả trang kia. Sửa giá xong, sửa luôn ngày ở câu "Số liệu cập nhật" trong `index.html`.
+- **Trang Hà Nội và miền Bắc** nằm giữa các dấu `DUNG-CHUNG` và `VUNG` là phần tự chép: thẻ gói, ưu đãi, hình căn nhà lấy từ `index.html`; phần báo giá đủ, điều khoản, giấy tờ, hình ba nhân viên của trang miền Bắc lấy từ trang Hà Nội. Sửa ở trang gốc rồi chạy `tao-bai-viet.cmd`, để trống tiêu đề.
+- **Đối chiếu lại giá thì sửa ngày** ở `NGAY_GIA` trong `js/goi-cuoc.js` (phiếu báo giá lấy ngày này), và ngày ở đầu cẩm nang, đầu phần văn phòng của hai trang vùng.
+- **Phí hòa mạng ở hai trang vùng** chỉ ghi "thu một lần", người tư vấn báo lúc đóng, vì mỗi khu vực một khác.
+- **Cách gọi:** trong lời văn dùng "nhân viên tư vấn", không gọi tên riêng. Tên, số, email chỉ để ở chân trang.
+- **Ảnh:** hai kỹ thuật viên bên tủ cáp, quầy giao dịch, văn phòng Bắc Từ Liêm và Hải Phòng lấy từ fpt.vn; văn phòng Ba Đình, Cầu Giấy, Thái Bình, Bắc Ninh lấy từ chungta.vn, báo nội bộ của FPT; nhóm bốn kỹ thuật viên ở banner lấy từ trang fptservice; hình ba nhân viên tách từ poster của TINPNC do chủ trang gửi; phong cảnh lấy từ Wikimedia Commons, tên tác giả ghi ở cuối mỗi trang. Đổi ảnh nào thì sửa dòng nguồn của ảnh đó.
+- **Ảnh phải nét:** xem ảnh gốc ở cỡ thật trước, thấy rõ mặt người và chữ trên biển mới dùng. Ảnh bìa có khung cam của fpt.vn thường bị bệt, đừng cắt từ đó. Tệp ảnh cần rộng ít nhất gấp rưỡi bề rộng nó hiện trên trang, nhỏ hơn thì mờ trên màn hình laptop.
 - **Bài viết** viết lại từ fpt.vn, cuối mỗi bài có tên bài gốc, ngày đăng và nguồn ảnh. Đừng xóa dòng này.
 - **Không dùng trên trang chủ:** "lắp đặt", "lắp mạng", "chính thức", "hỗ trợ kỹ thuật", số 1800 hoặc 1900, hướng dẫn sửa lỗi mạng, so sánh với nhà mạng khác. Trang dễ bị Google từ chối khi chạy quảng cáo.
 - Chính sách bảo mật hứa giữ thông tin khách tối đa 12 tháng kể từ lần liên hệ cuối. Quá hạn thì xóa trong Gmail và Google Sheet.

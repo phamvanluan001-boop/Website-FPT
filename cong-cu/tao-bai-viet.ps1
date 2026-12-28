@@ -4,7 +4,8 @@
 #   tao-bai-viet.cmd -TieuDe "Tên bài"   tạo thư mục cho bài mới
 #   tao-bai-viet.cmd -CapNhat            cập nhật toàn bộ, không hỏi
 #
-# Mỗi lần cập nhật, công cụ còn chép đầu trang và chân trang từ index.html sang mọi trang khác.
+# Mỗi lần cập nhật, công cụ còn chép đầu trang và chân trang từ index.html sang mọi trang khác,
+# và chép thẻ gói, ưu đãi, phần chọn gói theo căn nhà sang các trang của từng vùng ($TrangVung bên dưới).
 param([string]$TieuDe, [switch]$CapNhat)
 $ErrorActionPreference = 'Stop'
 try { [Console]::OutputEncoding = [Text.Encoding]::UTF8 } catch {}
@@ -13,6 +14,7 @@ $Goc = Split-Path $PSScriptRoot
 $ThuMucBai = Join-Path $Goc 'bai-viet'
 $NhanDien = 'Tạo tự động từ'
 $TenTrang = 'Tư vấn Internet FPT'
+$TrangVung = 'internet-fpt-ha-noi.html', 'internet-fpt-mien-bac.html' # trang chạy quảng cáo theo vùng
 $Utf8 = New-Object Text.UTF8Encoding($false)
 $script:SoCanhBao = 0
 
@@ -232,16 +234,49 @@ function Thay-Khoi([string]$Chu, [string]$Ten, [string]$Moi, [string]$Tep) {
   $Chu.Substring(0, $i + $dau.Length) + "`n" + $Moi.Trim("`n") + "`n" + $Chu.Substring($j)
 }
 
+# Trang của từng vùng dùng lại nội dung của index.html. Các chỗ đánh dấu trong trang:
+#   <!--DUNG-CHUNG:THE sky sky-f1-->...    thẻ của các gói đó. "speedx1#wifi7": thẻ này nhận thêm id="wifi7" để thanh dưới nhảy tới
+#   <!--DUNG-CHUNG:KM-->...                khối ưu đãi    <!--DUNG-CHUNG:NHA-->...   chọn gói theo căn nhà
+#   <!--DUNG-CHUNG:DAU-->, <!--DUNG-CHUNG:CUOI-->   đầu trang, chân trang. Liên kết #muc giữ nguyên nếu trang có mục đó, không có thì về trang chủ.
+function Chep-TrangVung([string]$Trang, [string]$Chu, [hashtable]$KhoiGoc, [string]$Tep) {
+  foreach ($m in [regex]::Matches($Trang, '<!--(DUNG-CHUNG:THE ([a-z0-9 #-]+))-->')) {
+    $cac = foreach ($g in $m.Groups[2].Value.Trim() -split ' +') {
+      $ma, $id = $g -split '#', 2
+      $the = [regex]::Match($Chu, "(?s)<article class=`"the[^`"]*`" data-goi=`"$ma`">.*?</article>")
+      if (-not $the.Success) { Canh-Bao $Tep "index.html không có thẻ gói $ma."; continue }
+      '        ' + $(if ($id) { $the.Value -replace '^<article ', "<article id=`"$id`" " } else { $the.Value })
+    }
+    # Khoản và lúc đóng phí ở từng khu vực do người tư vấn báo, nên hai trang này không ghi "khi bàn giao".
+    $Trang = Thay-Khoi $Trang $m.Groups[1].Value (($cac -join "`n").Replace('thu một lần khi bàn giao', 'thu một lần')) $Tep
+  }
+  foreach ($k in @(@('KM', '(?s)  <section class="bang" id="km".*?</section>'), @('NHA', '(?s)        <div class="nha">.*?\n        </div>(?=\n)'))) {
+    if (-not $Trang.Contains("<!--DUNG-CHUNG:$($k[0])-->")) { continue }
+    $m = [regex]::Match($Chu, $k[1]); if ($m.Success) { $Trang = Thay-Khoi $Trang "DUNG-CHUNG:$($k[0])" $m.Value $Tep } else { Canh-Bao $Tep "không thấy khối $($k[0]) trong index.html." }
+  }
+  # Ba khối nói về hợp đồng, giấy tờ giống nhau ở hai trang: chỉ sửa ở trang Hà Nội, trang miền Bắc chép theo.
+  $nguon = Join-Path $Goc $TrangVung[0]
+  if ($Tep -ne $TrangVung[0] -and (Test-Path -LiteralPath $nguon)) {
+    foreach ($m in [regex]::Matches((Doc-Tep $nguon), '(?s)<!--(VUNG:[A-Z-]+)-->\n(.*?)<!--/VUNG:')) { $Trang = Thay-Khoi $Trang $m.Groups[1].Value $m.Groups[2].Value.TrimEnd("`n") $Tep }
+  }
+  $co = @{}; foreach ($m in [regex]::Matches($Trang, ' id="([^"]+)"')) { $co[$m.Groups[1].Value] = 1 }
+  foreach ($k in 'DAU', 'CUOI') {
+    $moi = [regex]::Replace($KhoiGoc[$k], '<a [^>]*?href="#([^"]+)"[^>]*>', { param($m) if ($co[$m.Groups[1].Value] -or $m.Groups[1].Value -eq 'noi-dung') { $m.Value } else { $m.Value.Replace('href="#', 'href="index.html#') -replace ' data-neo="[^"]*"', '' } })
+    $Trang = Thay-Khoi $Trang "DUNG-CHUNG:$k" $moi $Tep
+  }
+  $Trang
+}
+
 function Cap-Nhat {
   $script:GOI = Doc-Goi; $script:LienKet = @(); $script:DaDoi = @()
   $chu = Doc-Tep (Join-Path $Goc 'index.html')
   $diaChi = [regex]::Match($chu, 'property="og:url" content="([^"]+)"').Groups[1].Value
   # Đầu trang và chân trang chỉ sửa ở index.html. Trang khác nhận bản chép, liên kết #muc đổi thành index.html#muc.
-  $chung = @{}
+  $chung = @{}; $khoiGoc = @{}
   foreach ($k in 'DAU', 'CUOI') {
     $m = [regex]::Match($chu, "(?s)<!--DUNG-CHUNG:$k-->\n(.*?)<!--/DUNG-CHUNG:$k-->")
     if (-not $m.Success) { throw "index.html thiếu khối DUNG-CHUNG:$k" }
-    $chung[$k] = [regex]::Replace($m.Groups[1].Value, '(<a [^>]*?href=")#(?!noi-dung)', '$1index.html#') -replace ' data-neo="[^"]*"', ''
+    $khoiGoc[$k] = $m.Groups[1].Value
+    $chung[$k] = [regex]::Replace($khoiGoc[$k], '(<a [^>]*?href=")#(?!noi-dung)', '$1index.html#') -replace ' data-neo="[^"]*"', ''
   }
 
   $bai = @(Get-ChildItem -LiteralPath $ThuMucBai -Directory | Where-Object { Test-Path -LiteralPath (Join-Path $_.FullName 'noi-dung.txt') } | Sort-Object Name | ForEach-Object {
@@ -299,6 +334,12 @@ function Cap-Nhat {
     Ghi-NeuKhac $tep $trang
   }
 
+  # ----- Trang của từng vùng -----
+  foreach ($t in $TrangVung) {
+    $tep = Join-Path $Goc $t
+    if (Test-Path -LiteralPath $tep) { Ghi-NeuKhac $tep (Chep-TrangVung (Doc-Tep $tep) $chu $khoiGoc $t) } else { Canh-Bao $t 'chưa có trang này. Nếu đã bỏ trang thì gỡ tên nó khỏi $TrangVung ở đầu công cụ.' }
+  }
+
   # ----- Khối tin ở trang chủ: bài mới có ảnh lớn, 5 bài kế tiếp -----
   if ($hien.Count) {
     $m = $hien[0]
@@ -318,7 +359,7 @@ function Cap-Nhat {
 
   # ----- Sơ đồ trang cho Google, chỉ tạo khi index.html đã có og:url -----
   if ($diaChi) {
-    $dong = @("  <url><loc>$diaChi</loc></url>", "  <url><loc>${diaChi}tin-tuc.html</loc></url>") + @($hien | Where-Object { -not $_.anGoogle } | ForEach-Object { "  <url><loc>$diaChi$($_.tep)</loc><lastmod>$($_.ngay)</lastmod></url>" })
+    $dong = @("  <url><loc>$diaChi</loc></url>") + @($TrangVung | Where-Object { Test-Path -LiteralPath (Join-Path $Goc $_) } | ForEach-Object { "  <url><loc>$diaChi$_</loc></url>" }) + @("  <url><loc>${diaChi}tin-tuc.html</loc></url>") + @($hien | Where-Object { -not $_.anGoogle } | ForEach-Object { "  <url><loc>$diaChi$($_.tep)</loc><lastmod>$($_.ngay)</lastmod></url>" })
     Ghi-NeuKhac (Join-Path $Goc 'sitemap.xml') ("<?xml version=`"1.0`" encoding=`"UTF-8`"?>`n<urlset xmlns=`"http://www.sitemaps.org/schemas/sitemap/0.9`">`n" + ($dong -join "`n") + "`n</urlset>`n")
   }
 
