@@ -12,7 +12,7 @@
 // Tên ô được hiểu sẵn: name, phone, email, service, address, message. Tên khác vẫn được gửi, kèm nhãn data-nhan.
 window.SITE_FORMS = Object.assign({
   web3formsKey: '0e1d646c-e530-4fc0-9606-48de8ddd6fcf',   // Access Key của Web3Forms. Key được phép công khai; hộp thư nhận do key quyết định.
-  endpoint: '',       // Địa chỉ Google Apps Script đuôi /exec, xem HUONG-DAN-GOOGLE-SHEET.md
+  endpoint: 'https://script.google.com/macros/s/AKfycbyes2lGx5cM6TMIqKdNGIS1_KV_x8xDw8WwVP4rhnJ1GqSOYQkOol-wu0rkEfoBD2Dh/exec',       // Địa chỉ Google Apps Script đuôi /exec, xem HUONG-DAN-GOOGLE-SHEET.md
   siteName: 'Tư vấn Internet FPT',       // Tên hiện ở người gửi trong email báo khách
   phone: '0386655386', // Số để khách gọi khi gửi không được, viết liền: 0900000000
   zalo: '',           // Để trống thì dùng số ở trên
