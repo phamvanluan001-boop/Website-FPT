@@ -2,6 +2,10 @@
 Options -Indexes
 DirectoryIndex index.html
 
+# Địa chỉ không có trên web thì hiện 404.html, thay cho trang lỗi tiếng Anh của máy chủ
+ErrorDocument 403 /404.html
+ErrorDocument 404 /404.html
+
 <IfModule mod_rewrite.c>
 RewriteEngine On
 # Chừa thư mục dùng để cấp SSL, rồi đưa mọi địa chỉ về https://fptnetwork.vn

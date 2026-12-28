@@ -1,7 +1,7 @@
 // Riêng trang chủ: khối đầu trang, hàng danh mục, các phần tính toán trong bài viết, thẻ nhắc ưu đãi. Thẻ gói và mục lục nằm ở js/the-goi.js.
 (() => {
   'use strict';
-  const { $, $$, GOI, conUuDai, tien, chuGia, gia, sauGiam, themGoi } = window.TRANG;
+  const { $, $$, GOI, conUuDai, tien, gia, sauGiam, themGoi } = window.TRANG;
 
   // ---------- Hàng danh mục ghim dưới đầu trang ----------
   const hangMuc = $('.hang-muc');
@@ -41,7 +41,7 @@
   });
 
   // ---------- Tính tiền lần đầu và 12 tháng đầu ----------
-  const PHI = 299000, tinh = $('[data-tinh]'), oGoi = $('[data-tinh-goi]', tinh), oGiam = $('[data-tinh-giam]', tinh);
+  const PHI = window.PHI_HOA_MANG, tinh = $('[data-tinh]'), oGoi = $('[data-tinh-goi]', tinh), oGiam = $('[data-tinh-giam]', tinh);
   themGoi(oGoi, ['combo', 'net', 'wifi7'], ma => ma);
   oGoi.value = 'combo-sky';
   function veTinh() {

@@ -21,6 +21,7 @@
 .cham button { padding: 10px 4px; border: 0; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .cham button::before { content: ""; display: block; width: 9px; height: 9px; border-radius: 5px; background: var(--nhan-nen); opacity: .3; transition: width .5s cubic-bezier(.22, 1, .36, 1), opacity .3s; }
 .cham [aria-selected=true]::before { width: 30px; opacity: 1; }
+@media (pointer: coarse) { .cham button { padding-inline: 8px; } } /* vừa đầu ngón tay */
 
 .canh { container-type: inline-size; position: relative; min-width: 0; margin-bottom: -14px; pointer-events: none; } /* tranh chỉ để ngắm, không chắn nút nằm gần nó */
 .canh__trong { position: relative; height: 55cqw; clip-path: inset(-40cqw -20cqw 0 -60cqw); }
@@ -176,7 +177,6 @@ figcaption { margin-top: 7px; color: var(--chu-phu); font-size: 13.5px; }
   .kiem__than { grid-template-columns: 1.3fr 1fr; align-items: center; gap: 40px; margin-top: 28px; }
   .kiem figure img { border-radius: 20px; }
 }
-.kiem figcaption a { color: inherit; }
 /* Ảnh văn phòng thật: điện thoại lướt ngang, máy tính ba cột. Ảnh gốc rộng 620 đến 972 điểm nên giữ cỡ này, đặt lớn hơn sẽ mờ. */
 .vp-that { display: flex; gap: 12px; margin-top: 20px; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; }
 .vp-that::-webkit-scrollbar { display: none; }

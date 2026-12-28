@@ -1,8 +1,10 @@
 // BẢNG GIÁ. Sửa giá ở đây, cả trang tự đổi theo: thẻ gói, bảng giá, phần tính tiền, gợi ý gói, danh sách trong form.
-// Nguồn: bảng 27 gói ở dự án web trước, cập nhật 25/12/2026. Đơn vị: đồng mỗi tháng, đã gồm VAT, chưa gồm phí hòa mạng.
+// Sửa xong chạy tao-bai-viet.cmd, để trống tiêu đề: số tiền ghi sẵn trong mọi trang được viết lại theo bảng này.
+// Nguồn: bảng giá 27 gói, cập nhật 25/12/2026. Đơn vị: đồng mỗi tháng, đã gồm VAT, chưa gồm phí hòa mạng.
 // 'toan-quoc' là giá chung. Khu vực nào khác giá chung mới phải ghi thêm. Ghi 0 thì trang hiện "Liên hệ".
 // xuong, len: tốc độ tải xuống, tải lên, tính bằng Mbps.
 window.NGAY_GIA = '28/12/2026'; // ngày đối chiếu giá gần nhất, hiện trên phiếu báo giá ở trang Hà Nội và miền Bắc
+window.PHI_HOA_MANG = 299000; // thu một lần. Đổi số này thì tìm và thay luôn chữ "299.000đ" trong index.html và hai trang vùng
 window.GOI_CUOC = {
   // Combo truyền hình
   'combo-giga': { ten: 'Combo Giga V.VIP', nhom: 'combo', xuong: 300, len: 300, gia: { 'toan-quoc': 220000, 'ha-noi-noi-thanh': 0, 'tp-hcm-noi-thanh': 0 } },

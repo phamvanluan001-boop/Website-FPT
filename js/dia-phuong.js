@@ -2,8 +2,8 @@
 // Giá lấy từ js/goi-cuoc.js, địa chỉ văn phòng lấy từ phần #van-phong trong chính trang đó.
 (() => {
   'use strict';
-  const { $, $$, GOI, UU_DAI, conUuDai, tien, gia, sauGiam, themGoi, vung, chonVung } = window.TRANG;
-  const PHI = 299000, noiO = window.NOI_O, giaTu = window.GIA_TU || {};
+  const { $, $$, GOI, conUuDai, tien, gia, sauGiam, themGoi, vung, chonVung } = window.TRANG;
+  const PHI = window.PHI_HOA_MANG, noiO = window.NOI_O, giaTu = window.GIA_TU || {};
   const chuaChonTinh = () => vung() === 'mien-bac';
   const tenNoi = () => window.KHU_VUC.find(v => v[0] === vung())[1];
   const tu = ma => chuaChonTinh() && giaTu[ma] ? 'từ ' : '';

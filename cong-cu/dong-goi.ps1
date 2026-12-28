@@ -51,7 +51,7 @@ foreach ($ten in $co) {
     foreach ($m in [regex]::Matches($chu, 'url\(\s*["'']?([^"'')]+)')) { $loi += Kiem-DuongDan $ten $m.Groups[1].Value }
   }
 }
-foreach ($can in 'index.html', 'tin-tuc.html', 'chinh-sach-bao-mat.html', '.htaccess', 'robots.txt', 'sitemap.xml', 'js/form-dang-ky.js') { if (-not $co.Contains($can)) { $loi += "Thiếu tệp $can" } }
+foreach ($can in 'index.html', '404.html', 'tin-tuc.html', 'chinh-sach-bao-mat.html', '.htaccess', 'robots.txt', 'sitemap.xml', 'js/form-dang-ky.js') { if (-not $co.Contains($can)) { $loi += "Thiếu tệp $can" } }
 $chu = [IO.File]::ReadAllText((Join-Path $Ra 'index.html'))
 if ($chu -match '<meta name="robots" content="[^"]*noindex') { $loi += 'index.html: đang chặn Google' }
 if (-not $chu.Contains('<link rel="canonical" href="https://fptnetwork.vn/">')) { $loi += 'index.html: thiếu dòng canonical của fptnetwork.vn' }

@@ -5,7 +5,8 @@
 #   tao-bai-viet.cmd -CapNhat            cập nhật toàn bộ, không hỏi
 #
 # Mỗi lần cập nhật, công cụ còn chép đầu trang và chân trang từ index.html sang mọi trang khác,
-# và chép thẻ gói, ưu đãi, phần chọn gói theo căn nhà sang các trang của từng vùng ($TrangVung bên dưới).
+# chép thẻ gói, ưu đãi, phần chọn gói theo căn nhà sang các trang của từng vùng ($TrangVung bên dưới),
+# và viết lại số tiền ghi sẵn trong mọi trang theo bảng giá js/goi-cuoc.js.
 param([string]$TieuDe, [switch]$CapNhat)
 $ErrorActionPreference = 'Stop'
 try { [Console]::OutputEncoding = [Text.Encoding]::UTF8 } catch {}
@@ -15,6 +16,7 @@ $ThuMucBai = Join-Path $Goc 'bai-viet'
 $NhanDien = 'Tạo tự động từ'
 $TenTrang = 'Tư vấn Internet FPT'
 $TrangVung = 'internet-fpt-ha-noi.html', 'internet-fpt-mien-bac.html' # trang chạy quảng cáo theo vùng
+$NoiMacDinh = @{ 'internet-fpt-ha-noi.html' = 'ha-noi-noi-thanh'; 'internet-fpt-mien-bac.html' = 'mien-bac' } # nơi khách thấy giá đầu tiên khi mở trang
 $Utf8 = New-Object Text.UTF8Encoding($false)
 $script:SoCanhBao = 0
 
@@ -70,10 +72,52 @@ function Doc-Goi {
     $bang[$m.Groups[1].Value] = @{ ma = $m.Groups[1].Value; ten = $m.Groups[2].Value; nhom = $m.Groups[3].Value; xuong = [int]('0' + $m.Groups[4].Value); len = [int]('0' + $m.Groups[5].Value); gia = $gia }
   }
   if (-not $bang.Count) { throw 'Không đọc được bảng giá trong js/goi-cuoc.js' }
+  # "mien-bac" là giá thấp nhất trong 14 tỉnh, thành, tính giống js/mien-bac.js. tu: các tỉnh không cùng giá, trang ghi thêm chữ "từ".
+  $tinh = @([regex]::Matches([regex]::Match((Doc-Tep (Join-Path $Goc 'js\mien-bac.js')), 'TINH = \[([^\]]*)\]').Groups[1].Value, "'([\w-]+)'") | ForEach-Object { $_.Groups[1].Value })
+  if (-not $tinh.Count) { throw 'Không đọc được danh sách tỉnh trong js/mien-bac.js' }
+  foreach ($g in $bang.Values) {
+    $cac = @($tinh | ForEach-Object { if ($g.gia.ContainsKey($_)) { $g.gia[$_] } else { $g.gia['toan-quoc'] } } | Where-Object { $_ } | Sort-Object)
+    $g.gia['mien-bac'] = if ($cac.Count) { $cac[0] } else { 0 }
+    $g.tu = $cac.Count -and $cac[-1] -gt $cac[0]
+  }
   $bang
 }
 function Gia-Goi([string]$Ma, [string]$Noi = 'toan-quoc') { $g = $script:GOI[$Ma].gia; if ($g.ContainsKey($Noi)) { $g[$Noi] } else { $g['toan-quoc'] } }
 function Toc-Do([int]$So) { if ($So -ge 1000) { "$($So / 1000) Gbps" } else { "$So Mbps" } }
+
+# Số tiền ghi sẵn trong trang phải đúng giá ở nơi mặc định của trang đó, vì Google và khách có mạng chậm đọc nó trước khi JS chạy.
+# Sau đó js/chung.js, js/dia-phuong.js tính lại theo nơi khách chọn. Đổi cách tính ở hai tệp đó thì đổi cả ở đây.
+function Dien-Gia([string]$Trang, [string]$Noi) {
+  $bangGia = Doc-Tep (Join-Path $Goc 'js\goi-cuoc.js')
+  $giam = [double][regex]::Match($bangGia, 'UU_DAI = \{ giam: ([\d.]+)').Groups[1].Value
+  $phi = [long][regex]::Match($bangGia, 'PHI_HOA_MANG = (\d+)').Groups[1].Value
+  if (-not $giam -or -not $phi) { throw 'Không đọc được mức giảm hoặc phí hòa mạng trong js/goi-cuoc.js' }
+  $con = { param($ma) Tien ([long][Math]::Round((Gia-Goi $ma $Noi) * (1 - $giam))) }
+  $tong = { param($ma) $so = Gia-Goi $ma $Noi; if ($so) { $(if ($Noi -eq 'mien-bac' -and $script:GOI[$ma].tu) { 'từ ' }) + (Tien ($so * 12 + $phi)) } else { 'Liên hệ' } }
+  $Trang = [regex]::Replace($Trang, '(<[a-z]+ [^>]*?data-(gia-cua|giam-cua|gia-tai|gia-min|chenh|tong)="([^"]+)"[^>]*>)[^<]*', {
+    param($m)
+    $a, $b, $c = $m.Groups[3].Value -split ' '
+    $m.Groups[1].Value + $(switch ($m.Groups[2].Value) {
+        'gia-cua' { Tien (Gia-Goi $a $Noi) }
+        'giam-cua' { & $con $a }
+        'gia-tai' { Tien (Gia-Goi $a $b) }
+        'gia-min' { Tien ([long](@($a, $b, $c) | Where-Object { $_ } | ForEach-Object { Gia-Goi $_ $Noi } | Where-Object { $_ } | Measure-Object -Minimum).Minimum) }
+        'chenh' { $o = if ($c) { $c } else { $Noi }; Tien ((Gia-Goi $a $o) - (Gia-Goi $b $o)) }
+        'tong' { & $tong $a }
+      })
+  })
+  # Thẻ gói. Gói chưa có giá ở nơi này thì ẩn, giống js/the-goi.js.
+  $Trang = [regex]::Replace($Trang, '(?s)<article ([^>]*?data-goi="([\w-]+)"[^>]*)>(.*?)</article>', {
+    param($m)
+    $ma = $m.Groups[2].Value; $so = Gia-Goi $ma $Noi
+    $dau = ($m.Groups[1].Value -replace ' (?:data-tu|hidden)(?=\s|$)') + $(if ($Noi -eq 'mien-bac' -and $script:GOI[$ma].tu) { ' data-tu' }) + $(if (-not $so) { ' hidden' })
+    $than = $m.Groups[3].Value -replace '(<strong data-gia>)[^<]*', ('${1}' + (Tien $so)) -replace '(<b data-giam>)[^<]*', ('${1}' + (& $con $ma))
+    "<article $dau>$than</article>"
+  })
+  # Phiếu báo giá mở ra với gói Internet Sky
+  $so = Tien (Gia-Goi 'sky' $Noi)
+  $Trang -replace '(<dd data-p="cuoc">)[^<]*', ('${1}' + $so) -replace '(<dd data-p="tong">)[^<]*', ('${1}' + (& $tong 'sky'))
+}
 
 # Giá viết trong bài: {sky}  {sky@ha-noi-noi-thanh}  {chênh sky-f1 sky}
 # $Tron: trả về chữ thường, dùng cho phần mô tả của trang.
@@ -242,7 +286,7 @@ function Chep-TrangVung([string]$Trang, [string]$Chu, [hashtable]$KhoiGoc, [stri
   foreach ($m in [regex]::Matches($Trang, '<!--(DUNG-CHUNG:THE ([a-z0-9 #-]+))-->')) {
     $cac = foreach ($g in $m.Groups[2].Value.Trim() -split ' +') {
       $ma, $id = $g -split '#', 2
-      $the = [regex]::Match($Chu, "(?s)<article class=`"the[^`"]*`" data-goi=`"$ma`">.*?</article>")
+      $the = [regex]::Match($Chu, "(?s)<article class=`"the[^`"]*`" data-goi=`"$ma`"[^>]*>.*?</article>")
       if (-not $the.Success) { Canh-Bao $Tep "index.html không có thẻ gói $ma."; continue }
       '        ' + $(if ($id) { $the.Value -replace '^<article ', "<article id=`"$id`" " } else { $the.Value })
     }
@@ -263,12 +307,17 @@ function Chep-TrangVung([string]$Trang, [string]$Chu, [hashtable]$KhoiGoc, [stri
     $moi = [regex]::Replace($KhoiGoc[$k], '<a [^>]*?href="#([^"]+)"[^>]*>', { param($m) if ($co[$m.Groups[1].Value] -or $m.Groups[1].Value -eq 'noi-dung') { $m.Value } else { $m.Value.Replace('href="#', 'href="index.html#') -replace ' data-neo="[^"]*"', '' } })
     $Trang = Thay-Khoi $Trang "DUNG-CHUNG:$k" $moi $Tep
   }
+  $Trang = Dien-Gia $Trang $NoiMacDinh[$Tep]
+  # Dòng mô tả hiện trên Google được gõ tay, nên chỉ nhắc khi giá trong đó không còn thấy ở trang.
+  foreach ($m in [regex]::Matches([regex]::Match($Trang, '<meta name="description" content="([^"]*)"').Groups[1].Value, '\d[\d.]*đ')) {
+    if ($Trang -notmatch ('data-gia-(?:min|tai)="[^"]*"[^>]*>' + [regex]::Escape($m.Value) + '<')) { Canh-Bao $Tep "dòng description ghi giá $($m.Value), bảng giá không còn giá đó." }
+  }
   $Trang
 }
 
 function Cap-Nhat {
   $script:GOI = Doc-Goi; $script:LienKet = @(); $script:DaDoi = @()
-  $chu = Doc-Tep (Join-Path $Goc 'index.html')
+  $chu = Dien-Gia (Doc-Tep (Join-Path $Goc 'index.html')) 'toan-quoc'
   $diaChi = [regex]::Match($chu, 'property="og:url" content="([^"]+)"').Groups[1].Value
   # Đầu trang và chân trang chỉ sửa ở index.html. Trang khác nhận bản chép, liên kết #muc đổi thành index.html#muc.
   $chung = @{}; $khoiGoc = @{}
@@ -327,9 +376,13 @@ function Cap-Nhat {
   # ----- Trang tin tức: một lưới chung, bài mới đứng đầu. 13 bài đầu hiện sẵn (1 thẻ lớn, 12 thẻ nhỏ), khớp MOI_LAN trong js/tin-tuc.js -----
   $the = for ($i = 0; $i -lt $hien.Count; $i++) { The-Tin $hien[$i] 'h2' -Lon:($i -eq 0) -An:($i -ge 13) }
   $khoi = "<div class=`"luoi-tin`" data-luoi>`n" + ($the -join "`n") + "`n</div>"
-  foreach ($t in 'tin-tuc.html', 'chinh-sach-bao-mat.html') {
+  foreach ($t in 'tin-tuc.html', 'chinh-sach-bao-mat.html', '404.html') {
     $tep = Join-Path $Goc $t; $trang = Doc-Tep $tep
-    foreach ($k in 'DAU', 'CUOI') { $trang = Thay-Khoi $trang "DUNG-CHUNG:$k" $chung[$k] $t }
+    foreach ($k in 'DAU', 'CUOI') {
+      # 404.html hiện ra ở bất kỳ địa chỉ sai nào, kể cả /a/b/c, nên đường dẫn trong đó phải tính từ gốc web: "assets/..." thành "/assets/..."
+      $khoiChung = if ($t -eq '404.html') { $chung[$k] -replace '(\s(?:href|src)=")(?![/#]|[a-z]+:)', '${1}/' } else { $chung[$k] }
+      $trang = Thay-Khoi $trang "DUNG-CHUNG:$k" $khoiChung $t
+    }
     if ($t -eq 'tin-tuc.html') { $trang = Thay-Khoi $trang 'NHOM-BAI' (Hang-Nhom '' '') $t; $trang = Thay-Khoi $trang 'DANH-SACH' $khoi $t }
     Ghi-NeuKhac $tep $trang
   }

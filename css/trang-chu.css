@@ -155,7 +155,7 @@
 .ray { display: flex; gap: 14px; margin-inline: -16px; padding: 4px 16px 8px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 16px; scrollbar-width: none; }
 .ray::-webkit-scrollbar { display: none; }
 .ray.dang-lat { scroll-snap-type: none; }
-.the { position: relative; flex: 0 0 clamp(256px, 85%, 336px); min-width: 0; scroll-snap-align: start; cursor: pointer; -webkit-tap-highlight-color: transparent; } /* bấm vào đâu cũng lật, xem js/trang-chu.js */
+.the { position: relative; flex: 0 0 clamp(256px, 85%, 336px); min-width: 0; scroll-snap-align: start; cursor: pointer; -webkit-tap-highlight-color: transparent; } /* bấm vào đâu cũng lật, xem js/the-goi.js */
 :root[data-mau="toi"] .the { --nen-the: #1b2643; } /* nền tối: thẻ sáng hơn khối chứa nó một chút */
 .the__mat, .the__sau { overflow: hidden; border: 1px solid var(--vien); border-radius: 20px; background: var(--nen-the); }
 .the__mat { display: flex; flex-direction: column; height: 100%; }
@@ -180,7 +180,7 @@
 .the__loi { position: absolute; top: calc(100% + 2px); right: 0; left: 0; z-index: 3; padding: 10px 14px; border-radius: 12px; background: var(--nen-dam); box-shadow: 0 10px 26px rgba(10, 18, 42, .35); color: #fff; font-size: 13.5px; line-height: 1.5; }
 
 /* Ô tốc độ: đồng hồ có kim, chỉ theo tốc độ tải xuống. data-muc 1 là 300 Mbps, 2 là 500-600, 3 là 800, 4 là từ 1 Gbps (kim hết vạch).
-   .cho và .dang-xem do trang-chu.js gắn: thẻ hiện ra thì kim quét từ 0 lên, sau đó rung nhẹ. */
+   .cho và .dang-xem do js/the-goi.js gắn: thẻ hiện ra thì kim quét từ 0 lên, sau đó rung nhẹ. */
 .toc-do { --phan: 100; display: flex; align-items: center; gap: 9px; margin-top: 8px; padding: 9px 10px; border-radius: 14px; background: var(--do-nen); }
 .toc-do[data-muc="1"] { --phan: 36; } .toc-do[data-muc="2"] { --phan: 58; } .toc-do[data-muc="3"] { --phan: 80; }
 .toc-do__dong-ho { flex: none; width: 17cqi; max-width: 52px; fill: none; stroke-width: 7.5; overflow: visible; }
@@ -250,9 +250,8 @@
   .the { flex-basis: calc((100% - 44px) / 3); }
 }
 @media (min-width: 1180px) {
-  .the { flex-basis: calc((100% - 66px) / 4); }
+  .the { --gia: 29px; --gia-dai: 26px; flex-basis: calc((100% - 66px) / 4); }
   .the h3 { font-size: 17.5px; }
-  .the { --gia: 29px; --gia-dai: 26px; }
   .the__gia strong { font-size: 29px; }
   .the__gia--dai strong { font-size: 26px; }
   .the__y { font-size: 14.5px; }
@@ -420,8 +419,7 @@
 @media (min-width: 760px) { .mbps, .tinh { grid-template-columns: 1fr 1fr; gap: 24px; padding: 20px 20px 20px 24px; } .mbps__kq, .tinh__kq { padding: 22px; } }
 
 /* Bảng giá trong cẩm nang */
-.bang-gia { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.45; }
-.bang-gia { margin-top: 4px; }
+.bang-gia { width: 100%; margin-top: 4px; border-collapse: collapse; font-size: 15px; line-height: 1.45; }
 .bang-gia :is(th, td) { padding: 12px 12px 12px 0; border-bottom: 1px solid var(--vien); text-align: left; }
 .bang-gia thead th { color: var(--chu-phu); font-size: 13.5px; font-weight: 600; }
 .bang-gia tbody :is(th, td) { vertical-align: middle; }

@@ -124,7 +124,6 @@
 .ben .goi-ngan span { grid-area: 2 / 1 / auto / -1; }
 .ben .goi-ngan .nut { grid-column: 1 / -1; min-height: 42px; margin-top: 4px; border-color: var(--vien-xanh); background: var(--nen-nut); box-shadow: none; color: var(--xanh-chu); }
 @media (max-width: 1099px) { .ben--trung { display: none; } } /* gói đã nằm trong bài, không lặp lại */
-.ben__vung { display: flex; align-items: center; gap: 6px; margin-top: 2px; color: var(--chu-phu); font-size: 14px; }
 .ben__hoi { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--vien); font-size: 15px; }
 @media (min-width: 900px) {
   .bai-viet h1 { font-size: 36px; }

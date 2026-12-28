@@ -334,6 +334,6 @@
     }, { passive: true });
   }
 
-  window.TRANG = { $, $$, GOI, UU_DAI, conUuDai, tien, chuGia, gia, sauGiam, themGoi, vung: () => vung, chonVung: ma => { vung = ma; nho(); veGia(); } };
+  window.TRANG = { $, $$, GOI, conUuDai, tien, gia, sauGiam, themGoi, vung: () => vung, chonVung: ma => { vung = ma; nho(); veGia(); } };
   veGia();
 })();

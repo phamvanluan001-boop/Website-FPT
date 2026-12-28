@@ -2,7 +2,9 @@
 
 Trang tĩnh, không cần cài gì. Xem bằng tiện ích Live Server trong VS Code, hoặc mở thẳng `index.html`.
 
-Bản xem thử: https://phamvanluan001-boop.github.io/Website-FPT/. Mỗi lần đẩy lên GitHub, bản này tự đổi theo sau vài phút.
+Web thật: https://fptnetwork.vn/. Mỗi lần đẩy lên nhánh `main` trên GitHub, web được kiểm tra rồi tự chép lên hosting, khoảng 6 phút là xong. Xem tiến trình ở mục Actions trên GitHub. Kiểm tra thấy lỗi thì web thật giữ nguyên bản cũ.
+
+Bản xem thử: https://phamvanluan001-boop.github.io/Website-FPT/, cũng tự đổi theo sau vài phút.
 
 ## Muốn sửa gì thì mở tệp nào
 
@@ -28,21 +30,20 @@ Bản xem thử: https://phamvanluan001-boop.github.io/Website-FPT/. Mỗi lần
 | Cách gợi ý gói theo 4 câu | Hàm `chonGoi` trong `js/chung.js` |
 | Phần "Cần bao nhiêu Mbps", phần tính tiền, bảng giá | `js/trang-chu.js` |
 | Thẻ gói lật, mũi tên lướt ngang, mục lục, chọn gói theo căn nhà (trang chủ và hai trang vùng dùng chung) | `js/the-goi.js` |
+| Trang hiện khi khách mở địa chỉ không có trên web | `404.html`. Đường dẫn trong tệp này phải bắt đầu bằng dấu `/` |
+| Tệp nào được đưa lên hosting | Đầu tệp `cong-cu/dong-goi.ps1`. Có thư mục mới cho web thì thêm tên vào `$ThuMuc` |
+| Chuyển về https, nén, thời gian trình duyệt giữ ảnh | `.htaccess`. Gõ sai một chữ là cả web ngừng chạy |
 
-## Phải làm trước khi đưa lên mạng
+## Hai chỗ còn để trống
 
-1. `web3formsKey` đã điền ở đầu `js/form-dang-ky.js`, đơn gửi về Gmail đã đăng ký với Web3Forms. Còn `endpoint` (Google Sheet) đang trống. Cách cài Google Sheet: `google-sheet/HUONG-DAN-GOOGLE-SHEET.md`.
-2. Có tên miền thì thêm vào phần `<head>` của `index.html` hai dòng dưới đây, đổi tên miền cho đúng và giữ dấu `/` ở cuối. Chạy `tao-bai-viet.cmd` lần nữa để có `sitemap.xml` và địa chỉ riêng cho từng bài.
-
-   ```html
-   <link rel="canonical" href="https://ten-mien.vn/">
-   <meta property="og:url" content="https://ten-mien.vn/">
-   ```
+1. **Google Sheet:** `endpoint` ở đầu `js/form-dang-ky.js`. Hiện đơn chỉ gửi về Gmail qua Web3Forms (`web3formsKey` ngay bên trên). Cách cài: `google-sheet/HUONG-DAN-GOOGLE-SHEET.md`, thư mục này chỉ nằm trên máy tính của chủ trang, không đưa lên GitHub.
+2. **Mã đo lường quảng cáo:** `gtmId` ở đầu `js/do-luong.js`. Điền xong thì sửa luôn câu "Hiện trang chưa dùng công cụ đo lường hay cookie quảng cáo." trong `chinh-sach-bao-mat.html`.
 
 ## Phải nhớ
 
 - **Ưu đãi có hạn, trang tự gỡ khi qua ngày.** Combo giảm 30% hoặc 30.000 FGold: hết 31/01/2027, sửa ở `UU_DAI` trong `js/goi-cuoc.js`. Quay số tivi: hết 15/01/2027, tìm `2027-01-15` trong `index.html`. Bài viết ưu đãi có dòng `Hết hạn` riêng trong `noi-dung.txt`.
-- **Giá** lấy từ bảng 27 gói của trang fptservice, 38 khu vực. Hai trang không tự đồng bộ: đổi giá ở trang này thì nhớ đổi cả trang kia. Sửa giá xong, sửa luôn ngày ở câu "Số liệu cập nhật" trong `index.html`.
+- **Giá** lấy từ bảng 27 gói của trang fptservice, 38 khu vực. Hai trang không tự đồng bộ: đổi giá ở trang này thì nhớ đổi cả trang kia.
+- **Sửa giá xong** thì chạy `tao-bai-viet.cmd`, để trống tiêu đề: công cụ viết lại số tiền ghi sẵn trong trang chủ, trang Hà Nội, trang miền Bắc. Gõ tay ba chỗ: ngày ở câu "Số liệu cập nhật" trong `index.html`, giá trong dòng `description` ở đầu hai trang vùng, chữ "299.000đ" nếu đổi phí hòa mạng.
 - **Trang Hà Nội và miền Bắc** nằm giữa các dấu `DUNG-CHUNG` và `VUNG` là phần tự chép: thẻ gói, ưu đãi, hình căn nhà lấy từ `index.html`; phần báo giá đủ, điều khoản, giấy tờ, hình ba nhân viên của trang miền Bắc lấy từ trang Hà Nội. Sửa ở trang gốc rồi chạy `tao-bai-viet.cmd`, để trống tiêu đề.
 - **Đối chiếu lại giá thì sửa ngày** ở `NGAY_GIA` trong `js/goi-cuoc.js` (phiếu báo giá lấy ngày này), và ngày ở đầu cẩm nang, đầu phần văn phòng của hai trang vùng.
 - **Phí hòa mạng ở hai trang vùng** chỉ ghi "thu một lần", người tư vấn báo lúc đóng, vì mỗi khu vực một khác.
@@ -50,6 +51,7 @@ Bản xem thử: https://phamvanluan001-boop.github.io/Website-FPT/. Mỗi lần
 - **Ảnh:** hai kỹ thuật viên bên tủ cáp, quầy giao dịch, văn phòng Bắc Từ Liêm và Hải Phòng lấy từ fpt.vn; văn phòng Ba Đình, Cầu Giấy, Thái Bình, Bắc Ninh lấy từ chungta.vn, báo nội bộ của FPT; nhóm bốn kỹ thuật viên ở banner lấy từ trang fptservice; hình ba nhân viên tách từ poster của TINPNC do chủ trang gửi; phong cảnh lấy từ Wikimedia Commons, tên tác giả ghi ở cuối mỗi trang. Đổi ảnh nào thì sửa dòng nguồn của ảnh đó.
 - **Ảnh phải nét:** xem ảnh gốc ở cỡ thật trước, thấy rõ mặt người và chữ trên biển mới dùng. Ảnh bìa có khung cam của fpt.vn thường bị bệt, đừng cắt từ đó. Tệp ảnh cần rộng ít nhất gấp rưỡi bề rộng nó hiện trên trang, nhỏ hơn thì mờ trên màn hình laptop.
 - **Bài viết** viết lại từ fpt.vn, cuối mỗi bài có tên bài gốc, ngày đăng và nguồn ảnh. Đừng xóa dòng này.
-- **Không dùng trên trang chủ:** "lắp đặt", "lắp mạng", "chính thức", "hỗ trợ kỹ thuật", số 1800 hoặc 1900, hướng dẫn sửa lỗi mạng, so sánh với nhà mạng khác. Trang dễ bị Google từ chối khi chạy quảng cáo.
+- **Tiêu đề trang** (`<title>`) không kết thúc bằng "FPT Telecom", dễ bị hiểu là trang của công ty.
+- **Không dùng trên trang chủ, trang Hà Nội, trang miền Bắc:** "lắp đặt", "lắp mạng", "chính thức", "hỗ trợ kỹ thuật", số 1800 hoặc 1900, hướng dẫn sửa lỗi mạng, so sánh với nhà mạng khác. Trang dễ bị Google từ chối khi chạy quảng cáo.
 - Chính sách bảo mật hứa giữ thông tin khách tối đa 12 tháng kể từ lần liên hệ cuối. Quá hạn thì xóa trong Gmail và Google Sheet.
 - Trả trước 6 đến 12 tháng chỉ nói "có thể được áp dụng tặng camera hoặc tháng cước", vì mỗi khu vực một chính sách.
