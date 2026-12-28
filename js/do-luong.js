@@ -2,7 +2,7 @@
 // Ba tên sự kiện: goi_dien, nhan_zalo, gui_form. Mở hay đóng form thì không báo, vì đó chưa phải là khách.
 // Đánh dấu vị trí bằng data-vi-tri="nut-noi" trên khối chứa nút. Không ghi tên hay số điện thoại của khách.
 window.SITE_TRACKING = Object.assign({
-  gtmId: ''  // Mã dạng GTM-XXXXXXX. Để trống thì trang vẫn chạy bình thường. Mã G-... và AW-... cài trong Tag Manager.
+  gtmId: 'GTM-W2RJ6QCJ'  // Mã dạng GTM-XXXXXXX. Để trống thì trang vẫn chạy bình thường. Mã G-... và AW-... cài trong Tag Manager.
 }, window.SITE_TRACKING);
 
 (() => {

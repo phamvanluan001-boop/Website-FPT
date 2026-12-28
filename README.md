@@ -35,10 +35,10 @@ Bản xem thử: https://phamvanluan001-boop.github.io/Website-FPT/, cũng tự 
 | Tệp nào được đưa lên hosting | Đầu tệp `cong-cu/dong-goi.ps1`. Có thư mục mới cho web thì thêm tên vào `$ThuMuc` |
 | Chuyển về https, địa chỉ gọn không có `.html`, nén, thời gian trình duyệt giữ ảnh | `.htaccess`. Gõ sai một chữ là cả web ngừng chạy |
 
-## Nơi nhận đơn và chỗ còn để trống
+## Nơi nhận đơn và mã đo lường
 
 1. **Google Sheet: đã nối ngày 28/12/2026.** Mỗi đơn gửi cùng lúc về hai nơi: Gmail qua Web3Forms (`web3formsKey`) và Google Sheet (`endpoint`), cả hai ở đầu `js/form-dang-ky.js`. Một nơi lỗi thì nơi kia vẫn nhận. Sửa mã trong Apps Script thì triển khai phiên bản mới trên bản đang dùng, để giữ nguyên địa chỉ `/exec`. Hướng dẫn: `google-sheet/HUONG-DAN-GOOGLE-SHEET.md`, thư mục này chỉ nằm trên máy tính của chủ trang, không đưa lên GitHub.
-2. **Mã đo lường quảng cáo, còn để trống:** `gtmId` ở đầu `js/do-luong.js`. Điền xong thì sửa luôn câu "Hiện trang chưa dùng công cụ đo lường hay cookie quảng cáo." trong `chinh-sach-bao-mat.html`.
+2. **Mã đo lường: đã cài Google Tag Manager `GTM-W2RJ6QCJ` ngày 28/12/2026**, điền ở `gtmId` đầu `js/do-luong.js`, bên trong có Google Analytics `G-PJSNRP26RT`. Mã của Google chỉ nằm ở đó, đừng dán thêm vào các trang HTML. Thêm công cụ đo nào thì cài trong Tag Manager, rồi sửa đoạn cuối mục "Lưu trên máy của bạn" trong `chinh-sach-bao-mat.html` cho khớp.
 
 ## Phải nhớ
 
