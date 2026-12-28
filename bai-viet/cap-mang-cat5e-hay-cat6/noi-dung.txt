@@ -26,4 +26,5 @@ anh-2.jpg | Ruột của Cat5e, Cat6 và Cat6A. Nhiều dây Cat6 có lõi nhự
 > Hãy xem cả cổng mạng. Thiết bị chỉ có cổng 100 Mbps thì cắm dây nào cũng không quá 100 Mbps.
 ## Muốn kéo thêm dây khi đăng ký
 Nói trước với nhân viên để kỹ thuật viên mang đủ dây. Tiền kéo thêm tính theo mét, ghi ở [bảng các khoản trả lần đầu](index.html#tien-lan-dau). Có dây lên tầng trên rồi thì gắn [Access Point](tin-access-point-la-gi.html) là có WiFi ổn định.
-**Nguồn:** [So sánh cáp mạng Cat5e và Cat6](https://fpt.vn/tin-tuc/so-sanh-cap-mang-cat5e-va-cat6-16013.html), fpt.vn, đăng ngày 27/11/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "So sánh cáp mạng Cat5e và Cat6" đăng ngày 27/11/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/so-sanh-cap-mang-cat5e-va-cat6-16013.html

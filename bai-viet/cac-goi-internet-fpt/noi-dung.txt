@@ -29,4 +29,5 @@ gói: meta | 1 Gbps cả hai chiều
 **Trả tiền cho thứ không dùng.** Nhà không mở tivi thì chưa cần combo.
 ## Xem giá nơi bạn ở
 Giá tháng thay đổi theo khu vực. Vào [bảng giá](index.html#bang-gia), chọn tỉnh hoặc phường, cả bảng đổi theo. Chưa chắc chọn gì thì xem phần [chọn gói theo căn nhà](index.html#chon-theo-nha).
-**Nguồn:** [Bảng giá các gói Internet FPT cho cá nhân, gia đình](https://fpt.vn/tin-tuc/cac-goi-internet-10083.html), fpt.vn, đăng ngày 01/07/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Bảng giá các gói Internet FPT cho cá nhân, gia đình" đăng ngày 01/07/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/cac-goi-internet-10083.html

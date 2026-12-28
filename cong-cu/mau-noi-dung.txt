@@ -26,5 +26,6 @@ Google:
 //   {sky}                  giá gói Sky theo khu vực khách chọn. Đừng gõ số tiền của gói.
 //   {sky@ha-noi-noi-thanh} giá gói Sky ở đúng một khu vực
 //   {chênh sky-f1 sky}     gói trước hơn gói sau bao nhiêu
-//   **Nguồn:** [Tên bài gốc](https://fpt.vn/tin-tuc/...html), fpt.vn, đăng ngày 29/05/2026. Ảnh: fpt.vn.
+//   **Nguồn:** [fpt.vn](https://fpt.vn), bài "Tên bài gốc" đăng ngày 29/05/2026. Ảnh: fpt.vn.
+//   Dòng nguồn chỉ gắn link trang chủ fpt.vn. Link của từng bài sau này có thể mất, nên ghi nó vào dòng // bên dưới để tự đối chiếu.
 ---

@@ -23,4 +23,5 @@ Không đáng lo. WiFi 8 vẫn nhận các máy WiFi 5, 6 và 7. Điện thoại
 gói: sky | Modem WiFi 6, đủ để học, họp, xem phim 4K, chơi game
 gói: speedx1 | WiFi 7, 1 Gbps cả hai chiều, hợp nhà nhiều thiết bị
 Phân vân giữa hai nhóm này thì xem [WiFi 6 hay WiFi 7](index.html#wifi-6-hay-7).
-**Nguồn:** [So sánh WiFi 8 vs WiFi 7](https://fpt.vn/tin-tuc/so-sanh-wifi-8-vs-wifi-7-16047.html), fpt.vn, đăng ngày 01/12/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "So sánh WiFi 8 vs WiFi 7" đăng ngày 01/12/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/so-sanh-wifi-8-vs-wifi-7-16047.html

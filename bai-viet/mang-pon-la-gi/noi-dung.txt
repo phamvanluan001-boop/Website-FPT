@@ -25,4 +25,5 @@ Dùng gói 300 Mbps hoặc 1 Gbps để học, làm việc, xem phim thì không
 gói: speedx1 | 1 Gbps cả hai chiều, WiFi 7
 gói: combo-speedx2 | 2 Gbps cả hai chiều, kèm truyền hình
 gói: combo-speedx10 | 10 Gbps cả hai chiều, kèm truyền hình
-**Nguồn:** [Mạng PON là gì?](https://fpt.vn/tin-tuc/mang-pon-la-gi-16226.html), fpt.vn, đăng ngày 16/12/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Mạng PON là gì?" đăng ngày 16/12/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/mang-pon-la-gi-16226.html

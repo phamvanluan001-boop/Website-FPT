@@ -64,10 +64,10 @@
 .manh--combo .manh__anh { --to: 86; --dich: 2; --ha: .6; }
 .manh--wifi7 .manh__anh { --to: 94; --dich: 5; --ha: 9.5; }
 .manh--tang .manh__anh { --to: 63; --dich: 13; --ha: 3; }
-/* Khi hết ưu đãi: dùng ảnh gói Combo Sky, bỏ phần chữ phía trên, mép trên tan vào nền mảnh */
+/* Khi hết ưu đãi: dùng ảnh gói Combo Sky, bỏ phần chữ phía trên, mép trên và mép phải tan vào nền mảnh */
 .manh--combo:has(.manh__anh--day:not([hidden])) { --ho: 0px; }
-.manh--combo .manh__anh--day { --to: 78; --dich: .6; --ha: 0; }
-.manh__anh--day img { aspect-ratio: 2.12; object-fit: cover; object-position: 50% 100%; -webkit-mask: linear-gradient(transparent, #000 22%); mask: linear-gradient(transparent, #000 22%); }
+.manh--combo .manh__anh--day { --to: 78; --dich: .6; --ha: 0; -webkit-mask: linear-gradient(270deg, transparent, #000 4%); mask: linear-gradient(270deg, transparent, #000 4%); }
+.manh__anh--day img { aspect-ratio: 2.12; object-fit: cover; object-position: 50% 100%; -webkit-mask: linear-gradient(transparent 3.5%, #000 14%); mask: linear-gradient(transparent 3.5%, #000 14%); }
 .manh__anh .manh__may { position: absolute; filter: drop-shadow(0 6px 10px rgba(20, 20, 40, .28)); }
 .manh--wifi7 .manh__may { left: 15%; bottom: 20%; width: 14%; }
 .manh--tang .manh__may { left: -21%; bottom: 10%; width: 39%; }

@@ -30,4 +30,5 @@ Cần 4 chiếc trở lên thì lấy một bộ 3 rồi thêm chiếc lẻ.
 3. Thử sóng WiFi ngay tại chỗ đó. Sóng yếu thì tính thêm [bộ Mesh](index.html#g-mesh).
 > Đừng chĩa camera vào nhà hàng xóm hay chỗ riêng tư. Nhà có người giúp việc thì nên báo cho họ biết.
 Chưa biết chọn loại nào cho từng chỗ thì đọc [camera xoay hay cố định](tin-camera-xoay-hay-co-dinh.html).
-**Nguồn:** [Nhà phố, chung cư: bao nhiêu camera là đủ?](https://fpt.vn/tin-tuc/nha-pho-chung-cu-lap-bao-nhieu-camera-la-du-11205.html), fpt.vn, đăng ngày 07/03/2025. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Nhà phố, chung cư: bao nhiêu camera là đủ?" đăng ngày 07/03/2025. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/nha-pho-chung-cu-lap-bao-nhieu-camera-la-du-11205.html

@@ -19,4 +19,5 @@ Khi đó vấn đề thường nằm ở sóng, không ở gói. Nâng tốc đ�
 Muốn tính cho chắc, dùng [phần đếm Mbps](index.html#bao-nhieu-mbps) ở trang chủ: bấm số tivi, số máy đang họp và số điện thoại, trang gợi ý gói luôn.
 ## Bao lâu có mạng
 Sau khi xong giấy tờ, thời gian triển khai thường 24 đến 48 giờ. Chung cư có quy định giờ thi công riêng, nên hỏi ban quản lý trước khi hẹn ngày.
-**Nguồn:** [Gia đình đông người ở chung cư thì nên dùng gói mạng nào?](https://fpt.vn/tin-tuc/gia-dinh-dong-nguoi-o-chung-cu-thi-nen-dung-goi-mang-nao-14706.html), fpt.vn, đăng ngày 27/06/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Gia đình đông người ở chung cư thì nên dùng gói mạng nào?" đăng ngày 27/06/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/gia-dinh-dong-nguoi-o-chung-cu-thi-nen-dung-goi-mang-nao-14706.html

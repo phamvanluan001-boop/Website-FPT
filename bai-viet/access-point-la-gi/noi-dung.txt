@@ -27,4 +27,5 @@ Có loại nhận điện luôn qua dây mạng, gọi là PoE. Loại này hợ
 gói: sky-f1 | Tải xuống 1 Gbps, kèm 1 bộ Mesh
 gói: sky-f2 | Tải xuống 1 Gbps, kèm 2 bộ Mesh
 gói: lux500 | Dành cho quán cà phê, phòng game
-**Nguồn:** [Access Point là gì?](https://fpt.vn/tin-tuc/access-point-la-gi-15954.html), fpt.vn, đăng ngày 23/11/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Access Point là gì?" đăng ngày 23/11/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/access-point-la-gi-15954.html

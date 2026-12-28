@@ -24,4 +24,5 @@ gói: camera-3-trong-ngoai | Hai chiếc xoay trong nhà, một chiếc cố đ�
 > Camera xoay chỉ ghi được hướng nó đang nhìn. Nó quay vào bếp thì không thấy cửa. Chỗ nào cần canh suốt thì nên có một chiếc cố định.
 ## Đừng quên chỗ đặt
 Camera xoay cần chỗ thoáng để quay hai bên không bị che. Camera cố định thì nhắm đúng lối người đi qua. Chỗ gắn ngoài trời có vài điều riêng, đọc ở bài [chọn camera ngoài trời](tin-chon-camera-ngoai-troi.html).
-**Nguồn:** [Camera quay 360 độ hay cố định?](https://fpt.vn/tin-tuc/nen-lap-camera-quay-360-do-hay-co-dinh-11250.html), fpt.vn, đăng ngày 10/03/2025. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Camera quay 360 độ hay cố định?" đăng ngày 10/03/2025. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/nen-lap-camera-quay-360-do-hay-co-dinh-11250.html

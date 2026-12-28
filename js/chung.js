@@ -306,6 +306,26 @@
   // Gửi xong form tự xóa trắng: đặt lại đúng khu vực khách đang xem.
   addEventListener('gui-don-xong', veGia);
 
+  // Khách gửi form xong: đóng form, mở hộp cảm ơn, nhắc lại số khách vừa để lại và tung giấy màu.
+  const hopCamOn = $('#hop-cam-on');
+  if (hopCamOn?.showModal) {
+    addEventListener('submit', () => { $('img', hopCamOn).loading = 'eager'; }); // đơn đang gửi thì tải sẵn ảnh
+    addEventListener('gui-don-xong', e => {
+      const so = $('[data-so-khach]', hopCamOn), dau = $('.xong__dau', hopCamOn), mau = ['#2b6bf0', '#ff8a2b', '#22b455', '#ffc83d'];
+      so.hidden = !e.detail?.phone;
+      $('b', so).textContent = (e.detail?.phone || '').replace(/^(\d{4})(\d{3})(\d+)$/, '$1 $2 $3');
+      $$('i', dau).forEach(m => m.remove());
+      for (let i = 0; i < 22; i++) {
+        const manh = tao('i'), goc = (i + Math.random()) / 22 * 2 * Math.PI, xa = 80 + Math.random() * 110;
+        manh.style.cssText = `--x:${(Math.cos(goc) * xa * 1.25).toFixed()}px;--y:${(Math.sin(goc) * xa - 30).toFixed()}px;--r:${(Math.random() * 500 - 250).toFixed()}deg;--tre:${(.2 + Math.random() * .12).toFixed(2)}s;--m:${mau[i % 4]}`;
+        dau.prepend(manh);
+      }
+      $('[data-bao]', e.target).textContent = ''; // đã có hộp này thì không cần dòng chữ nhỏ dưới nút
+      $$('dialog[open]').forEach(d => d.close());
+      hopCamOn.showModal();
+    });
+  }
+
   // Chân trang: cuộn tới logo lớn thì ba thiết bị lần lượt lướt lên rồi lơ lửng. Cuộn đi hẳn rồi quay lại thì chạy lại.
   const canh = $('.chan__canh');
   if (canh && 'IntersectionObserver' in window) {

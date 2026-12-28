@@ -10,13 +10,14 @@
 //     <p data-bao role="status" aria-live="polite"></p>
 //   </form>
 // Tên ô được hiểu sẵn: name, phone, email, service, address, message. Tên khác vẫn được gửi, kèm nhãn data-nhan.
+// Gửi xong thì form phát ra sự kiện "gui-don-xong", js/chung.js nghe để mở hộp cảm ơn.
 window.SITE_FORMS = Object.assign({
   web3formsKey: '0e1d646c-e530-4fc0-9606-48de8ddd6fcf',   // Access Key của Web3Forms. Key được phép công khai; hộp thư nhận do key quyết định.
   endpoint: 'https://script.google.com/macros/s/AKfycbyes2lGx5cM6TMIqKdNGIS1_KV_x8xDw8WwVP4rhnJ1GqSOYQkOol-wu0rkEfoBD2Dh/exec',       // Địa chỉ Google Apps Script đuôi /exec, xem HUONG-DAN-GOOGLE-SHEET.md
   siteName: 'Tư vấn Internet FPT',       // Tên hiện ở người gửi trong email báo khách
   phone: '0386655386', // Số để khách gọi khi gửi không được, viết liền: 0900000000
   zalo: '',           // Để trống thì dùng số ở trên
-  thanks: 'Đã nhận yêu cầu. Chúng tôi sẽ gọi lại để tư vấn.'
+  thanks: 'Đã nhận yêu cầu. Nhân viên tư vấn sẽ liên hệ bạn sớm nhất.' // chỉ hiện khi trang không có hộp cảm ơn
 }, window.SITE_FORMS);
 
 (() => {
@@ -160,7 +161,12 @@ window.SITE_FORMS = Object.assign({
     form.dataset.dangGui = '1';
     if (button) button.disabled = true;
     say(form, 'Đang gửi…');
-    try { await window.sendLead(lead); say(form, C.thanks, 'xong'); form.reset(); form.dispatchEvent(new CustomEvent('gui-don-xong', { bubbles: true })); }
+    try {
+      await window.sendLead(lead);
+      say(form, C.thanks, 'xong');
+      form.reset();
+      form.dispatchEvent(new CustomEvent('gui-don-xong', { bubbles: true, detail: { ...lead, phone: cleanPhone(lead.phone) } }));
+    }
     catch (error) { console.warn('[Form]', error.message); help(form); }
     finally { delete form.dataset.dangGui; if (button) button.disabled = false; }
   });

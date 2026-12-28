@@ -22,4 +22,6 @@ Phần lớn căn 1 phòng ngủ chỉ cần một modem đặt đúng chỗ. N�
 Trước khi thêm thiết bị, thử chuyển modem ra kệ cao giữa nhà đã. Cách này không tốn tiền.
 ## Nếu bạn đang thuê
 Căn nhỏ thường là nhà thuê. Lúc đăng ký có nơi cần thêm hợp đồng thuê, và khi dọn đi có thể [chuyển mạng tới chỗ mới](tin-chuyen-phong-tro-mang-internet-theo.html) nếu nơi đó có hạ tầng.
-**Nguồn:** [Tư vấn gói mạng FPT cho căn hộ studio](https://fpt.vn/tin-tuc/tu-van-goi-mang-fpt-cho-can-ho-studio-toc-do-cao-gia-tot-14671.html), fpt.vn, đăng ngày 24/06/2026, và [bài cho căn hộ 1 phòng ngủ](https://fpt.vn/tin-tuc/tu-van-goi-mang-fpt-cho-can-ho-1-phong-ngu-bang-gia-2026-14648.html), đăng ngày 22/06/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Tư vấn gói mạng FPT cho căn hộ studio" đăng ngày 24/06/2026 và bài cho căn hộ 1 phòng ngủ đăng ngày 22/06/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/tu-van-goi-mang-fpt-cho-can-ho-studio-toc-do-cao-gia-tot-14671.html
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/tu-van-goi-mang-fpt-cho-can-ho-1-phong-ngu-bang-gia-2026-14648.html

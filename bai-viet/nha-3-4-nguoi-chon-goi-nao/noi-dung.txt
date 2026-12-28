@@ -16,4 +16,5 @@ gói: sky | Tải xuống 1 Gbps, tải lên 300 Mbps
 ## Nhà nhiều tầng thì xem bản F1
 Cùng số người nhưng ở nhà 2, 3 tầng thì sóng là chuyện phải lo trước. Giga F1 và Sky F1 kèm thêm một bộ Mesh, đặt ở tầng trên để nối sóng. Sky F1 hơn Sky {chênh sky-f1 sky} mỗi tháng.
 Số bộ phát cho từng kiểu nhà có trong bài [nhà 3 tầng cần mấy bộ phát](tin-wifi-cho-nha-3-tang.html).
-**Nguồn:** [Gói Internet FPT cho hộ gia đình 3-4 người](https://fpt.vn/tin-tuc/goi-internet-fpt-cho-ho-gia-dinh-3-4-nguoi-15172.html), fpt.vn, đăng ngày 28/08/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Gói Internet FPT cho hộ gia đình 3-4 người" đăng ngày 28/08/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/goi-internet-fpt-cho-ho-gia-dinh-3-4-nguoi-15172.html

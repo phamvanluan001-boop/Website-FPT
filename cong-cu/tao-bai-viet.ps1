@@ -233,6 +233,8 @@ function Doc-Bai($ThuMuc) {
   if (-not $nhom) { Canh-Bao $ma ("không có nhóm `"$($truong['nhóm'])`". Chọn một trong: " + (($NHOM | ForEach-Object { $_.ten }) -join ', ')); $nhom = $NHOM[-1] }
   $nd = Doi-NoiDung $ma $than
   if (-not $nd.html.Count) { Canh-Bao $ma 'chưa có nội dung, bài được để ẩn.' }
+  if ($nd.nguon -notmatch 'href="https://fpt\.vn/?"') { Canh-Bao $ma 'chưa có dòng "Nguồn" gắn link trang chủ https://fpt.vn. Mẫu nằm trong cong-cu/mau-noi-dung.txt.' }
+  foreach ($m in [regex]::Matches($than -join "`n", '(?m)^(?!\s*//).*?\]\((https?://(?:[\w-]+\.)*fpt\.vn/[^)\s]+)\)')) { Canh-Bao $ma "đang gắn link thẳng tới $($m.Groups[1].Value). Link đó sau này có thể mất, chỉ gắn trang chủ https://fpt.vn." }
   $anh = Get-ChildItem -LiteralPath $ThuMuc.FullName -File | Where-Object { $_.Name -match '^anh-chinh\.(jpe?g|png|webp)$' } | Select-Object -First 1
   if (-not $anh) { Canh-Bao $ma 'chưa có ảnh anh-chinh.jpg.' }
   $moDau = "$($truong['mở đầu'])"

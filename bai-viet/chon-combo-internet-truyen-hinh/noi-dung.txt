@@ -22,4 +22,5 @@ gói: combo-meta | Cần tải lên cao
 Combo Sky hơn Internet Sky {chênh combo-sky sky} mỗi tháng, tốc độ như nhau. Đó là phần trả thêm cho truyền hình. Nhà xem truyền hình đều thì đáng, còn cả tháng không mở tivi thì thôi.
 > Hỏi rõ trước khi ký: tài khoản xem được trên mấy thiết bị cùng lúc, và Ngoại hạng Anh xem được trên mấy thiết bị.
 Đã có mạng rồi, chỉ muốn xem bóng đá? Đọc bài [gói nào xem được Ngoại hạng Anh](tin-goi-nao-xem-ngoai-hang-anh.html).
-**Nguồn:** [Nên chọn Combo Internet - Truyền hình FPT nào?](https://fpt.vn/tin-tuc/nen-chon-combo-internet-truyen-hinh-fpt-nao-14961.html), fpt.vn, đăng ngày 31/07/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Nên chọn Combo Internet - Truyền hình FPT nào?" đăng ngày 31/07/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/nen-chon-combo-internet-truyen-hinh-fpt-nao-14961.html

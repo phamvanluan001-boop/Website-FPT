@@ -24,4 +24,5 @@ gói: combo-meta | 1 Gbps cả hai chiều, quán đông khách hoặc hay lives
 ## Canh thời gian
 Một mùa giải kéo dài khoảng 9 đến 10 tháng. Đăng ký xong thường cần 24 đến 48 giờ mới có mạng, tùy khu vực. Hãy làm sớm hơn trận lớn vài ngày để còn chạy thử hình và tiếng.
 > Quán cần IP tĩnh, nhiều máy hoặc nhiều chi nhánh thì xem nhóm [Internet cho cửa hàng, doanh nghiệp](index.html#cua-hang).
-**Nguồn:** [Đăng ký gói Ngoại hạng Anh cho quán cà phê](https://fpt.vn/tin-tuc/dang-ky-goi-ngoai-hang-anh-fpt-cho-quan-ca-phe-13667.html), fpt.vn, đăng ngày 08/01/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Đăng ký gói Ngoại hạng Anh cho quán cà phê" đăng ngày 08/01/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/dang-ky-goi-ngoai-hang-anh-fpt-cho-quan-ca-phe-13667.html

@@ -29,4 +29,5 @@ Muốn giữ 7 ngày ở mức 2 Mbps thì cần khoảng 151 GB, nên chọn th
 > Nên mua loại thẻ bền dành cho camera, trên vỏ có chữ High Endurance. Xem trước camera nhận thẻ lớn nhất là bao nhiêu GB.
 ## Không muốn lo thẻ đầy
 Thẻ nằm trong camera, nên mất camera là mất cả video. Cách khác là lưu lên Cloud: video nằm trên máy chủ và xem lại bằng điện thoại. So hai cách ở bài [Cloud khác thẻ nhớ thế nào](tin-luu-video-camera-len-cloud.html).
-**Nguồn:** [Thẻ nhớ camera 64GB lưu được bao nhiêu ngày?](https://fpt.vn/tin-tuc/the-nho-camera-64gb-luu-duoc-bao-nhieu-ngay-15651.html), fpt.vn, đăng ngày 26/10/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Thẻ nhớ camera 64GB lưu được bao nhiêu ngày?" đăng ngày 26/10/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/the-nho-camera-64gb-luu-duoc-bao-nhieu-ngay-15651.html

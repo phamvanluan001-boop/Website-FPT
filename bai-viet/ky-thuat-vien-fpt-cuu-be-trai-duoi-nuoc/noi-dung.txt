@@ -17,4 +17,5 @@ Không phải ai cũng nên nhảy xuống. Người chưa học cứu đuối r
 2. Ném phao, can nhựa hoặc đưa sào, dây cho người dưới nước bám.
 3. Gọi cấp cứu 115.
 > Nhà gần sông, ao, hồ thì nên cho trẻ học bơi sớm và luôn có người lớn trông.
-**Nguồn:** [Kỹ thuật viên FPT Telecom cứu bé trai đuối nước tại Hải Phòng](https://fpt.vn/tin-tuc/ky-thuat-vien-fpt-telecom-dung-cam-lao-xuong-song-cuu-song-be-trai-duoi-nuoc-tai-hai-phong-14999.html), fpt.vn, đăng ngày 07/08/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Kỹ thuật viên FPT Telecom cứu bé trai đuối nước tại Hải Phòng" đăng ngày 07/08/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/ky-thuat-vien-fpt-telecom-dung-cam-lao-xuong-song-cuu-song-be-trai-duoi-nuoc-tai-hai-phong-14999.html

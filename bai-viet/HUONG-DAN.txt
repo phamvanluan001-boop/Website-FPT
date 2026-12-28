@@ -40,6 +40,6 @@ Cách viết lại
 3. Chỉ dùng số liệu có trong bài gốc. Giá gói viết bằng ký hiệu {mã gói} để luôn khớp bảng giá.
 4. Bỏ ưu đãi đã hết hạn, lời hứa quà tặng và các chữ "nhanh nhất", "rẻ nhất", "tốt nhất".
 5. "Ngày" là ngày đăng bài gốc. Dùng nhiều bài gốc thì lấy ngày của bài mới nhất.
-6. Dòng cuối ghi nguồn theo mẫu trong noi-dung.txt.
-7. Mở xem từng ảnh. Bỏ ảnh có logo hãng khác, số tổng đài, khuyến mãi cũ, hoặc ảnh chụp thật rõ mặt trẻ em.
+6. Dòng cuối ghi nguồn theo mẫu trong noi-dung.txt, chỉ gắn link trang chủ https://fpt.vn. Link của từng bài sau này có thể mất.
+7. Tải ảnh về thư mục của bài, đừng dùng link ảnh của web khác. Mở xem từng ảnh. Bỏ ảnh có logo hãng khác, số tổng đài, khuyến mãi cũ, hoặc ảnh chụp thật rõ mặt trẻ em.
 8. Tiêu đề không dùng chữ "lắp", vì bài mới hiện ở trang chủ.

@@ -26,4 +26,5 @@ Thường là không. Camera gia đình xem được qua ứng dụng của hãn
 gói: super-300biz-plus | Hợp nơi có 40 đến 50 thiết bị
 gói: super-500biz-plus | Hợp nơi có 50 đến 70 thiết bị
 Các gói tên có chữ Plus kèm sẵn IP tĩnh. Bảng đầy đủ ở phần [Internet doanh nghiệp](index.html#dn).
-**Nguồn:** [IP động là gì?](https://fpt.vn/tin-tuc/ip-dong-la-gi-16034.html), fpt.vn, đăng ngày 01/12/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "IP động là gì?" đăng ngày 01/12/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/ip-dong-la-gi-16034.html

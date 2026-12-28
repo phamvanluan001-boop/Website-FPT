@@ -28,4 +28,5 @@ gói: camera-play-4 | Phòng khách, phòng trẻ nhỏ, quầy thu ngân
 gói: camera-iq4s | Cổng, sân, chỗ để xe
 ## Khi nào mới cần 5 MP hoặc 4K
 Khi phải nhìn cả bãi xe, kho rộng, hoặc phóng to để xem chi tiết nhỏ. Đổi lại, thiết bị đắt hơn, video nặng hơn và cần mạng khỏe hơn. Trước khi tăng số MP, hãy xem lại chỗ đặt, góc nhìn và số camera. Đếm số camera cho nhà mình ở bài [nhà phố, chung cư cần mấy camera](tin-nha-pho-chung-cu-can-may-camera.html).
-**Nguồn:** [Camera bao nhiêu MP là đẹp?](https://fpt.vn/tin-tuc/camera-bao-nhieu-mp-la-dep-15637.html), fpt.vn, đăng ngày 23/10/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Camera bao nhiêu MP là đẹp?" đăng ngày 23/10/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/camera-bao-nhieu-mp-la-dep-15637.html

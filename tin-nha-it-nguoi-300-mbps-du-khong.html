@@ -35,6 +35,7 @@
   <symbol id="h-camera" viewBox="0 0 24 24"><path d="M12 14.5a5.5 5.5 0 1 0 0-11 5.5 5.5 0 0 0 0 11zM12 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM9.5 14l-1 6.5h7l-1-6.5M6 20.5h12"/></symbol>
   <symbol id="h-can-ho" viewBox="0 0 24 24"><path d="M3 19V7h18v12zM9 7v7M15 7v7M9 17.5V19M15 17.5V19"/></symbol>
   <symbol id="h-chu-y" viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 11v5M12 8h.01"/></symbol>
+  <symbol id="h-chat" viewBox="0 0 24 24"><path d="M12 4c5 0 9 3.3 9 7.4s-4 7.4-9 7.4c-1.1 0-2.1-.1-3-.4l-4.4 2 .9-3.7C3.9 15.5 3 13.5 3 11.4 3 7.3 7 4 12 4zM8 11.4h.01M12 11.4h.01M16 11.4h.01"/></symbol>
   <symbol id="h-cua-hang" viewBox="0 0 24 24"><path d="M5 11v9h14v-9M3.5 9L5 4h14l1.5 5a2.8 2.8 0 0 1-5.6 0 2.9 2.9 0 0 1-5.8 0 2.8 2.8 0 0 1-5.6 0zM10 20v-5h4v5"/></symbol>
   <symbol id="h-dong" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
   <symbol id="h-game" viewBox="0 0 24 24"><path d="M7.5 7.5h9a5 5 0 0 1 4.9 4.2l.6 4.2a2.5 2.5 0 0 1-4.3 2L15.5 15.5h-7l-2.2 2.4a2.5 2.5 0 0 1-4.3-2l.6-4.2a5 5 0 0 1 4.9-4.2zM8 10v3M6.5 11.5h3M15 10.5h.01M17.5 12.5h.01"/></symbol>
@@ -128,7 +129,7 @@
 <div><b>Chưa chắc nên chọn gói nào?</b><p>Để lại số điện thoại và phường, xã. Nhân viên tra hạ tầng rồi gọi lại báo gói, giá và tiền trả lần đầu.</p></div>
 <button class="nut nut--to" type="button" data-mo="#hop-dang-ky" data-nguon="cuoi-bai">Đăng ký tư vấn</button>
 </div>
-<p class="nguon"><b>Nguồn:</b> <a href="https://fpt.vn/tin-tuc/goi-internet-gia-re-cho-gia-dinh-it-nguoi-16138.html" target="_blank" rel="noopener">Gói Internet giá rẻ cho gia đình ít người</a>, fpt.vn, đăng ngày 09/12/2026. Ảnh: fpt.vn.</p>
+<p class="nguon"><b>Nguồn:</b> <a href="https://fpt.vn" target="_blank" rel="noopener">fpt.vn</a>, bài &quot;Gói Internet giá rẻ cho gia đình ít người&quot; đăng ngày 09/12/2026. Ảnh: fpt.vn.</p>
 </article>
 
 <aside class="ben ben--trung">
@@ -237,6 +238,30 @@
       <p data-bao role="status" aria-live="polite"></p>
       <p class="ghi-chu">Bấm gửi là bạn đồng ý để nhân viên kinh doanh liên hệ tư vấn. Xem <a href="chinh-sach-bao-mat.html">Chính sách bảo mật</a>.</p>
     </form>
+  </div>
+</dialog>
+
+<!-- Hộp cảm ơn: tự mở khi khách gửi form xong (js/chung.js) -->
+<dialog class="hop hop--xong" id="hop-cam-on" aria-labelledby="t-cam-on" data-vi-tri="cam-on">
+  <div class="hop__trong">
+    <button class="hop__dong" type="button" data-dong aria-label="Đóng"><svg class="bt" aria-hidden="true"><use href="#h-dong"/></svg></button>
+    <div class="hop__canh xong__canh" aria-hidden="true">
+      <i></i><i></i><i></i>
+      <span class="xong__o xong__o--nhan"><svg class="bt"><use href="#h-chat"/></svg></span><span class="xong__o xong__o--goi"><svg class="bt"><use href="#h-goi-dac"/></svg></span>
+      <div class="xong__nguoi"><svg class="xong__song" viewBox="0 0 60 60"><path d="M42 58A16 16 0 0 1 58 42"/><path d="M28 58A30 30 0 0 1 58 28"/><path d="M14 58A44 44 0 0 1 58 14"/></svg><img src="assets/anh/vung/doi-cham-soc.webp" width="465" height="511" alt="" loading="lazy"></div>
+    </div>
+    <div class="xong__chu">
+      <div class="xong__dau" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="32"/><path pathLength="1" d="M19 33.5l9 9L45.5 24"/></svg></div>
+      <p class="xong__nhan">Gửi thành công</p>
+      <h2 id="t-cam-on" tabindex="-1" autofocus>Cảm ơn bạn đã đăng ký!</h2>
+      <p>Nhân viên tư vấn sẽ liên hệ bạn sớm nhất<span data-so-khach hidden> qua số <b></b></span>.</p>
+      <div class="xong__nhanh">
+        <p><b>Muốn được tư vấn nhanh nhất?</b> Bạn nhắn Zalo hoặc gọi điện cho nhân viên tư vấn nhé.</p>
+        <a class="nut nut--to nut--zalo" href="https://zalo.me/0386655386" target="_blank" rel="noopener"><svg class="bt" aria-hidden="true"><use href="#h-chat"/></svg>Nhắn Zalo</a>
+        <a class="nut nut--to" href="tel:0386655386" aria-label="Gọi 0386 655 386"><svg class="bt" aria-hidden="true"><use href="#h-goi-dac"/></svg>0386 655 386</a>
+      </div>
+      <button class="nut-chu" type="button" data-dong>Quay lại trang</button>
+    </div>
   </div>
 </dialog>
 

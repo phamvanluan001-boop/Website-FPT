@@ -32,4 +32,5 @@ Nơi làm kỹ sẽ mã hóa video cả lúc gửi lẫn lúc lưu, nên hỏi t
 ## Khi nào thẻ nhớ vẫn hợp hơn
 Khi nơi đặt camera không có Internet ổn định, ví dụ kho ở xa, hoặc bạn không muốn trả thêm hằng tháng. Lúc đó hãy tính trước [thẻ chứa được mấy ngày](tin-the-nho-camera-64gb.html).
 > Camera chỉ lưu Cloud thì mất mạng là không ghi được. Hỏi trước xem mẫu bạn chọn có ghi tạm vào thẻ không.
-**Nguồn:** [Cloud Camera là gì?](https://fpt.vn/tin-tuc/cloud-camera-la-gi-hieu-ro-truoc-khi-lap-camera-luu-dam-may-14697.html), fpt.vn, đăng ngày 25/06/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Cloud Camera là gì?" đăng ngày 25/06/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/cloud-camera-la-gi-hieu-ro-truoc-khi-lap-camera-luu-dam-may-14697.html

@@ -22,4 +22,5 @@ Gói: sky, super-300biz, lux500
 > Không rành cài đặt thì hỏi kỹ thuật viên ngay hôm bàn giao mạng.
 ## Quán và homestay nên chọn gói nào
 Quán đông khách cần gói chịu được nhiều máy cùng lúc, xem [gói cho cửa hàng, văn phòng](index.html#cua-hang). Nhà cho thuê theo ngày thì đọc [homestay cần bao nhiêu Mbps](tin-internet-cho-homestay.html).
-**Nguồn:** [Guest Network là gì?](https://fpt.vn/tin-tuc/guest-network-la-gi-16325.html), fpt.vn, đăng ngày 24/12/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Guest Network là gì?" đăng ngày 24/12/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/guest-network-la-gi-16325.html

@@ -25,4 +25,5 @@ gói: sky-f2 | Muốn sóng đều hơn giữa các tầng. Kèm 2 bộ Mesh
 gói: meta-f1 | Hay họp video, gửi tệp lớn. Tải lên 1 Gbps
 > Theo fpt.vn, nhà 3 tầng cỡ trung bình nên bắt đầu với 2 bộ phát thêm. Nhà nhỏ, cầu thang thoáng thì một bộ có khi đã đủ. Kỹ thuật viên xem nhà rồi mới chốt số bộ.
 Cần nhiều bộ hơn số có sẵn trong gói thì mua thêm lẻ, giá ghi ở [bảng phí lần đầu](index.html#tien-lan-dau). Chưa biết nên chọn Mesh hay bộ kích sóng thì đọc [bài so sánh hai loại](tin-mesh-hay-bo-kich-song.html).
-**Nguồn:** [Giải pháp wifi cho nhà 3 tầng](https://fpt.vn/tin-tuc/giai-phap-wifi-cho-nha-3-tang-14277.html), fpt.vn, đăng ngày 17/04/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Giải pháp wifi cho nhà 3 tầng" đăng ngày 17/04/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/giai-phap-wifi-cho-nha-3-tang-14277.html

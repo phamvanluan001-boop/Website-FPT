@@ -39,6 +39,23 @@ function Kiem-DuongDan([string]$Tu, [string]$Duong) {
   if ($p -and -not $co.Contains($p) -and -not $co.Contains("$p.html")) { "${Tu}: không thấy $Duong" }
 }
 
+# Ảnh, icon, phông, video phải nằm trên web này. Lấy bằng link của web khác thì họ xóa tệp là trang mình mất hình.
+# Liên kết <a> để khách bấm sang nơi khác thì không tính.
+$khac = '(?:https?:)?//(?!(?:www\.)?fptnetwork\.vn/)'
+$layNgoai = @{
+  trang = "(?i)<(?:img|source|video|audio|image|use|embed|object)\b[^>]*?\s(?:src|poster|data|href|xlink:href)=`"($khac[^`"\s]+)",
+          "(?i)\ssrcset=`"[^`"]*?(?<![\w:/])($khac[^`"\s,]+)",
+          "(?i)<link\b(?=[^>]*\srel=`"(?:stylesheet|icon|shortcut icon|apple-touch-icon|preload|manifest)`")[^>]*\shref=`"($khac[^`"\s]+)"
+  kieu = "(?i)url\(\s*[`"']?($khac[^`"')]+)", "(?i)@import\s+[`"']($khac[^`"']+)"
+  ma = "(?i)[`"'``(]($khac[^`"'``()\s]+\.(?:webp|avif|png|jpe?g|gif|svg|ico|mp4|webm|mp3|woff2?|ttf|otf))\b"
+}
+foreach ($ten in $co) {
+  $mau = @(switch -regex ($ten) { '\.(html|svg)$' { $layNgoai.trang + $layNgoai.kieu } '\.css$' { $layNgoai.kieu } '\.js$' { $layNgoai.ma } })
+  if (-not $mau.Count) { continue }
+  $chu = [IO.File]::ReadAllText((Join-Path $Ra $ten))
+  foreach ($k in $mau) { foreach ($m in [regex]::Matches($chu, $k)) { $loi += "${ten}: đang lấy $($m.Groups[1].Value) từ web khác. Tải tệp đó về thư mục assets rồi dùng" } }
+}
+
 foreach ($ten in $co) {
   if ($ten -match '\.html$') {
     $chu = [IO.File]::ReadAllText((Join-Path $Ra $ten))

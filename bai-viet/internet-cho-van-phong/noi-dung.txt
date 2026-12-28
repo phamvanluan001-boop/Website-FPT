@@ -23,4 +23,5 @@ gói: super-500biz | 500 Mbps, văn phòng đông máy
 gói: lux500 | 500 Mbps, có UltraFast Gaming
 ## Giấy tờ cần chuẩn bị
 Giấy phép kinh doanh, CCCD của người đại diện, hợp đồng thuê văn phòng. Người đại diện không tự ký thì thêm giấy ủy quyền. Xem [các gói cho doanh nghiệp](index.html#dn).
-**Nguồn:** [Giải pháp Wifi cho văn phòng](https://fpt.vn/tin-tuc/giai-phap-wifi-cho-van-phong-tu-fpt-11426.html), fpt.vn, đăng ngày 31/05/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Giải pháp Wifi cho văn phòng" đăng ngày 31/05/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/giai-phap-wifi-cho-van-phong-tu-fpt-11426.html

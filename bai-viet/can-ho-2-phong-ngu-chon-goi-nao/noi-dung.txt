@@ -18,4 +18,5 @@ gói: sky-f1 | Tải xuống 1 Gbps, kèm 1 bộ Mesh
 > Chưa biết nhà mình có góc yếu sóng không? Đặt modem ở phòng khách, đóng cửa phòng ngủ rồi mở một video ở đó. Xem trơn tru thì chưa cần Mesh.
 ## Khi nào nên lấy combo
 Combo Sky có thêm truyền hình FPT Play, giá {combo-sky} mỗi tháng. Nhà không xem tivi thì gói Internet riêng là đủ, xem [bảng giá đủ các gói](index.html#bang-gia).
-**Nguồn:** [Tư vấn chọn gói mạng cho căn hộ 2 phòng ngủ](https://fpt.vn/tin-tuc/tu-van-chon-goi-mang-cho-can-ho-2-phong-ngu-gia-tot-2026-14659.html), fpt.vn, đăng ngày 23/06/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Tư vấn chọn gói mạng cho căn hộ 2 phòng ngủ" đăng ngày 23/06/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/tu-van-chon-goi-mang-cho-can-ho-2-phong-ngu-gia-tot-2026-14659.html

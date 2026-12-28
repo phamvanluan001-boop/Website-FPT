@@ -20,4 +20,5 @@ gói: sky | Tải xuống 1 Gbps, kèm modem WiFi 6
 Đừng vội nâng tốc độ. Phòng xa yếu là do sóng không tới, nên cần thêm bộ Mesh. Gói Giga F1 giữ nguyên 300 Mbps và có sẵn một bộ, giá {giga-f1} mỗi tháng.
 ## Có nên lấy combo không
 Chỉ nên lấy khi nhà thật sự xem truyền hình hoặc theo dõi Ngoại hạng Anh. Nhà ít người, ít mở tivi thì gói Internet riêng gọn hơn. Xem thêm [combo hay Internet riêng](index.html#combo-hay-internet).
-**Nguồn:** [Gói Internet giá rẻ cho gia đình ít người](https://fpt.vn/tin-tuc/goi-internet-gia-re-cho-gia-dinh-it-nguoi-16138.html), fpt.vn, đăng ngày 09/12/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Gói Internet giá rẻ cho gia đình ít người" đăng ngày 09/12/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/goi-internet-gia-re-cho-gia-dinh-it-nguoi-16138.html

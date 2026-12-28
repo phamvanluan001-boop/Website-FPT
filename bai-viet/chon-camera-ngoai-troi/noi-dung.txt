@@ -31,4 +31,5 @@ Camera WiFi vẫn cần dây điện. Mang điện thoại ra đúng chỗ đị
 gói: camera-iq4s | Một chiếc cho cổng hoặc sân
 gói: camera-3-ngoai-troi | Nhà nhiều lối vào, kho, sân vườn
 Chưa rõ cần mấy chiếc thì đọc [nhà phố, chung cư cần mấy camera](tin-nha-pho-chung-cu-can-may-camera.html).
-**Nguồn:** [Kinh nghiệm chọn camera ngoài trời](https://fpt.vn/tin-tuc/lap-camera-ngoai-troi-15834.html), fpt.vn, đăng ngày 09/11/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Kinh nghiệm chọn camera ngoài trời" đăng ngày 09/11/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/lap-camera-ngoai-troi-15834.html

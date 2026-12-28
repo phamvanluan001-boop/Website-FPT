@@ -22,4 +22,5 @@ gói: giga | Đủ cho nhà ít người, dùng vừa phải
 gói: sky | Hợp với nhà nhiều máy, hay tải tệp lớn
 ## F1, F2, F3 nghĩa là gì
 Chữ F kèm số cho biết trong gói có thêm mấy bộ Mesh. F1 có một bộ, F2 có hai, F3 có ba. Tốc độ vẫn như gói gốc. Nhà nhiều tầng nên nhìn con số này trước, rồi mới nhìn tốc độ.
-**Nguồn:** [So sánh gói GIGA và SKY FPT](https://fpt.vn/tin-tuc/so-sanh-goi-giga-va-sky-fpt-14879.html), fpt.vn, đăng ngày 22/07/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "So sánh gói GIGA và SKY FPT" đăng ngày 22/07/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/so-sanh-goi-giga-va-sky-fpt-14879.html

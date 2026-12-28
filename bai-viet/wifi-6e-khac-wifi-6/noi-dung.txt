@@ -22,4 +22,5 @@ Nhà ít người, quanh nhà ít WiFi thì hai loại dùng gần như nhau.
 ## Gói FPT dùng chuẩn nào
 Bảng giá trên trang này có gói WiFi 6 và gói WiFi 7, không có gói WiFi 6E. Nhà cần nhiều tầng có sóng thì xem [các gói kèm bộ Mesh](index.html#net), nhà đã có máy đời mới thì xem [nhóm WiFi 7](index.html#wifi7).
 Muốn nhìn cả năm đời WiFi một lúc, đọc [bảng so sánh các chuẩn](tin-cac-chuan-wifi-4-5-6-7.html).
-**Nguồn:** [So sánh WiFi 6E vs WiFi 6](https://fpt.vn/tin-tuc/so-sanh-wifi-6e-vs-wifi-6-16048.html), fpt.vn, đăng ngày 01/12/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "So sánh WiFi 6E vs WiFi 6" đăng ngày 01/12/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/so-sanh-wifi-6e-vs-wifi-6-16048.html

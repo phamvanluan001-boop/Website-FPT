@@ -21,4 +21,5 @@ FPT Telecom hợp tác với Trung tâm RAR thuộc Bộ Công an. Hai bên ký 
 - Không bấm đường link lạ mời đăng nhập VNeID.
 - Muốn người nhà cùng xem thì dùng tính năng chia sẻ, đừng cho mượn tài khoản.
 > FPT Life quản lý cả camera lẫn thiết bị nhà thông minh của FPT. Nhà nhiều thiết bị thì đọc thêm [Internet cho nhà thông minh](tin-internet-cho-nha-thong-minh.html).
-**Nguồn:** [FPT tích hợp VNeID vào ứng dụng quản lý camera và nhà thông minh](https://fpt.vn/tin-tuc/fpt-tich-hop-vneid-vao-ung-dung-quan-ly-camera-va-nha-thong-minh-14049.html), fpt.vn, đăng ngày 13/03/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "FPT tích hợp VNeID vào ứng dụng quản lý camera và nhà thông minh" đăng ngày 13/03/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/fpt-tich-hop-vneid-vao-ung-dung-quan-ly-camera-va-nha-thong-minh-14049.html

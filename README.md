@@ -26,6 +26,7 @@ Bản xem thử: https://phamvanluan001-boop.github.io/Website-FPT/, cũng tự 
 | Nút đổi nền sáng, nền tối | `js/nen-toi.js` |
 | Trang tin tức: lọc theo nhóm, số bài hiện lúc đầu | `js/tin-tuc.js` |
 | Nơi nhận đơn | Đầu tệp `js/form-dang-ky.js` |
+| Hộp cảm ơn hiện ra khi khách gửi form xong | Chữ, ảnh, hai nút Zalo và gọi điện: khối `id="hop-cam-on"` trong `index.html`, rồi chạy `tao-bai-viet.cmd` và để trống tiêu đề. Kiểu dáng: mục `Hộp cảm ơn` trong `css/trang.css`. Giấy màu: `hopCamOn` trong `js/chung.js` |
 | Mã đo lường | Đầu tệp `js/do-luong.js` |
 | Cách gợi ý gói theo 4 câu | Hàm `chonGoi` trong `js/chung.js` |
 | Phần "Cần bao nhiêu Mbps", phần tính tiền, bảng giá | `js/trang-chu.js` |
@@ -50,7 +51,8 @@ Bản xem thử: https://phamvanluan001-boop.github.io/Website-FPT/, cũng tự 
 - **Cách gọi:** trong lời văn dùng "nhân viên tư vấn", không gọi tên riêng. Tên, số, email chỉ để ở chân trang.
 - **Ảnh:** hai kỹ thuật viên bên tủ cáp, quầy giao dịch, văn phòng Bắc Từ Liêm và Hải Phòng lấy từ fpt.vn; văn phòng Ba Đình, Cầu Giấy, Thái Bình, Bắc Ninh lấy từ chungta.vn, báo nội bộ của FPT; nhóm bốn kỹ thuật viên ở banner lấy từ trang fptservice; hình ba nhân viên tách từ poster của TINPNC do chủ trang gửi; phong cảnh lấy từ Wikimedia Commons, tên tác giả ghi ở cuối mỗi trang. Đổi ảnh nào thì sửa dòng nguồn của ảnh đó.
 - **Ảnh phải nét:** xem ảnh gốc ở cỡ thật trước, thấy rõ mặt người và chữ trên biển mới dùng. Ảnh bìa có khung cam của fpt.vn thường bị bệt, đừng cắt từ đó. Tệp ảnh cần rộng ít nhất gấp rưỡi bề rộng nó hiện trên trang, nhỏ hơn thì mờ trên màn hình laptop.
-- **Bài viết** viết lại từ fpt.vn, cuối mỗi bài có tên bài gốc, ngày đăng và nguồn ảnh. Đừng xóa dòng này.
+- **Bài viết** viết lại từ fpt.vn, cuối mỗi bài có tên bài gốc, ngày đăng và nguồn ảnh. Đừng xóa dòng này. Chỉ gắn link trang chủ `https://fpt.vn`, vì link của từng bài sau này có thể mất. Bài nào thiếu nguồn hoặc gắn link sâu, `tao-bai-viet.cmd` sẽ nhắc.
+- **Ảnh, icon, phông, video** phải là tệp nằm trong dự án, không dùng link của web khác. `cong-cu/dong-goi.ps1` thấy link ngoài thì dừng và nêu tên tệp, web thật giữ bản cũ.
 - **Địa chỉ trên web thật không có `.html`:** https://fptnetwork.vn/internet-fpt-ha-noi. Trong tệp trên máy vẫn viết `internet-fpt-ha-noi.html` để xem được bằng Live Server; `cong-cu/dong-goi.ps1` bỏ đuôi khi đưa lên, `.htaccess` lo phần máy chủ. Link cũ có `.html` tự chuyển sang link gọn. Link dán vào quảng cáo thì dùng dạng gọn.
 - **Tiêu đề trang** (`<title>`) không kết thúc bằng "FPT Telecom", dễ bị hiểu là trang của công ty.
 - **Không dùng trên trang chủ, trang Hà Nội, trang miền Bắc:** "lắp đặt", "lắp mạng", "chính thức", "hỗ trợ kỹ thuật", số 1800 hoặc 1900, hướng dẫn sửa lỗi mạng, so sánh với nhà mạng khác. Trang dễ bị Google từ chối khi chạy quảng cáo.

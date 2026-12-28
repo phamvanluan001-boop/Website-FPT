@@ -25,4 +25,5 @@ Sky đã đủ cho người mới bắt đầu. Meta đáng tiền khi shop có 
 - Đo tốc độ ngay tại chỗ sẽ live, bằng đúng chiếc máy sẽ dùng.
 - Tạm dừng các máy đang tải tệp nặng.
 Chưa rõ Mbps là gì? Đọc [Mbps khác MB/s thế nào](tin-mbps-va-mbs-khac-nhau.html).
-**Nguồn:** [Livestream cần tốc độ mạng bao nhiêu?](https://fpt.vn/tin-tuc/livestream-can-toc-do-mang-bao-nhieu-10385.html), fpt.vn, đăng ngày 24/03/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Livestream cần tốc độ mạng bao nhiêu?" đăng ngày 24/03/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/livestream-can-toc-do-mang-bao-nhieu-10385.html

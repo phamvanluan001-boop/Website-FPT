@@ -27,4 +27,5 @@ Muốn biết tổng tiền hôm bàn giao, [tính thử ở đây](index.html#t
 - Hẹn giờ bạn chắc chắn có nhà.
 - Nghe máy khi kỹ thuật viên gọi xác nhận lịch.
 Mỗi nơi chờ một khác, xem [đăng ký xong bao lâu có mạng](tin-bao-lau-co-mang-sau-khi-dang-ky.html).
-**Nguồn:** [Quy trình đăng ký gói cước Internet FPT chi tiết](https://fpt.vn/tin-tuc/quy-trinh-dang-ky-goi-cuoc-internet-fpt-chi-tiet-12174.html), fpt.vn, đăng ngày 01/06/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Quy trình đăng ký gói cước Internet FPT chi tiết" đăng ngày 01/06/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/quy-trinh-dang-ky-goi-cuoc-internet-fpt-chi-tiet-12174.html

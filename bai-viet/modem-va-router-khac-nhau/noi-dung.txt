@@ -23,4 +23,5 @@ Thêm router không làm gói cước nhanh lên. Nó chỉ giúp những chỗ 
 3. Đo lại bằng WiFi ở phòng xa nhất.
 > Cắm dây thì nhanh mà phòng xa lại chậm: nhà bạn thiếu sóng, không thiếu tốc độ. Lúc này thêm bộ phát hợp lý hơn đổi gói.
 Đọc thêm: [Access Point là gì](tin-access-point-la-gi.html) và [Mesh hay bộ kích sóng](tin-mesh-hay-bo-kich-song.html).
-**Nguồn:** [So sánh Modem Wi-Fi vs Router Wi-Fi](https://fpt.vn/tin-tuc/modem-wifi-vs-router-wifi-16082.html), fpt.vn, đăng ngày 03/12/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "So sánh Modem Wi-Fi vs Router Wi-Fi" đăng ngày 03/12/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/modem-wifi-vs-router-wifi-16082.html

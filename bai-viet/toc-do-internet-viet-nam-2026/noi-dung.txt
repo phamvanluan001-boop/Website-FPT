@@ -23,4 +23,5 @@ Một phần nhờ cáp quang. Theo Bộ Khoa học và Công nghệ, cáp quang
 Đây là số trung vị: một nửa số lần đo cao hơn, một nửa thấp hơn. Nó không phải tốc độ tối đa, cũng không phải tốc độ của một gói cụ thể.
 Muốn so với nhà mình, hãy đo khi cắm dây mạng hoặc đứng gần modem. Đo ở phòng xa thì bạn đang đo sóng WiFi nhiều hơn là đo đường truyền. Số đo thấp hơn hẳn so với gói? Xem [vì sao đo được ít hơn số ghi trên gói](tin-mbps-va-mbs-khac-nhau.html).
 > Xếp hạng thay đổi theo từng tháng. Số trong bài là kỳ tháng 10/2026.
-**Nguồn:** [Xếp hạng tốc độ Internet Việt Nam so với thế giới](https://fpt.vn/tin-tuc/xep-hang-toc-do-internet-viet-nam-16051.html), fpt.vn, đăng ngày 01/12/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Xếp hạng tốc độ Internet Việt Nam so với thế giới" đăng ngày 01/12/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/xep-hang-toc-do-internet-viet-nam-16051.html

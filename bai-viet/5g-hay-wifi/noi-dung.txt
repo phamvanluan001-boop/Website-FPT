@@ -25,4 +25,5 @@ Gói: giga, sky, combo-giga
 Không. Nhà 2 đến 4 người thường vẫn thoải mái với 300 Mbps, xem [nhà ít người nên chọn gói nào](tin-nha-it-nguoi-300-mbps-du-khong.html).
 gói: giga | 300 Mbps cả hai chiều
 gói: combo-giga | 300 Mbps, kèm truyền hình FPT Play
-**Nguồn:** [So sánh 5G vs WiFi](https://fpt.vn/tin-tuc/so-sanh-5g-vs-wifi-16031.html), fpt.vn, đăng ngày 01/12/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "So sánh 5G vs WiFi" đăng ngày 01/12/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/so-sanh-5g-vs-wifi-16031.html

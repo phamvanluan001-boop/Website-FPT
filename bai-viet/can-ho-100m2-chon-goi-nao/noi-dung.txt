@@ -21,4 +21,5 @@ Sky F2 hơn Sky F1 {chênh sky-f2 sky-f1} mỗi tháng. Nếu đang phân vân v
 Hai loại sóng này khác nhau thế nào, xem [bài về băng tần WiFi](tin-bang-tan-2-4-5-6-ghz.html).
 ## Ở chung cư cần lưu ý gì
 Thời gian triển khai thường 24 đến 48 giờ sau khi xong hợp đồng điện tử, và còn tùy giờ làm việc của ban quản lý tòa nhà. Hãy hỏi trước ban quản lý về giờ thi công và đường đi dây.
-**Nguồn:** [Căn hộ 100m² nên lắp mạng gì?](https://fpt.vn/tin-tuc/can-ho-100m-nen-lap-mang-gi-wifi-fpt-cho-can-dien-tich-lon-14701.html), fpt.vn, đăng ngày 26/06/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Căn hộ 100m² nên lắp mạng gì?" đăng ngày 26/06/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/can-ho-100m-nen-lap-mang-gi-wifi-fpt-cho-can-dien-tich-lon-14701.html

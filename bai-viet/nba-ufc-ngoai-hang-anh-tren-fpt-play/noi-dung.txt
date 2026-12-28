@@ -26,4 +26,5 @@ Quyền xem từng giải tùy theo gói FPT Play. Combo V.VIP trên trang này 
 gói: combo-sky | Nhà nhiều người, nhiều màn hình cùng lúc
 gói: combo-giga | Nhà ít người, chủ yếu xem trên một tivi
 Chỉ quan tâm bóng đá thì đọc [gói nào xem được Ngoại hạng Anh](tin-goi-nao-xem-ngoai-hang-anh.html).
-**Nguồn:** [NBA, UFC, Ngoại hạng Anh đã có mặt tại FPT Play](https://fpt.vn/tin-tuc/nba-ufc-ngoai-hang-anh-3-ong-lon-the-thao-da-co-mat-tai-fpt-play-13813.html), fpt.vn, đăng ngày 28/01/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "NBA, UFC, Ngoại hạng Anh đã có mặt tại FPT Play" đăng ngày 28/01/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/nba-ufc-ngoai-hang-anh-3-ong-lon-the-thao-da-co-mat-tai-fpt-play-13813.html

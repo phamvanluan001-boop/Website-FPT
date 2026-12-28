@@ -23,4 +23,5 @@ Nếu thấy hai tên WiFi riêng, một tên có khi kèm chữ 5G, hãy chọn
 ## Vẫn yếu sóng thì sao
 2.4 GHz đi xa hơn nhưng cũng có giới hạn. Nhà nhiều tầng, nhiều phòng nên [chọn gói theo căn nhà](index.html#chon-theo-nha) để có đủ bộ phát ngay từ đầu.
 > Bluetooth và lò vi sóng cũng dùng khoảng 2.4 GHz. Đặt modem xa bếp giúp đỡ nhiễu.
-**Nguồn:** [Băng tần WiFi là gì?](https://fpt.vn/tin-tuc/bang-tan-wifi-la-gi-15897.html), fpt.vn, đăng ngày 18/11/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Băng tần WiFi là gì?" đăng ngày 18/11/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/bang-tan-wifi-la-gi-15897.html

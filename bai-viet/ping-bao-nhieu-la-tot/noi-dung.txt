@@ -30,4 +30,5 @@ Lướt web, xem phim ít bị ảnh hưởng hơn vì nội dung được tải
 ## Gói dành cho người chơi game
 gói: f-game | Tải xuống 1 Gbps, có Ultra Fast hỗ trợ hơn 50 game
 FPT công bố Ultra Fast có thể giảm độ trễ tới 16 ms, tùy game và điều kiện mạng. Khi nào nên lấy gói này thay vì Sky thì xem phần [Internet game thủ](index.html#game).
-**Nguồn:** [Ping là gì? Ping bao nhiêu là tốt?](https://fpt.vn/tin-tuc/ping-la-gi-ping-bao-nhieu-la-tot-15430.html), fpt.vn, đăng ngày 05/10/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Ping là gì? Ping bao nhiêu là tốt?" đăng ngày 05/10/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/ping-la-gi-ping-bao-nhieu-la-tot-15430.html

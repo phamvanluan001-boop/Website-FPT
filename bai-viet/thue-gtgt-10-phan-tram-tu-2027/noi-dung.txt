@@ -23,4 +23,5 @@ Không phải thứ gì cũng được giảm. Phụ lục I của Nghị địn
 2. **Sắp đăng ký:** hỏi giá áp dụng từ 01/01/2027 và giá đó đã gồm thuế chưa.
 3. **Trả trước nhiều tháng:** hỏi rõ phần tiền cho các tháng của năm 2027 tính thuế thế nào.
 > Giá trên trang này đã gồm thuế. Nhân viên sẽ xác nhận lại trước khi bạn ký.
-**Nguồn:** [Thông báo điều chỉnh thuế suất thuế giá trị gia tăng từ ngày 01/01/2027](https://fpt.vn/tin-tuc/thong-bao-ve-viec-dieu-chinh-thue-suat-thue-gia-tri-gia-tang-tu-ngay-01-01-2027-16370.html), fpt.vn, đăng ngày 26/12/2026, và Nghị định 174/2025/NĐ-CP. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Thông báo điều chỉnh thuế suất thuế giá trị gia tăng từ ngày 01/01/2027" đăng ngày 26/12/2026, và Nghị định 174/2025/NĐ-CP. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/thong-bao-ve-viec-dieu-chinh-thue-suat-thue-gia-tri-gia-tang-tu-ngay-01-01-2027-16370.html

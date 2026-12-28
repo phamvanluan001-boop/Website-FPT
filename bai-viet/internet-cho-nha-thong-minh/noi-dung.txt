@@ -21,4 +21,5 @@ gói: sky-f1 | Tải xuống 1 Gbps, kèm 1 bộ Mesh WiFi 6
 gói: meta-f1 | Tải lên 1 Gbps, hợp với nhà nhiều camera
 ## Nhớ đặt mật khẩu tử tế
 Đồ thông minh nối mạng cả ngày. Hãy đặt mật khẩu WiFi dài, khó đoán, và đừng dùng chung với mật khẩu ứng dụng điều khiển. Khách tới chơi thì cho dùng [mạng WiFi riêng cho khách](tin-mang-wifi-cho-khach.html).
-**Nguồn:** [FPT Internet tốc độ cao cho nhà thông minh](https://fpt.vn/tin-tuc/internet-toc-do-cao-cho-nha-thong-minh-11421.html), fpt.vn, đăng ngày 04/08/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "FPT Internet tốc độ cao cho nhà thông minh" đăng ngày 04/08/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/internet-toc-do-cao-cho-nha-thong-minh-11421.html

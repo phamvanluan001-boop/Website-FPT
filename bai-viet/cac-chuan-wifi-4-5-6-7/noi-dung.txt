@@ -24,4 +24,5 @@ Gói: sky, meta, speedx1
 **WiFi 7** hợp người hay truyền tệp rất lớn và muốn dùng lâu dài.
 > Đổi chuẩn mới không tự chữa được chỗ khuất sóng. Nhà nhiều tầng, tường dày vẫn cần thêm bộ phát.
 Các gói Internet cá nhân trên trang này đi kèm modem WiFi 6, nhóm SpeedX dùng WiFi 7. Xem [khi nào nên lấy WiFi 7](index.html#wifi-6-hay-7).
-**Nguồn:** [Các chuẩn WiFi phổ biến hiện nay](https://fpt.vn/tin-tuc/cac-chuan-wifi-15746.html), fpt.vn, đăng ngày 30/10/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Các chuẩn WiFi phổ biến hiện nay" đăng ngày 30/10/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/cac-chuan-wifi-15746.html

@@ -29,4 +29,6 @@ Các gói cá nhân trên trang này bắt đầu từ 300 Mbps. Muốn tính th
 2. Tạm dừng tải tệp và xem video trên các máy khác.
 3. Đo vài lần vào các giờ khác nhau rồi so lại.
 Kết quả có ba số: tải xuống, tải lên và ping. Số cuối nghĩa là gì thì đọc [ping bao nhiêu là tốt](tin-ping-bao-nhieu-la-tot.html).
-**Nguồn:** [Mbps là gì? Khác gì MBps?](https://fpt.vn/tin-tuc/mbps-10893.html), fpt.vn, đăng ngày 18/02/2025, và [100 Mbps là nhanh hay chậm?](https://fpt.vn/tin-tuc/100-mbps-la-nhanh-hay-cham-16295.html), đăng ngày 22/12/2026. Ảnh: fpt.vn.
+**Nguồn:** [fpt.vn](https://fpt.vn), bài "Mbps là gì? Khác gì MBps?" đăng ngày 18/02/2025 và bài "100 Mbps là nhanh hay chậm?" đăng ngày 22/12/2026. Ảnh: fpt.vn.
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/mbps-10893.html
+// Bài gốc, chỉ để đối chiếu, không hiện trên trang: https://fpt.vn/tin-tuc/100-mbps-la-nhanh-hay-cham-16295.html
