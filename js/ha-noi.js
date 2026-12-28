@@ -208,16 +208,17 @@ window.HA_NOI = [
   const xaXuanMai = noi.get('ha-noi-ngoai-thanh|Xuân Mai');
   if (xaXuanMai) xaXuanMai.vanPhong = 'Xuân Mai'; // xã này có văn phòng riêng, khác các xã khác của huyện Chương Mỹ cũ
   window.NOI_O = noi;
-  window.KHU_VUC = [['ha-noi-noi-thanh', 'Hà Nội, phường'], ['ha-noi-ngoai-thanh', 'Hà Nội, xã'], ...[...noi].map(([ma, n]) => [ma, n.ten + ', Hà Nội'])];
+  // Mục đầu là nơi trang mở sẵn. Đổi thứ tự hai mục này thì đổi cả $NoiMacDinh trong cong-cu/tao-bai-viet.ps1 rồi chạy tao-bai-viet.cmd.
+  window.KHU_VUC = [['ha-noi-ngoai-thanh', 'Hà Nội, xã'], ['ha-noi-noi-thanh', 'Hà Nội, phường'], ...[...noi].map(([ma, n]) => [ma, n.ten + ', Hà Nội'])];
   window.CHON_VUNG = {
     ngan: { 'ha-noi-noi-thanh': 'Hà Nội' }, // tên ngắn cho ô nhỏ ở đầu trang
     ten: 'Bạn ở phường, xã nào?', tim: 'Gõ tên phường, xã mới hoặc cũ',
     loi: 'Giá chỉ khác nhau giữa phường và xã. Gõ tên cũ như “Mỹ Đình” cũng tìm ra.',
-    het: 'Không thấy nơi này ở Hà Nội. Bạn chọn “Hà Nội, phường” hoặc “Hà Nội, xã”, người tư vấn sẽ tra đúng địa chỉ khi gọi lại.',
+    het: 'Không thấy nơi này ở Hà Nội. Bạn chọn “Hà Nội, xã” hoặc “Hà Nội, phường”, người tư vấn sẽ tra đúng địa chỉ khi gọi lại.',
     nhom: ds => [['', ds.slice(0, 2), 'luoi'], ...[...new Set(window.HA_NOI.map(n => n[0]))].map(ten => [ten, ds.filter(x => noi.get(x.value)?.nhom === ten)])],
     dong: (x, thapNhat) => {
       const n = noi.get(x.value);
-      if (!n) return { ten: x.text, phu: 'Chưa rõ tên mới thì chọn đây', gia: 'từ ' + thapNhat(x.value), khac: [] };
+      if (!n) return { ten: x.text, phu: 'Chưa rõ tên mới', gia: 'từ ' + thapNhat(x.value), khac: [] };
       const gom = n.tron.slice(0, 3).join(', ');
       return { ten: n.ten, phu: gom ? 'gồm ' + gom + (n.tron.length > 3 ? '…' : '') : '', tim: n.nhom, khac: [...n.tron.map(t => [t + ' cũ', t]), ...n.motPhan.map(t => ['một phần ' + t + ' cũ', t])] };
     }

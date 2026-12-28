@@ -15,6 +15,9 @@
 .tam > b { display: block; color: var(--nhan); font-size: 17.5px; font-weight: 700; line-height: 1.35; text-wrap: balance; }
 .tam > p { margin-top: 2px; color: var(--chu-vua); font-size: 15px; line-height: 1.5; text-wrap: pretty; }
 .bia--vung .tam__nut .nut { white-space: nowrap; } /* máy rộng 320 điểm: số điện thoại vẫn nằm trọn một dòng */
+.tam__noi { margin-top: 2px; color: var(--chu-vua); font-size: 14px; line-height: 1.5; text-wrap: balance; }
+@media (max-width: 599px) { .tam__noi { min-height: 3em; } } /* luôn chừa hai dòng, để chọn nơi ở xong banner không nhảy */
+.tam__noi .nut-chu { margin-block: -9px; padding-block: 9px; font-size: inherit; }
 .tam__dk a { color: var(--nhan); font-weight: 600; text-underline-offset: 4px; }
 
 .cham { position: relative; z-index: 1; display: flex; justify-content: center; margin-top: 8px; }
@@ -135,6 +138,10 @@
   .bia--vung { --tr: 44px; --ph: 20px; grid-template-columns: minmax(0, 1fr) minmax(0, 1.42fr); min-height: 0; padding-top: 34px; }
   .bia--vung h1 { font-size: 36px; }
   .bia--vung .tam__gia strong { font-size: 38px; }
+  .bia--vung:has(.tam__noi) { padding-top: 23px; } /* có thêm dòng dưới giá thì ép các khoảng trống lại, để phiếu báo giá vẫn lọt màn hình laptop */
+  .bia--vung .bia__chu:has(.tam__noi) { padding-bottom: 14px; }
+  .bia--vung .tam__noi + .tam__nut { margin-top: 10px; }
+  .tam__gia:has(+ .tam__noi) { margin-top: 6px; }
   .tam > b { font-size: 20px; }
   .tam > p { font-size: 16px; }
   .phieu { padding: 14px 18px 12px; }

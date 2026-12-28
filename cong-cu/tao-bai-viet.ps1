@@ -16,7 +16,7 @@ $ThuMucBai = Join-Path $Goc 'bai-viet'
 $NhanDien = 'Tạo tự động từ'
 $TenTrang = 'Tư vấn Internet FPT'
 $TrangVung = 'internet-fpt-ha-noi.html', 'internet-fpt-mien-bac.html' # trang chạy quảng cáo theo vùng
-$NoiMacDinh = @{ 'internet-fpt-ha-noi.html' = 'ha-noi-noi-thanh'; 'internet-fpt-mien-bac.html' = 'mien-bac' } # nơi khách thấy giá đầu tiên khi mở trang
+$NoiMacDinh = @{ 'internet-fpt-ha-noi.html' = 'ha-noi-ngoai-thanh'; 'internet-fpt-mien-bac.html' = 'mien-bac' } # nơi khách thấy giá đầu tiên khi mở trang
 $Utf8 = New-Object Text.UTF8Encoding($false)
 $script:SoCanhBao = 0
 
@@ -114,9 +114,10 @@ function Dien-Gia([string]$Trang, [string]$Noi) {
     $than = $m.Groups[3].Value -replace '(<strong data-gia>)[^<]*', ('${1}' + (Tien $so)) -replace '(<b data-giam>)[^<]*', ('${1}' + (& $con $ma))
     "<article $dau>$than</article>"
   })
-  # Phiếu báo giá mở ra với gói Internet Sky
-  $so = Tien (Gia-Goi 'sky' $Noi)
-  $Trang -replace '(<dd data-p="cuoc">)[^<]*', ('${1}' + $so) -replace '(<dd data-p="tong">)[^<]*', ('${1}' + (& $tong 'sky'))
+  # Phiếu báo giá mở ra với gói ghi ở data-phieu="..." của form, không ghi thì là Internet Sky
+  $ma = [regex]::Match($Trang, ' data-phieu="([\w-]+)"').Groups[1].Value; if (-not $ma) { $ma = 'sky' }
+  $so = Tien (Gia-Goi $ma $Noi)
+  $Trang -replace '(<dd data-p="cuoc">)[^<]*', ('${1}' + $so) -replace '(<dd data-p="tong">)[^<]*', ('${1}' + (& $tong $ma))
 }
 
 # Giá viết trong bài: {sky}  {sky@ha-noi-noi-thanh}  {chênh sky-f1 sky}

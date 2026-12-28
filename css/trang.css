@@ -226,7 +226,7 @@ ul, ol { padding: 0; list-style: none; }
 .chon__nhom--luoi .chon__ten { grid-column: 1 / -1; padding-bottom: 0; }
 .chon__nhom--luoi .chon__dong { display: grid; align-content: center; gap: 1px; padding: 9px 12px; border: 1px solid var(--vien-dam); }
 .chon__nhom--luoi .chon__dong[aria-selected=true] { border-color: transparent; }
-.chon__nhom--luoi .chon__dong:last-child { display: flex; grid-column: 1 / -1; }
+.chon__nhom--luoi .chon__dong:last-child:nth-child(n + 4) { display: flex; grid-column: 1 / -1; } /* nhóm chỉ có hai mục thì để hai ô ngang nhau */
 @media (max-width: 699px), (max-height: 559px) { .chon { max-width: 640px; margin-inline: auto; } .chon[open] { animation: chon-truot .32s cubic-bezier(.16, 1, .3, 1); } .chon[open]::backdrop { animation: chon-mo .25s; } }
 @media (min-width: 700px) and (min-height: 560px) { /* bảng nhỏ mở ngay dưới ô vừa bấm, vị trí do js đặt */
   .chon { inset: auto; height: auto; border-radius: 18px; }

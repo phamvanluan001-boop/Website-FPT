@@ -16,7 +16,7 @@
   // ---------- Phiếu báo giá ----------
   const phieu = $('[data-phieu]'), oGoi = $('[data-tinh-goi]', phieu), o = ten => $(`[data-p="${ten}"]`, phieu);
   themGoi(oGoi, ['net', 'combo', 'wifi7'], ma => ma);
-  oGoi.value = 'sky';
+  oGoi.value = phieu.dataset.phieu || 'sky'; // gói mở sẵn, ghi ở data-phieu của form
   const thietBi = ma => /speedx(2|10)$/.test(ma) ? '2 Hub WiFi 7' : ma === 'combo-speedx1' ? 'Hub WiFi 7' : ma === 'speedx1' ? 'Modem WiFi 7' : /speedx/.test(ma) ? 'Modem, bộ phát WiFi 7'
     : /-f2$/.test(ma) ? 'Modem, 2 bộ Mesh WiFi 6' : /-f1$/.test(ma) ? 'Modem, 1 bộ Mesh WiFi 6' : 'Modem WiFi 6';
   // Số trong phiếu đổi thì trượt nhẹ vào, để khách thấy giá vừa đổi theo lựa chọn của mình
@@ -124,6 +124,17 @@
     if (tinh) nhom.classList.add('vp-gan');
     if (tinh || hep.matches) nhomVp.forEach(n => { n.open = n === nhom; });
   }
+  // Dòng dưới giá ở banner trang Hà Nội: nói rõ giá đang hiện là giá ở đâu, bấm vào thì mở ô chọn nơi ở của phiếu
+  const giaO = $('[data-gia-o]'), moNoi = $('[data-mo-noi]');
+  function veGiaO() {
+    if (!giaO) return;
+    const noi = noiO.get(vung());
+    giaO.textContent = noi ? `Giá ở ${tenThuong(noi)}.` : `Giá ghi nhận ở ${vung() === 'ha-noi-ngoai-thanh' ? 'xã' : 'phường'}.`;
+    moNoi.textContent = noi ? 'Đổi khu vực' : 'Chọn khu vực bạn đang ở';
+    $('[data-gia-o-duoi]').hidden = !!noi;
+  }
+  moNoi?.addEventListener('click', () => $('.tra-gia__vung .o-chon', phieu).click());
+
   // Bấm "Xem giá tại ..." trong thẻ tỉnh: đổi giá cả trang rồi đưa khách về phiếu báo giá
   addEventListener('click', e => {
     const nut = e.target.closest?.('[data-chon-tinh]');
@@ -132,7 +143,7 @@
     phieu.scrollIntoView();
   });
 
-  const veHet = () => { veTu(); vePhieu(); veTong(); veGan(); veCanh(); };
+  const veHet = () => { veTu(); vePhieu(); veTong(); veGan(); veCanh(); veGiaO(); };
   addEventListener('doi-vung', () => { veHet(); dispatchEvent(new CustomEvent('bia-chon', { detail: 1 })); });
   veHet();
 })();
