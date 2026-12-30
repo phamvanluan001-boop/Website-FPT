@@ -112,7 +112,8 @@
     const ghiNho = () => { daHien = true; thoi(); try { sessionStorage.setItem(DA_HIEN, '1'); } catch { /* bỏ qua */ } };
     const hien = () => {
       if (daHien) return;
-      if ($('dialog[open]') || document.activeElement?.matches('input, select')) { clearTimeout(hen); hen = setTimeout(hien, 8000); return; }
+      // đang mở hộp, mở khung chat hay đang gõ thì chờ
+      if ($('dialog[open], #livechat-sop > [class*="show-button"]') || document.activeElement?.matches('input, select')) { clearTimeout(hen); hen = setTimeout(hien, 8000); return; }
       ghiNho();
       qua.hidden = false;
     };

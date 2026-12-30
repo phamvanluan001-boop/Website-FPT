@@ -164,7 +164,7 @@ article[data-tu] .the__gia::before { content: "Từ"; font-size: 15px; }
 
 /* Đang xem phiếu báo giá thì cất hai nút nổi Zalo, gọi điện: đầu trang đã có sẵn hai nút đó, để nổi nữa sẽ che mất giá */
 .nut-noi { transition: opacity .25s, visibility .25s; }
-body.dang-xem-phieu .nut-noi { visibility: hidden; opacity: 0; }
+body.dang-xem-phieu :is(.nut-noi, #livechat-sop > [class*="close-button"]) { visibility: hidden; opacity: 0; }
 
 /* ---------- Người tư vấn, hợp đồng, văn phòng ---------- */
 .kiem > .phu-de { text-align: center; }

@@ -144,10 +144,13 @@ window.SITE_FORMS = Object.assign({
     });
   }
 
-  document.addEventListener('submit', async event => {
+  // Nghe ở window, bắt trước mọi script khác. Khung chat SOP có sẵn phần chép form khách gửi trên trang về hệ thống của FPT:
+  // dừng lượt gửi tại đây để đơn chỉ tới những nơi ghi ở đầu tệp, đúng như chính sách bảo mật.
+  window.addEventListener('submit', async event => {
     const form = event.target.closest?.('form[data-gui-don]');
     if (!form) return;
     event.preventDefault();
+    event.stopImmediatePropagation();
     if (form.dataset.dangGui) return;
     const lead = readForm(form);
     const phoneField = form.elements.phone;
@@ -169,5 +172,5 @@ window.SITE_FORMS = Object.assign({
     }
     catch (error) { console.warn('[Form]', error.message); help(form); }
     finally { delete form.dataset.dangGui; if (button) button.disabled = false; }
-  });
+  }, true);
 })();

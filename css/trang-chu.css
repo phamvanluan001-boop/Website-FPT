@@ -544,3 +544,6 @@
 @keyframes len { from { opacity: 0; translate: 0 24px; } }
 @media (max-width: 479px) { .qua { grid-template-columns: 1fr; } .qua img { display: none; } }
 @media (min-width: 900px) { .qua { bottom: 28px; left: 24px; } }
+/* Có bong bóng chat ở góc trái thì thẻ này đứng bên cạnh, màn hình hẹp thì đứng phía trên */
+body:has(#livechat-sop > div > iframe) .qua { margin-bottom: 84px; }
+@media (min-width: 600px) { body:has(#livechat-sop > div > iframe) .qua { left: 104px; margin-bottom: 0; } }

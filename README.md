@@ -28,6 +28,7 @@ Bản xem thử: https://phamvanluan001-boop.github.io/Website-FPT/, cũng tự 
 | Nơi nhận đơn | Đầu tệp `js/form-dang-ky.js` |
 | Hộp cảm ơn hiện ra khi khách gửi form xong | Chữ, ảnh, hai nút Zalo và gọi điện: khối `id="hop-cam-on"` trong `index.html`, rồi chạy `tao-bai-viet.cmd` và để trống tiêu đề. Kiểu dáng: mục `Hộp cảm ơn` trong `css/trang.css`. Giấy màu: `hopCamOn` trong `js/chung.js` |
 | Mã đo lường | Đầu tệp `js/do-luong.js` |
+| Khung chat SOP của FPT | Mã SOP: `MA_SOP` đầu tệp `js/chat-sop.js`. Góc đứng, màu, lời chào, ô khách phải điền, giờ tự mở: trang quản lý SOP. Độ cao trên điện thoại, cỡ khi xoay ngang: mục `Khung chat SOP` trong `css/trang.css` |
 | Cách gợi ý gói theo 4 câu | Hàm `chonGoi` trong `js/chung.js` |
 | Phần "Cần bao nhiêu Mbps", phần tính tiền, bảng giá | `js/trang-chu.js` |
 | Thẻ gói lật, mũi tên lướt ngang, mục lục, chọn gói theo căn nhà (trang chủ và hai trang vùng dùng chung) | `js/the-goi.js` |
@@ -42,6 +43,8 @@ Bản xem thử: https://phamvanluan001-boop.github.io/Website-FPT/, cũng tự 
 
 ## Phải nhớ
 
+- **Khung chat SOP** chỉ hiện trên tên miền đã khai trong trang quản lý SOP, tức https://fptnetwork.vn. Mở bằng Live Server thì không thấy, không phải lỗi. Đừng dán thêm đoạn mã SOP vào các trang HTML, dán hai lần là chạy hai lần.
+- **Khung chat SOP có sẵn phần chép mọi form khách gửi trên trang về hệ thống của FPT.** `js/form-dang-ky.js` đang chặn việc đó, và chính sách bảo mật đã hứa như vậy. Muốn đơn vào cả SOP thì sửa cả hai chỗ.
 - **Ưu đãi có hạn, trang tự gỡ khi qua ngày.** Combo giảm 30% hoặc 30.000 FGold: hết 31/01/2027, sửa ở `UU_DAI` trong `js/goi-cuoc.js`. Quay số tivi: hết 15/01/2027, tìm `2027-01-15` trong `index.html`. Bài viết ưu đãi có dòng `Hết hạn` riêng trong `noi-dung.txt`.
 - **Giá** lấy từ bảng 27 gói của trang fptservice, 38 khu vực. Hai trang không tự đồng bộ: đổi giá ở trang này thì nhớ đổi cả trang kia.
 - **Sửa giá xong** thì chạy `tao-bai-viet.cmd`, để trống tiêu đề: công cụ viết lại số tiền ghi sẵn trong trang chủ, trang Hà Nội, trang miền Bắc. Gõ tay ba chỗ: ngày ở câu "Số liệu cập nhật" trong `index.html`, giá trong dòng `description` ở đầu hai trang vùng, chữ "299.000đ" nếu đổi phí hòa mạng.
@@ -56,5 +59,5 @@ Bản xem thử: https://phamvanluan001-boop.github.io/Website-FPT/, cũng tự 
 - **Địa chỉ trên web thật không có `.html`:** https://fptnetwork.vn/internet-fpt-ha-noi. Trong tệp trên máy vẫn viết `internet-fpt-ha-noi.html` để xem được bằng Live Server; `cong-cu/dong-goi.ps1` bỏ đuôi khi đưa lên, `.htaccess` lo phần máy chủ. Link cũ có `.html` tự chuyển sang link gọn. Link dán vào quảng cáo thì dùng dạng gọn.
 - **Tiêu đề trang** (`<title>`) không kết thúc bằng "FPT Telecom", dễ bị hiểu là trang của công ty.
 - **Không dùng trên trang chủ, trang Hà Nội, trang miền Bắc:** "lắp đặt", "lắp mạng", "chính thức", "hỗ trợ kỹ thuật", số 1800 hoặc 1900, hướng dẫn sửa lỗi mạng, so sánh với nhà mạng khác. Trang dễ bị Google từ chối khi chạy quảng cáo.
-- Chính sách bảo mật hứa giữ thông tin khách tối đa 12 tháng kể từ lần liên hệ cuối. Quá hạn thì xóa trong Gmail và Google Sheet.
+- Chính sách bảo mật hứa giữ thông tin khách tối đa 12 tháng kể từ lần liên hệ cuối. Quá hạn thì xóa trong Gmail, Google Sheet và hộp chat SOP.
 - Trả trước 6 đến 12 tháng chỉ nói "có thể được áp dụng tặng camera hoặc tháng cước", vì mỗi khu vực một chính sách.

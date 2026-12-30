@@ -309,7 +309,7 @@
   // Khách gửi form xong: đóng form, mở hộp cảm ơn, nhắc lại số khách vừa để lại và tung giấy màu.
   const hopCamOn = $('#hop-cam-on');
   if (hopCamOn?.showModal) {
-    addEventListener('submit', () => { $('img', hopCamOn).loading = 'eager'; }); // đơn đang gửi thì tải sẵn ảnh
+    addEventListener('submit', () => { $('img', hopCamOn).loading = 'eager'; }, true); // đơn đang gửi thì tải sẵn ảnh
     addEventListener('gui-don-xong', e => {
       const so = $('[data-so-khach]', hopCamOn), dau = $('.xong__dau', hopCamOn), mau = ['#2b6bf0', '#ff8a2b', '#22b455', '#ffc83d'];
       so.hidden = !e.detail?.phone;
